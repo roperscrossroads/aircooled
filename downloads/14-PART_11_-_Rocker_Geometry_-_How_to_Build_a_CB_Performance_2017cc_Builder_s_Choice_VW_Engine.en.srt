@@ -1,0 +1,8975 @@
+1
+00:00:00,000 --> 00:00:05,150
+
+[Music]
+
+2
+00:00:05,150 --> 00:00:05,160
+[Music]
+ 
+
+3
+00:00:05,160 --> 00:00:07,710
+[Music]
+hi welcome to airod anything today we
+
+4
+00:00:07,710 --> 00:00:07,720
+hi welcome to airod anything today we
+ 
+
+5
+00:00:07,720 --> 00:00:10,910
+hi welcome to airod anything today we
+are looking at a rocker geometry this is
+
+6
+00:00:10,910 --> 00:00:10,920
+are looking at a rocker geometry this is
+ 
+
+7
+00:00:10,920 --> 00:00:13,709
+are looking at a rocker geometry this is
+something that I've never done before um
+
+8
+00:00:13,709 --> 00:00:13,719
+something that I've never done before um
+ 
+
+9
+00:00:13,719 --> 00:00:16,150
+something that I've never done before um
+with regard to cutting my own push rods
+
+10
+00:00:16,150 --> 00:00:16,160
+with regard to cutting my own push rods
+ 
+
+11
+00:00:16,160 --> 00:00:17,670
+with regard to cutting my own push rods
+I have Chrome
+
+12
+00:00:17,670 --> 00:00:17,680
+I have Chrome
+ 
+
+13
+00:00:17,680 --> 00:00:20,630
+I have Chrome
+aloy overlength push rods which you cut
+
+14
+00:00:20,630 --> 00:00:20,640
+aloy overlength push rods which you cut
+ 
+
+15
+00:00:20,640 --> 00:00:24,950
+aloy overlength push rods which you cut
+down to size and then fit one end on the
+
+16
+00:00:24,950 --> 00:00:24,960
+down to size and then fit one end on the
+ 
+
+17
+00:00:24,960 --> 00:00:28,630
+down to size and then fit one end on the
+end of them and one of you guys um
+
+18
+00:00:28,630 --> 00:00:28,640
+end of them and one of you guys um
+ 
+
+19
+00:00:28,640 --> 00:00:30,509
+end of them and one of you guys um
+posted up a comment saying because I was
+
+20
+00:00:30,509 --> 00:00:30,519
+posted up a comment saying because I was
+ 
+
+21
+00:00:30,519 --> 00:00:32,350
+posted up a comment saying because I was
+I was already speculating in a earlier
+
+22
+00:00:32,350 --> 00:00:32,360
+I was already speculating in a earlier
+ 
+
+23
+00:00:32,360 --> 00:00:34,630
+I was already speculating in a earlier
+post how I'm going to cut these push rod
+
+24
+00:00:34,630 --> 00:00:34,640
+post how I'm going to cut these push rod
+ 
+
+25
+00:00:34,640 --> 00:00:37,030
+post how I'm going to cut these push rod
+tubes and not push rod tubes the actual
+
+26
+00:00:37,030 --> 00:00:37,040
+tubes and not push rod tubes the actual
+ 
+
+27
+00:00:37,040 --> 00:00:39,470
+tubes and not push rod tubes the actual
+push rods and one of you guys suggested
+
+28
+00:00:39,470 --> 00:00:39,480
+push rods and one of you guys suggested
+ 
+
+29
+00:00:39,480 --> 00:00:41,869
+push rods and one of you guys suggested
+a pipe cutter and I thought that's a
+
+30
+00:00:41,869 --> 00:00:41,879
+a pipe cutter and I thought that's a
+ 
+
+31
+00:00:41,879 --> 00:00:45,389
+a pipe cutter and I thought that's a
+genius idea so that that makes a nice
+
+32
+00:00:45,389 --> 00:00:45,399
+genius idea so that that makes a nice
+ 
+
+33
+00:00:45,399 --> 00:00:48,549
+genius idea so that that makes a nice
+true straight cut so that's what I'm
+
+34
+00:00:48,549 --> 00:00:48,559
+true straight cut so that's what I'm
+ 
+
+35
+00:00:48,559 --> 00:00:49,750
+true straight cut so that's what I'm
+going to do I'm going to try that I'm
+
+36
+00:00:49,750 --> 00:00:49,760
+going to do I'm going to try that I'm
+ 
+
+37
+00:00:49,760 --> 00:00:50,869
+going to do I'm going to try that I'm
+not sure how it's going to work on
+
+38
+00:00:50,869 --> 00:00:50,879
+not sure how it's going to work on
+ 
+
+39
+00:00:50,879 --> 00:00:53,349
+not sure how it's going to work on
+chromalloy I can I can imagine on
+
+40
+00:00:53,349 --> 00:00:53,359
+chromalloy I can I can imagine on
+ 
+
+41
+00:00:53,359 --> 00:00:57,150
+chromalloy I can I can imagine on
+a mild steel or a steel or um an
+
+42
+00:00:57,150 --> 00:00:57,160
+a mild steel or a steel or um an
+ 
+
+43
+00:00:57,160 --> 00:00:59,389
+a mild steel or a steel or um an
+aluminum push rod would be lovely but um
+
+44
+00:00:59,389 --> 00:00:59,399
+aluminum push rod would be lovely but um
+ 
+
+45
+00:00:59,399 --> 00:01:01,670
+aluminum push rod would be lovely but um
+chromone might be a bit tough but we'll
+
+46
+00:01:01,670 --> 00:01:01,680
+chromone might be a bit tough but we'll
+ 
+
+47
+00:01:01,680 --> 00:01:06,270
+chromone might be a bit tough but we'll
+we'll see how it goes um so I have these
+
+48
+00:01:06,270 --> 00:01:06,280
+we'll see how it goes um so I have these
+ 
+
+49
+00:01:06,280 --> 00:01:07,630
+we'll see how it goes um so I have these
+stock
+
+50
+00:01:07,630 --> 00:01:07,640
+stock
+ 
+
+51
+00:01:07,640 --> 00:01:12,070
+stock
+style 1.25 ratio rockers from CB
+
+52
+00:01:12,070 --> 00:01:12,080
+style 1.25 ratio rockers from CB
+ 
+
+53
+00:01:12,080 --> 00:01:15,310
+style 1.25 ratio rockers from CB
+performance so they're the the type
+
+54
+00:01:15,310 --> 00:01:15,320
+performance so they're the the type
+ 
+
+55
+00:01:15,320 --> 00:01:17,830
+performance so they're the the type
+where the
+
+56
+00:01:17,830 --> 00:01:17,840
+where the
+ 
+
+57
+00:01:17,840 --> 00:01:22,069
+where the
+adjuster is on the valve as per stock
+
+58
+00:01:22,069 --> 00:01:22,079
+adjuster is on the valve as per stock
+ 
+
+59
+00:01:22,079 --> 00:01:27,749
+adjuster is on the valve as per stock
+ones CED feet and it comes with shims to
+
+60
+00:01:27,749 --> 00:01:27,759
+ones CED feet and it comes with shims to
+ 
+
+61
+00:01:27,759 --> 00:01:29,390
+ones CED feet and it comes with shims to
+help with your rocker geometry but I
+
+62
+00:01:29,390 --> 00:01:29,400
+help with your rocker geometry but I
+ 
+
+63
+00:01:29,400 --> 00:01:31,149
+help with your rocker geometry but I
+mean I guess
+
+64
+00:01:31,149 --> 00:01:31,159
+mean I guess
+ 
+
+65
+00:01:31,159 --> 00:01:34,069
+mean I guess
+yes with an adjustable using adjust
+
+66
+00:01:34,069 --> 00:01:34,079
+yes with an adjustable using adjust
+ 
+
+67
+00:01:34,079 --> 00:01:37,350
+yes with an adjustable using adjust
+adjustable push rod tube adjustable push
+
+68
+00:01:37,350 --> 00:01:37,360
+adjustable push rod tube adjustable push
+ 
+
+69
+00:01:37,360 --> 00:01:40,030
+adjustable push rod tube adjustable push
+rod that goes inside the push rod
+
+70
+00:01:40,030 --> 00:01:40,040
+rod that goes inside the push rod
+ 
+
+71
+00:01:40,040 --> 00:01:42,510
+rod that goes inside the push rod
+tube um we can get the right length of
+
+72
+00:01:42,510 --> 00:01:42,520
+tube um we can get the right length of
+ 
+
+73
+00:01:42,520 --> 00:01:45,270
+tube um we can get the right length of
+push rod and negate the need of need of
+
+74
+00:01:45,270 --> 00:01:45,280
+push rod and negate the need of need of
+ 
+
+75
+00:01:45,280 --> 00:01:47,830
+push rod and negate the need of need of
+any shims um possibly I don't know I've
+
+76
+00:01:47,830 --> 00:01:47,840
+any shims um possibly I don't know I've
+ 
+
+77
+00:01:47,840 --> 00:01:50,190
+any shims um possibly I don't know I've
+never tried this before so the first
+
+78
+00:01:50,190 --> 00:01:50,200
+never tried this before so the first
+ 
+
+79
+00:01:50,200 --> 00:01:50,990
+never tried this before so the first
+thing to
+
+80
+00:01:50,990 --> 00:01:51,000
+thing to
+ 
+
+81
+00:01:51,000 --> 00:01:55,749
+thing to
+do um is open this up and have a look oh
+
+82
+00:01:55,749 --> 00:01:55,759
+do um is open this up and have a look oh
+ 
+
+83
+00:01:55,759 --> 00:02:00,310
+do um is open this up and have a look oh
+also I have put the heads on after
+
+84
+00:02:00,310 --> 00:02:00,320
+also I have put the heads on after
+ 
+
+85
+00:02:00,320 --> 00:02:02,630
+also I have put the heads on after
+recently measuring the deck height I
+
+86
+00:02:02,630 --> 00:02:02,640
+recently measuring the deck height I
+ 
+
+87
+00:02:02,640 --> 00:02:05,149
+recently measuring the deck height I
+plopped the heads on and I've tored them
+
+88
+00:02:05,149 --> 00:02:05,159
+plopped the heads on and I've tored them
+ 
+
+89
+00:02:05,159 --> 00:02:09,669
+plopped the heads on and I've tored them
+down and none of it there Pistons aren't
+
+90
+00:02:09,669 --> 00:02:09,679
+down and none of it there Pistons aren't
+ 
+
+91
+00:02:09,679 --> 00:02:12,350
+down and none of it there Pistons aren't
+sealed um and I haven't put any sealant
+
+92
+00:02:12,350 --> 00:02:12,360
+sealed um and I haven't put any sealant
+ 
+
+93
+00:02:12,360 --> 00:02:13,830
+sealed um and I haven't put any sealant
+on the backs of the head
+
+94
+00:02:13,830 --> 00:02:13,840
+on the backs of the head
+ 
+
+95
+00:02:13,840 --> 00:02:15,869
+on the backs of the head
+washers and all that sort of stuff
+
+96
+00:02:15,869 --> 00:02:15,879
+washers and all that sort of stuff
+ 
+
+97
+00:02:15,879 --> 00:02:17,710
+washers and all that sort of stuff
+hasn't been done because we're going to
+
+98
+00:02:17,710 --> 00:02:17,720
+hasn't been done because we're going to
+ 
+
+99
+00:02:17,720 --> 00:02:20,670
+hasn't been done because we're going to
+we need access to the push rod to adjust
+
+100
+00:02:20,670 --> 00:02:20,680
+we need access to the push rod to adjust
+ 
+
+101
+00:02:20,680 --> 00:02:23,110
+we need access to the push rod to adjust
+it to measure the geometry so we'll be
+
+102
+00:02:23,110 --> 00:02:23,120
+it to measure the geometry so we'll be
+ 
+
+103
+00:02:23,120 --> 00:02:24,710
+it to measure the geometry so we'll be
+bolting it all finishing up the long
+
+104
+00:02:24,710 --> 00:02:24,720
+bolting it all finishing up the long
+ 
+
+105
+00:02:24,720 --> 00:02:27,390
+bolting it all finishing up the long
+block once this rocker geometry is done
+
+106
+00:02:27,390 --> 00:02:27,400
+block once this rocker geometry is done
+ 
+
+107
+00:02:27,400 --> 00:02:29,190
+block once this rocker geometry is done
+then we can put the Pistons and
+
+108
+00:02:29,190 --> 00:02:29,200
+then we can put the Pistons and
+ 
+
+109
+00:02:29,200 --> 00:02:31,430
+then we can put the Pistons and
+cylinders on and the heads on in anger
+
+110
+00:02:31,430 --> 00:02:31,440
+cylinders on and the heads on in anger
+ 
+
+111
+00:02:31,440 --> 00:02:32,990
+cylinders on and the heads on in anger
+and get it all buttoned down so we got
+
+112
+00:02:32,990 --> 00:02:33,000
+and get it all buttoned down so we got
+ 
+
+113
+00:02:33,000 --> 00:02:37,589
+and get it all buttoned down so we got
+it all out of the the
+
+114
+00:02:37,589 --> 00:02:37,599
+
+ 
+
+115
+00:02:37,599 --> 00:02:40,149
+
+packaging there's the rocker arm marked
+
+116
+00:02:40,149 --> 00:02:40,159
+packaging there's the rocker arm marked
+ 
+
+117
+00:02:40,159 --> 00:02:43,670
+packaging there's the rocker arm marked
+up 1.25 so it's 1.25 to1
+
+118
+00:02:43,670 --> 00:02:43,680
+up 1.25 so it's 1.25 to1
+ 
+
+119
+00:02:43,680 --> 00:02:46,670
+up 1.25 so it's 1.25 to1
+1 so they're slightly higher ratio doing
+
+120
+00:02:46,670 --> 00:02:46,680
+1 so they're slightly higher ratio doing
+ 
+
+121
+00:02:46,680 --> 00:02:49,470
+1 so they're slightly higher ratio doing
+your stock 1. ons there's some shims
+
+122
+00:02:49,470 --> 00:02:49,480
+your stock 1. ons there's some shims
+ 
+
+123
+00:02:49,480 --> 00:02:50,910
+your stock 1. ons there's some shims
+took underneath the feet there's a whole
+
+124
+00:02:50,910 --> 00:02:50,920
+took underneath the feet there's a whole
+ 
+
+125
+00:02:50,920 --> 00:02:53,470
+took underneath the feet there's a whole
+bunch of these and they're all the same
+
+126
+00:02:53,470 --> 00:02:53,480
+bunch of these and they're all the same
+ 
+
+127
+00:02:53,480 --> 00:02:56,790
+bunch of these and they're all the same
+thickness then there are stacks of these
+
+128
+00:02:56,790 --> 00:02:56,800
+thickness then there are stacks of these
+ 
+
+129
+00:02:56,800 --> 00:03:01,149
+thickness then there are stacks of these
+shims which go between
+
+130
+00:03:01,149 --> 00:03:01,159
+
+ 
+
+131
+00:03:01,159 --> 00:03:03,309
+
+um either one can go either side of the
+
+132
+00:03:03,309 --> 00:03:03,319
+um either one can go either side of the
+ 
+
+133
+00:03:03,319 --> 00:03:04,229
+um either one can go either side of the
+rocker
+
+134
+00:03:04,229 --> 00:03:04,239
+rocker
+ 
+
+135
+00:03:04,239 --> 00:03:07,789
+rocker
+arms and there's some thin ones some
+
+136
+00:03:07,789 --> 00:03:07,799
+arms and there's some thin ones some
+ 
+
+137
+00:03:07,799 --> 00:03:11,030
+arms and there's some thin ones some
+meat thin ones they look like
+
+138
+00:03:11,030 --> 00:03:11,040
+meat thin ones they look like
+ 
+
+139
+00:03:11,040 --> 00:03:16,630
+meat thin ones they look like
+this skinny ones like
+
+140
+00:03:16,630 --> 00:03:16,640
+
+ 
+
+141
+00:03:16,640 --> 00:03:21,990
+
+that some medium ones like
+
+142
+00:03:21,990 --> 00:03:22,000
+
+ 
+
+143
+00:03:22,000 --> 00:03:24,149
+
+that and some fat
+
+144
+00:03:24,149 --> 00:03:24,159
+that and some fat
+ 
+
+145
+00:03:24,159 --> 00:03:26,350
+that and some fat
+ones and they
+
+146
+00:03:26,350 --> 00:03:26,360
+ones and they
+ 
+
+147
+00:03:26,360 --> 00:03:30,229
+ones and they
+are thin ones are 0.0
+
+148
+00:03:30,229 --> 00:03:30,239
+are thin ones are 0.0
+ 
+
+149
+00:03:30,239 --> 00:03:34,470
+are thin ones are 0.0
+5 of an inch 028 the medium ones of an
+
+150
+00:03:34,470 --> 00:03:34,480
+5 of an inch 028 the medium ones of an
+ 
+
+151
+00:03:34,480 --> 00:03:36,589
+5 of an inch 028 the medium ones of an
+inch and
+
+152
+00:03:36,589 --> 00:03:36,599
+inch and
+ 
+
+153
+00:03:36,599 --> 00:03:41,390
+inch and
+057 of the thicker ones why do we have
+
+154
+00:03:41,390 --> 00:03:41,400
+057 of the thicker ones why do we have
+ 
+
+155
+00:03:41,400 --> 00:03:44,509
+057 of the thicker ones why do we have
+those well some instructions here which
+
+156
+00:03:44,509 --> 00:03:44,519
+those well some instructions here which
+ 
+
+157
+00:03:44,519 --> 00:03:47,390
+those well some instructions here which
+explain that when spacing the rocker
+
+158
+00:03:47,390 --> 00:03:47,400
+explain that when spacing the rocker
+ 
+
+159
+00:03:47,400 --> 00:03:49,710
+explain that when spacing the rocker
+arms the contact point of the rocker arm
+
+160
+00:03:49,710 --> 00:03:49,720
+arms the contact point of the rocker arm
+ 
+
+161
+00:03:49,720 --> 00:03:51,630
+arms the contact point of the rocker arm
+to the tip of the valve must be slightly
+
+162
+00:03:51,630 --> 00:03:51,640
+to the tip of the valve must be slightly
+ 
+
+163
+00:03:51,640 --> 00:03:54,149
+to the tip of the valve must be slightly
+off center as shown above so it's this
+
+164
+00:03:54,149 --> 00:03:54,159
+off center as shown above so it's this
+ 
+
+165
+00:03:54,159 --> 00:03:57,390
+off center as shown above so it's this
+one here slightly off center not
+
+166
+00:03:57,390 --> 00:03:57,400
+one here slightly off center not
+ 
+
+167
+00:03:57,400 --> 00:03:59,390
+one here slightly off center not
+massively off and definitely not slat
+
+168
+00:03:59,390 --> 00:03:59,400
+massively off and definitely not slat
+ 
+
+169
+00:03:59,400 --> 00:04:01,869
+massively off and definitely not slat
+bang down in the middle this goes for
+
+170
+00:04:01,869 --> 00:04:01,879
+bang down in the middle this goes for
+ 
+
+171
+00:04:01,879 --> 00:04:03,910
+bang down in the middle this goes for
+the use of any type of rocker arm be
+
+172
+00:04:03,910 --> 00:04:03,920
+the use of any type of rocker arm be
+ 
+
+173
+00:04:03,920 --> 00:04:05,910
+the use of any type of rocker arm be
+stock or aftermarket with or without
+
+174
+00:04:05,910 --> 00:04:05,920
+stock or aftermarket with or without
+ 
+
+175
+00:04:05,920 --> 00:04:08,910
+stock or aftermarket with or without
+sver feet or roller tips the purpose of
+
+176
+00:04:08,910 --> 00:04:08,920
+sver feet or roller tips the purpose of
+ 
+
+177
+00:04:08,920 --> 00:04:10,429
+sver feet or roller tips the purpose of
+the offset is to rotate the valve
+
+178
+00:04:10,429 --> 00:04:10,439
+the offset is to rotate the valve
+ 
+
+179
+00:04:10,439 --> 00:04:12,509
+the offset is to rotate the valve
+slightly each time it is operated by
+
+180
+00:04:12,509 --> 00:04:12,519
+slightly each time it is operated by
+ 
+
+181
+00:04:12,519 --> 00:04:14,270
+slightly each time it is operated by
+rotating the valve a small amount it
+
+182
+00:04:14,270 --> 00:04:14,280
+rotating the valve a small amount it
+ 
+
+183
+00:04:14,280 --> 00:04:18,189
+rotating the valve a small amount it
+will improve the valve face and seat
+
+184
+00:04:18,189 --> 00:04:18,199
+will improve the valve face and seat
+ 
+
+185
+00:04:18,199 --> 00:04:20,270
+will improve the valve face and seat
+life and it explains about the rocker
+
+186
+00:04:20,270 --> 00:04:20,280
+life and it explains about the rocker
+ 
+
+187
+00:04:20,280 --> 00:04:23,510
+life and it explains about the rocker
+block shims are used to Aid the rocker
+
+188
+00:04:23,510 --> 00:04:23,520
+block shims are used to Aid the rocker
+ 
+
+189
+00:04:23,520 --> 00:04:26,510
+block shims are used to Aid the rocker
+arm alignment now as I say hopefully I
+
+190
+00:04:26,510 --> 00:04:26,520
+arm alignment now as I say hopefully I
+ 
+
+191
+00:04:26,520 --> 00:04:28,270
+arm alignment now as I say hopefully I
+don't know but hopefully with the
+
+192
+00:04:28,270 --> 00:04:28,280
+don't know but hopefully with the
+ 
+
+193
+00:04:28,280 --> 00:04:30,830
+don't know but hopefully with the
+adjustable push rod
+
+194
+00:04:30,830 --> 00:04:30,840
+adjustable push rod
+ 
+
+195
+00:04:30,840 --> 00:04:32,550
+adjustable push rod
+we won't need to use any shims we can
+
+196
+00:04:32,550 --> 00:04:32,560
+we won't need to use any shims we can
+ 
+
+197
+00:04:32,560 --> 00:04:35,189
+we won't need to use any shims we can
+put them straight
+
+198
+00:04:35,189 --> 00:04:35,199
+put them straight
+ 
+
+199
+00:04:35,199 --> 00:04:38,950
+put them straight
+on the head now in the head with the
+
+200
+00:04:38,950 --> 00:04:38,960
+on the head now in the head with the
+ 
+
+201
+00:04:38,960 --> 00:04:41,749
+on the head now in the head with the
+head you get um a little baggie with the
+
+202
+00:04:41,749 --> 00:04:41,759
+head you get um a little baggie with the
+ 
+
+203
+00:04:41,759 --> 00:04:44,749
+head you get um a little baggie with the
+Pano or heads you get a little baggie of
+
+204
+00:04:44,749 --> 00:04:44,759
+Pano or heads you get a little baggie of
+ 
+
+205
+00:04:44,759 --> 00:04:50,029
+Pano or heads you get a little baggie of
+studs to you
+
+206
+00:04:50,029 --> 00:04:50,039
+
+ 
+
+207
+00:04:50,039 --> 00:04:54,029
+
+get
+
+208
+00:04:54,029 --> 00:04:54,039
+
+ 
+
+209
+00:04:54,039 --> 00:04:58,790
+
+um so there's 1 2 3 4 5 six little ones
+
+210
+00:04:58,790 --> 00:04:58,800
+um so there's 1 2 3 4 5 six little ones
+ 
+
+211
+00:04:58,800 --> 00:05:01,510
+um so there's 1 2 3 4 5 six little ones
+and that's for your exhaust and probably
+
+212
+00:05:01,510 --> 00:05:01,520
+and that's for your exhaust and probably
+ 
+
+213
+00:05:01,520 --> 00:05:03,710
+and that's for your exhaust and probably
+your Inlet manifolds not really looked
+
+214
+00:05:03,710 --> 00:05:03,720
+your Inlet manifolds not really looked
+ 
+
+215
+00:05:03,720 --> 00:05:05,909
+your Inlet manifolds not really looked
+and then you get these fancy ones which
+
+216
+00:05:05,909 --> 00:05:05,919
+and then you get these fancy ones which
+ 
+
+217
+00:05:05,919 --> 00:05:08,150
+and then you get these fancy ones which
+are what the Rockers attached to so
+
+218
+00:05:08,150 --> 00:05:08,160
+are what the Rockers attached to so
+ 
+
+219
+00:05:08,160 --> 00:05:12,230
+are what the Rockers attached to so
+they're two different size sized threads
+
+220
+00:05:12,230 --> 00:05:12,240
+they're two different size sized threads
+ 
+
+221
+00:05:12,240 --> 00:05:13,830
+they're two different size sized threads
+it's like M10 and
+
+222
+00:05:13,830 --> 00:05:13,840
+it's like M10 and
+ 
+
+223
+00:05:13,840 --> 00:05:19,990
+it's like M10 and
+M8 looks like so the
+
+224
+00:05:19,990 --> 00:05:20,000
+
+ 
+
+225
+00:05:20,000 --> 00:05:24,909
+
+rocker these
+
+226
+00:05:24,909 --> 00:05:24,919
+
+ 
+
+227
+00:05:24,919 --> 00:05:30,590
+
+um these slide in
+
+228
+00:05:30,590 --> 00:05:30,600
+
+ 
+
+229
+00:05:30,600 --> 00:05:32,309
+
+and then I was
+
+230
+00:05:32,309 --> 00:05:32,319
+and then I was
+ 
+
+231
+00:05:32,319 --> 00:05:34,270
+and then I was
+watching
+
+232
+00:05:34,270 --> 00:05:34,280
+watching
+ 
+
+233
+00:05:34,280 --> 00:05:36,670
+watching
+easy
+
+234
+00:05:36,670 --> 00:05:36,680
+easy
+ 
+
+235
+00:05:36,680 --> 00:05:39,670
+easy
+yeezy's thing on uh he what was he
+
+236
+00:05:39,670 --> 00:05:39,680
+yeezy's thing on uh he what was he
+ 
+
+237
+00:05:39,680 --> 00:05:42,189
+yeezy's thing on uh he what was he
+building I think he was um doing rocker
+
+238
+00:05:42,189 --> 00:05:42,199
+building I think he was um doing rocker
+ 
+
+239
+00:05:42,199 --> 00:05:44,230
+building I think he was um doing rocker
+geometry and he was saying that the
+
+240
+00:05:44,230 --> 00:05:44,240
+geometry and he was saying that the
+ 
+
+241
+00:05:44,240 --> 00:05:46,350
+geometry and he was saying that the
+aftermarket ones don't have this raised
+
+242
+00:05:46,350 --> 00:05:46,360
+aftermarket ones don't have this raised
+ 
+
+243
+00:05:46,360 --> 00:05:47,790
+aftermarket ones don't have this raised
+shoulder well these ones do which is
+
+244
+00:05:47,790 --> 00:05:47,800
+shoulder well these ones do which is
+ 
+
+245
+00:05:47,800 --> 00:05:50,749
+shoulder well these ones do which is
+great so you know
+
+246
+00:05:50,749 --> 00:05:50,759
+great so you know
+ 
+
+247
+00:05:50,759 --> 00:05:53,430
+great so you know
+the The Rocker mechanism is going to sit
+
+248
+00:05:53,430 --> 00:05:53,440
+the The Rocker mechanism is going to sit
+ 
+
+249
+00:05:53,440 --> 00:05:55,590
+the The Rocker mechanism is going to sit
+nicely on the head and not move around
+
+250
+00:05:55,590 --> 00:05:55,600
+nicely on the head and not move around
+ 
+
+251
+00:05:55,600 --> 00:05:57,510
+nicely on the head and not move around
+it's quite a nice snug
+
+252
+00:05:57,510 --> 00:05:57,520
+it's quite a nice snug
+ 
+
+253
+00:05:57,520 --> 00:06:00,830
+it's quite a nice snug
+fit I mean there's play at the top
+
+254
+00:06:00,830 --> 00:06:00,840
+fit I mean there's play at the top
+ 
+
+255
+00:06:00,840 --> 00:06:04,309
+fit I mean there's play at the top
+end but down the bottom
+
+256
+00:06:04,309 --> 00:06:04,319
+end but down the bottom
+ 
+
+257
+00:06:04,319 --> 00:06:07,629
+end but down the bottom
+end it's nice nice and
+
+258
+00:06:07,629 --> 00:06:07,639
+end it's nice nice and
+ 
+
+259
+00:06:07,639 --> 00:06:10,390
+end it's nice nice and
+solid so that's the first
+
+260
+00:06:10,390 --> 00:06:10,400
+solid so that's the first
+ 
+
+261
+00:06:10,400 --> 00:06:13,550
+solid so that's the first
+job is to wind in these bad boys see if
+
+262
+00:06:13,550 --> 00:06:13,560
+job is to wind in these bad boys see if
+ 
+
+263
+00:06:13,560 --> 00:06:21,589
+job is to wind in these bad boys see if
+these are going by
+
+264
+00:06:21,589 --> 00:06:21,599
+
+ 
+
+265
+00:06:21,599 --> 00:06:24,749
+
+hand yeah they going by hand nicely and
+
+266
+00:06:24,749 --> 00:06:24,759
+hand yeah they going by hand nicely and
+ 
+
+267
+00:06:24,759 --> 00:06:27,990
+hand yeah they going by hand nicely and
+the shoulder does stick up
+
+268
+00:06:27,990 --> 00:06:28,000
+the shoulder does stick up
+ 
+
+269
+00:06:28,000 --> 00:06:30,909
+the shoulder does stick up
+above one other one
+
+270
+00:06:30,909 --> 00:06:30,919
+above one other one
+ 
+
+271
+00:06:30,919 --> 00:06:33,029
+above one other one
+these heads are nicely
+
+272
+00:06:33,029 --> 00:06:33,039
+these heads are nicely
+ 
+
+273
+00:06:33,039 --> 00:06:39,390
+these heads are nicely
+made well done CB
+
+274
+00:06:39,390 --> 00:06:39,400
+
+ 
+
+275
+00:06:39,400 --> 00:06:41,390
+
+performance and when we build this up
+
+276
+00:06:41,390 --> 00:06:41,400
+performance and when we build this up
+ 
+
+277
+00:06:41,400 --> 00:06:42,909
+performance and when we build this up
+properly I'm probably going to put a
+
+278
+00:06:42,909 --> 00:06:42,919
+properly I'm probably going to put a
+ 
+
+279
+00:06:42,919 --> 00:06:46,749
+properly I'm probably going to put a
+little bit of blue lock tote on
+
+280
+00:06:46,749 --> 00:06:46,759
+
+ 
+
+281
+00:06:46,759 --> 00:06:49,070
+
+there although I don't think it's
+
+282
+00:06:49,070 --> 00:06:49,080
+there although I don't think it's
+ 
+
+283
+00:06:49,080 --> 00:06:52,189
+there although I don't think it's
+necessary so the first thing we notice
+
+284
+00:06:52,189 --> 00:06:52,199
+necessary so the first thing we notice
+ 
+
+285
+00:06:52,199 --> 00:06:56,029
+necessary so the first thing we notice
+when we just test
+
+286
+00:06:56,029 --> 00:06:56,039
+
+ 
+
+287
+00:06:56,039 --> 00:07:01,029
+
+fit The Rocker assembly is that
+
+288
+00:07:01,029 --> 00:07:01,039
+fit The Rocker assembly is that
+ 
+
+289
+00:07:01,039 --> 00:07:04,029
+fit The Rocker assembly is that
+head studs are too
+
+290
+00:07:04,029 --> 00:07:04,039
+head studs are too
+ 
+
+291
+00:07:04,039 --> 00:07:07,430
+head studs are too
+long
+
+292
+00:07:07,430 --> 00:07:07,440
+
+ 
+
+293
+00:07:07,440 --> 00:07:12,909
+
+the um rock shaft is not going to sit
+
+294
+00:07:12,909 --> 00:07:12,919
+the um rock shaft is not going to sit
+ 
+
+295
+00:07:12,919 --> 00:07:13,830
+the um rock shaft is not going to sit
+down
+
+296
+00:07:13,830 --> 00:07:13,840
+down
+ 
+
+297
+00:07:13,840 --> 00:07:16,469
+down
+because it's hitting these these studs
+
+298
+00:07:16,469 --> 00:07:16,479
+because it's hitting these these studs
+ 
+
+299
+00:07:16,479 --> 00:07:20,110
+because it's hitting these these studs
+here so BOS hits them hits them there
+
+300
+00:07:20,110 --> 00:07:20,120
+here so BOS hits them hits them there
+ 
+
+301
+00:07:20,120 --> 00:07:22,510
+here so BOS hits them hits them there
+you see so they're going to need to be
+
+302
+00:07:22,510 --> 00:07:22,520
+you see so they're going to need to be
+ 
+
+303
+00:07:22,520 --> 00:07:25,270
+you see so they're going to need to be
+cut down also the studs on the other end
+
+304
+00:07:25,270 --> 00:07:25,280
+cut down also the studs on the other end
+ 
+
+305
+00:07:25,280 --> 00:07:27,350
+cut down also the studs on the other end
+and this this one here on this end can
+
+306
+00:07:27,350 --> 00:07:27,360
+and this this one here on this end can
+ 
+
+307
+00:07:27,360 --> 00:07:29,830
+and this this one here on this end can
+you see that yeah on this end is fine
+
+308
+00:07:29,830 --> 00:07:29,840
+you see that yeah on this end is fine
+ 
+
+309
+00:07:29,840 --> 00:07:32,390
+you see that yeah on this end is fine
+because the rocker arm is going to come
+
+310
+00:07:32,390 --> 00:07:32,400
+because the rocker arm is going to come
+ 
+
+311
+00:07:32,400 --> 00:07:35,589
+because the rocker arm is going to come
+off um and avoid that but this side here
+
+312
+00:07:35,589 --> 00:07:35,599
+off um and avoid that but this side here
+ 
+
+313
+00:07:35,599 --> 00:07:37,189
+off um and avoid that but this side here
+the rocker arm is going to foul on this
+
+314
+00:07:37,189 --> 00:07:37,199
+the rocker arm is going to foul on this
+ 
+
+315
+00:07:37,199 --> 00:07:40,150
+the rocker arm is going to foul on this
+stud so these studs need to be cut down
+
+316
+00:07:40,150 --> 00:07:40,160
+stud so these studs need to be cut down
+ 
+
+317
+00:07:40,160 --> 00:07:42,189
+stud so these studs need to be cut down
+so when I first installed these heads
+
+318
+00:07:42,189 --> 00:07:42,199
+so when I first installed these heads
+ 
+
+319
+00:07:42,199 --> 00:07:44,390
+so when I first installed these heads
+about 45 minutes ago I did notice that
+
+320
+00:07:44,390 --> 00:07:44,400
+about 45 minutes ago I did notice that
+ 
+
+321
+00:07:44,400 --> 00:07:45,830
+about 45 minutes ago I did notice that
+the studs are very long and I thought
+
+322
+00:07:45,830 --> 00:07:45,840
+the studs are very long and I thought
+ 
+
+323
+00:07:45,840 --> 00:07:47,110
+the studs are very long and I thought
+that's a bit annoying but maybe I'll be
+
+324
+00:07:47,110 --> 00:07:47,120
+that's a bit annoying but maybe I'll be
+ 
+
+325
+00:07:47,120 --> 00:07:50,990
+that's a bit annoying but maybe I'll be
+able to get away with it um but I'm not
+
+326
+00:07:50,990 --> 00:07:51,000
+able to get away with it um but I'm not
+ 
+
+327
+00:07:51,000 --> 00:07:52,629
+able to get away with it um but I'm not
+so I'm going to have to cut them down
+
+328
+00:07:52,629 --> 00:07:52,639
+so I'm going to have to cut them down
+ 
+
+329
+00:07:52,639 --> 00:07:54,350
+so I'm going to have to cut them down
+which is a pain in the bum because I
+
+330
+00:07:54,350 --> 00:07:54,360
+which is a pain in the bum because I
+ 
+
+331
+00:07:54,360 --> 00:07:56,149
+which is a pain in the bum because I
+don't want any of the material when I
+
+332
+00:07:56,149 --> 00:07:56,159
+don't want any of the material when I
+ 
+
+333
+00:07:56,159 --> 00:07:58,070
+don't want any of the material when I
+you know when I cut them down to get
+
+334
+00:07:58,070 --> 00:07:58,080
+you know when I cut them down to get
+ 
+
+335
+00:07:58,080 --> 00:07:59,510
+you know when I cut them down to get
+inside the engine and the engine still
+
+336
+00:07:59,510 --> 00:07:59,520
+inside the engine and the engine still
+ 
+
+337
+00:07:59,520 --> 00:08:02,350
+inside the engine and the engine still
+still pretty open at this point so I'm
+
+338
+00:08:02,350 --> 00:08:02,360
+still pretty open at this point so I'm
+ 
+
+339
+00:08:02,360 --> 00:08:04,869
+still pretty open at this point so I'm
+going to have to take my time um to do
+
+340
+00:08:04,869 --> 00:08:04,879
+going to have to take my time um to do
+ 
+
+341
+00:08:04,879 --> 00:08:07,589
+going to have to take my time um to do
+this I'm probably going to take the
+
+342
+00:08:07,589 --> 00:08:07,599
+this I'm probably going to take the
+ 
+
+343
+00:08:07,599 --> 00:08:09,230
+this I'm probably going to take the
+heads
+
+344
+00:08:09,230 --> 00:08:09,240
+heads
+ 
+
+345
+00:08:09,240 --> 00:08:12,790
+heads
+off um make some sort of a shroud and
+
+346
+00:08:12,790 --> 00:08:12,800
+off um make some sort of a shroud and
+ 
+
+347
+00:08:12,800 --> 00:08:16,350
+off um make some sort of a shroud and
+then cut those studs down so have to UNT
+
+348
+00:08:16,350 --> 00:08:16,360
+then cut those studs down so have to UNT
+ 
+
+349
+00:08:16,360 --> 00:08:20,990
+then cut those studs down so have to UNT
+the heads pop them off cut them file the
+
+350
+00:08:20,990 --> 00:08:21,000
+the heads pop them off cut them file the
+ 
+
+351
+00:08:21,000 --> 00:08:23,629
+the heads pop them off cut them file the
+ends probably have to retap the threads
+
+352
+00:08:23,629 --> 00:08:23,639
+ends probably have to retap the threads
+ 
+
+353
+00:08:23,639 --> 00:08:25,110
+ends probably have to retap the threads
+to make sure the thread's nice and clean
+
+354
+00:08:25,110 --> 00:08:25,120
+to make sure the thread's nice and clean
+ 
+
+355
+00:08:25,120 --> 00:08:27,710
+to make sure the thread's nice and clean
+on the end so I can start the nuts nice
+
+356
+00:08:27,710 --> 00:08:27,720
+on the end so I can start the nuts nice
+ 
+
+357
+00:08:27,720 --> 00:08:30,550
+on the end so I can start the nuts nice
+and easily and then put it all back
+
+358
+00:08:30,550 --> 00:08:30,560
+and easily and then put it all back
+ 
+
+359
+00:08:30,560 --> 00:08:33,430
+and easily and then put it all back
+together um I guess they make these
+
+360
+00:08:33,430 --> 00:08:33,440
+together um I guess they make these
+ 
+
+361
+00:08:33,440 --> 00:08:36,589
+together um I guess they make these
+chromalloy head head studs
+
+362
+00:08:36,589 --> 00:08:36,599
+chromalloy head head studs
+ 
+
+363
+00:08:36,599 --> 00:08:40,230
+chromalloy head head studs
+for larger stroke cranks and bigger
+
+364
+00:08:40,230 --> 00:08:40,240
+for larger stroke cranks and bigger
+ 
+
+365
+00:08:40,240 --> 00:08:40,860
+for larger stroke cranks and bigger
+cylinders
+
+366
+00:08:40,860 --> 00:08:40,870
+cylinders
+ 
+
+367
+00:08:40,870 --> 00:08:42,550
+cylinders
+[Music]
+
+368
+00:08:42,550 --> 00:08:42,560
+[Music]
+ 
+
+369
+00:08:42,560 --> 00:08:45,190
+[Music]
+and heads with I don't
+
+370
+00:08:45,190 --> 00:08:45,200
+and heads with I don't
+ 
+
+371
+00:08:45,200 --> 00:08:48,230
+and heads with I don't
+know fancy heads are heads are all the
+
+372
+00:08:48,230 --> 00:08:48,240
+know fancy heads are heads are all the
+ 
+
+373
+00:08:48,240 --> 00:08:51,030
+know fancy heads are heads are all the
+same depth right um but yeah I guess
+
+374
+00:08:51,030 --> 00:08:51,040
+same depth right um but yeah I guess
+ 
+
+375
+00:08:51,040 --> 00:08:53,590
+same depth right um but yeah I guess
+that one size fits all and that one size
+
+376
+00:08:53,590 --> 00:08:53,600
+that one size fits all and that one size
+ 
+
+377
+00:08:53,600 --> 00:08:56,470
+that one size fits all and that one size
+does not fit this little engine so
+
+378
+00:08:56,470 --> 00:08:56,480
+does not fit this little engine so
+ 
+
+379
+00:08:56,480 --> 00:08:58,230
+does not fit this little engine so
+that's the before we can get into rocker
+
+380
+00:08:58,230 --> 00:08:58,240
+that's the before we can get into rocker
+ 
+
+381
+00:08:58,240 --> 00:08:59,870
+that's the before we can get into rocker
+geometry can't can't get into rocker
+
+382
+00:08:59,870 --> 00:08:59,880
+geometry can't can't get into rocker
+ 
+
+383
+00:08:59,880 --> 00:09:01,110
+geometry can't can't get into rocker
+geometry if you can't get the Rockers on
+
+384
+00:09:01,110 --> 00:09:01,120
+geometry if you can't get the Rockers on
+ 
+
+385
+00:09:01,120 --> 00:09:04,310
+geometry if you can't get the Rockers on
+can we so I've wheel the engine block
+
+386
+00:09:04,310 --> 00:09:04,320
+can we so I've wheel the engine block
+ 
+
+387
+00:09:04,320 --> 00:09:07,710
+can we so I've wheel the engine block
+outside to do this cutting covered the
+
+388
+00:09:07,710 --> 00:09:07,720
+outside to do this cutting covered the
+ 
+
+389
+00:09:07,720 --> 00:09:11,150
+outside to do this cutting covered the
+block with a sheet made some holes the
+
+390
+00:09:11,150 --> 00:09:11,160
+block with a sheet made some holes the
+ 
+
+391
+00:09:11,160 --> 00:09:14,150
+block with a sheet made some holes the
+studs to pop through and then just to be
+
+392
+00:09:14,150 --> 00:09:14,160
+studs to pop through and then just to be
+ 
+
+393
+00:09:14,160 --> 00:09:15,190
+studs to pop through and then just to be
+super
+
+394
+00:09:15,190 --> 00:09:15,200
+super
+ 
+
+395
+00:09:15,200 --> 00:09:17,590
+super
+safe got like a cardboard piece of
+
+396
+00:09:17,590 --> 00:09:17,600
+safe got like a cardboard piece of
+ 
+
+397
+00:09:17,600 --> 00:09:20,550
+safe got like a cardboard piece of
+cardboard I've just poke the studs
+
+398
+00:09:20,550 --> 00:09:20,560
+cardboard I've just poke the studs
+ 
+
+399
+00:09:20,560 --> 00:09:23,509
+cardboard I've just poke the studs
+through and then I'm going to tape
+
+400
+00:09:23,509 --> 00:09:23,519
+through and then I'm going to tape
+ 
+
+401
+00:09:23,519 --> 00:09:27,230
+through and then I'm going to tape
+up the base of these STS just to make
+
+402
+00:09:27,230 --> 00:09:27,240
+up the base of these STS just to make
+ 
+
+403
+00:09:27,240 --> 00:09:29,910
+up the base of these STS just to make
+sure nothing gets through
+
+404
+00:09:29,910 --> 00:09:29,920
+sure nothing gets through
+ 
+
+405
+00:09:29,920 --> 00:09:35,550
+sure nothing gets through
+through into the cylinders and into the
+
+406
+00:09:35,550 --> 00:09:35,560
+
+ 
+
+407
+00:09:35,560 --> 00:09:37,949
+
+engine obviously want to cut a specific
+
+408
+00:09:37,949 --> 00:09:37,959
+engine obviously want to cut a specific
+ 
+
+409
+00:09:37,959 --> 00:09:41,509
+engine obviously want to cut a specific
+length off and I had a quick measure
+
+410
+00:09:41,509 --> 00:09:41,519
+length off and I had a quick measure
+ 
+
+411
+00:09:41,519 --> 00:09:44,790
+length off and I had a quick measure
+when I was when the heads were on and
+
+412
+00:09:44,790 --> 00:09:44,800
+when I was when the heads were on and
+ 
+
+413
+00:09:44,800 --> 00:09:47,030
+when I was when the heads were on and
+what I'm going to
+
+414
+00:09:47,030 --> 00:09:47,040
+what I'm going to
+ 
+
+415
+00:09:47,040 --> 00:09:56,670
+what I'm going to
+do is I'm going to use a nut to help me
+
+416
+00:09:56,670 --> 00:09:56,680
+
+ 
+
+417
+00:09:56,680 --> 00:09:59,790
+
+guide and I've measured
+
+418
+00:09:59,790 --> 00:09:59,800
+guide and I've measured
+ 
+
+419
+00:09:59,800 --> 00:10:02,470
+guide and I've measured
+50 I measured roughly 15 mil so I'm
+
+420
+00:10:02,470 --> 00:10:02,480
+50 I measured roughly 15 mil so I'm
+ 
+
+421
+00:10:02,480 --> 00:10:04,310
+50 I measured roughly 15 mil so I'm
+going to use my
+
+422
+00:10:04,310 --> 00:10:04,320
+going to use my
+ 
+
+423
+00:10:04,320 --> 00:10:10,550
+going to use my
+Veria gauge open it out to
+
+424
+00:10:10,550 --> 00:10:10,560
+
+ 
+
+425
+00:10:10,560 --> 00:10:18,790
+
+15 spot on
+
+426
+00:10:18,790 --> 00:10:18,800
+
+ 
+
+427
+00:10:18,800 --> 00:10:22,590
+
+15 lock the
+
+428
+00:10:22,590 --> 00:10:22,600
+
+ 
+
+429
+00:10:22,600 --> 00:10:26,269
+
+Veria and I just wind this
+
+430
+00:10:26,269 --> 00:10:26,279
+Veria and I just wind this
+ 
+
+431
+00:10:26,279 --> 00:10:54,670
+Veria and I just wind this
+up so that's where we want to be
+
+432
+00:10:54,670 --> 00:10:54,680
+
+ 
+
+433
+00:10:54,680 --> 00:11:14,110
+
+perfect
+
+434
+00:11:14,110 --> 00:11:14,120
+
+ 
+
+435
+00:11:14,120 --> 00:11:17,829
+
+just use a file to clean off that top
+
+436
+00:11:17,829 --> 00:11:17,839
+just use a file to clean off that top
+ 
+
+437
+00:11:17,839 --> 00:11:26,430
+just use a file to clean off that top
+Edge make it look
+
+438
+00:11:26,430 --> 00:11:26,440
+
+ 
+
+439
+00:11:26,440 --> 00:11:29,389
+
+prible we'll test test fit the heads
+
+440
+00:11:29,389 --> 00:11:29,399
+prible we'll test test fit the heads
+ 
+
+441
+00:11:29,399 --> 00:11:31,550
+prible we'll test test fit the heads
+stud see if that goes on nicely and it
+
+442
+00:11:31,550 --> 00:11:31,560
+stud see if that goes on nicely and it
+ 
+
+443
+00:11:31,560 --> 00:11:33,750
+stud see if that goes on nicely and it
+goes on nice and
+
+444
+00:11:33,750 --> 00:11:33,760
+goes on nice and
+ 
+
+445
+00:11:33,760 --> 00:11:36,269
+goes on nice and
+smooth and when it's on installed it
+
+446
+00:11:36,269 --> 00:11:36,279
+smooth and when it's on installed it
+ 
+
+447
+00:11:36,279 --> 00:11:38,910
+smooth and when it's on installed it
+should have about that much stud
+
+448
+00:11:38,910 --> 00:11:38,920
+should have about that much stud
+ 
+
+449
+00:11:38,920 --> 00:11:41,509
+should have about that much stud
+protruding so you can see there's quite
+
+450
+00:11:41,509 --> 00:11:41,519
+protruding so you can see there's quite
+ 
+
+451
+00:11:41,519 --> 00:11:44,350
+protruding so you can see there's quite
+a lot taken off
+
+452
+00:11:44,350 --> 00:11:44,360
+a lot taken off
+ 
+
+453
+00:11:44,360 --> 00:11:47,310
+a lot taken off
+so on my
+
+454
+00:11:47,310 --> 00:11:47,320
+so on my
+ 
+
+455
+00:11:47,320 --> 00:11:52,629
+so on my
+word only 15 more to
+
+456
+00:11:52,629 --> 00:11:52,639
+
+ 
+
+457
+00:11:52,639 --> 00:11:56,470
+
+go head starts all
+
+458
+00:11:56,470 --> 00:11:56,480
+go head starts all
+ 
+
+459
+00:11:56,480 --> 00:12:00,190
+go head starts all
+shortened both heads back on and
+
+460
+00:12:00,190 --> 00:12:00,200
+shortened both heads back on and
+ 
+
+461
+00:12:00,200 --> 00:12:04,670
+shortened both heads back on and
+talks after about an hour of messing
+
+462
+00:12:04,670 --> 00:12:04,680
+talks after about an hour of messing
+ 
+
+463
+00:12:04,680 --> 00:12:07,150
+talks after about an hour of messing
+around with these shims in different
+
+464
+00:12:07,150 --> 00:12:07,160
+around with these shims in different
+ 
+
+465
+00:12:07,160 --> 00:12:09,350
+around with these shims in different
+configurations and doing little bits of
+
+466
+00:12:09,350 --> 00:12:09,360
+configurations and doing little bits of
+ 
+
+467
+00:12:09,360 --> 00:12:11,870
+configurations and doing little bits of
+math figuring out which combination is
+
+468
+00:12:11,870 --> 00:12:11,880
+math figuring out which combination is
+ 
+
+469
+00:12:11,880 --> 00:12:13,949
+math figuring out which combination is
+going to be best I've
+
+470
+00:12:13,949 --> 00:12:13,959
+going to be best I've
+ 
+
+471
+00:12:13,959 --> 00:12:16,949
+going to be best I've
+got the rocker
+
+472
+00:12:16,949 --> 00:12:16,959
+got the rocker
+ 
+
+473
+00:12:16,959 --> 00:12:20,829
+got the rocker
+arms slightly offset from Center on each
+
+474
+00:12:20,829 --> 00:12:20,839
+arms slightly offset from Center on each
+ 
+
+475
+00:12:20,839 --> 00:12:25,949
+arms slightly offset from Center on each
+of the
+
+476
+00:12:25,949 --> 00:12:25,959
+
+ 
+
+477
+00:12:25,959 --> 00:12:28,629
+
+valves as best as I can get with the
+
+478
+00:12:28,629 --> 00:12:28,639
+valves as best as I can get with the
+ 
+
+479
+00:12:28,639 --> 00:12:31,030
+valves as best as I can get with the
+shims I have have and the restrictions
+
+480
+00:12:31,030 --> 00:12:31,040
+shims I have have and the restrictions
+ 
+
+481
+00:12:31,040 --> 00:12:34,910
+shims I have have and the restrictions
+you have between the two Moun
+
+482
+00:12:34,910 --> 00:12:34,920
+you have between the two Moun
+ 
+
+483
+00:12:34,920 --> 00:12:38,350
+you have between the two Moun
+brackets so from exhaust on number
+
+484
+00:12:38,350 --> 00:12:38,360
+brackets so from exhaust on number
+ 
+
+485
+00:12:38,360 --> 00:12:43,269
+brackets so from exhaust on number
+one Inlet on number one Inlet on number
+
+486
+00:12:43,269 --> 00:12:43,279
+one Inlet on number one Inlet on number
+ 
+
+487
+00:12:43,279 --> 00:12:51,590
+one Inlet on number one Inlet on number
+two and exhaust on number
+
+488
+00:12:51,590 --> 00:12:51,600
+
+ 
+
+489
+00:12:51,600 --> 00:12:56,470
+
+two so here's the shims uh so in order
+
+490
+00:12:56,470 --> 00:12:56,480
+two so here's the shims uh so in order
+ 
+
+491
+00:12:56,480 --> 00:12:59,550
+two so here's the shims uh so in order
+to offset Inlet on number one there's
+
+492
+00:12:59,550 --> 00:12:59,560
+to offset Inlet on number one there's
+ 
+
+493
+00:12:59,560 --> 00:13:01,509
+to offset Inlet on number one there's
+actually no shim between the bracket and
+
+494
+00:13:01,509 --> 00:13:01,519
+actually no shim between the bracket and
+ 
+
+495
+00:13:01,519 --> 00:13:03,189
+actually no shim between the bracket and
+the arm so I'm not
+
+496
+00:13:03,189 --> 00:13:03,199
+the arm so I'm not
+ 
+
+497
+00:13:03,199 --> 00:13:05,629
+the arm so I'm not
+sure if you can do that but that's what
+
+498
+00:13:05,629 --> 00:13:05,639
+sure if you can do that but that's what
+ 
+
+499
+00:13:05,639 --> 00:13:09,750
+sure if you can do that but that's what
+I'm going to do assume you
+
+500
+00:13:09,750 --> 00:13:09,760
+
+ 
+
+501
+00:13:09,760 --> 00:13:12,990
+
+can and then at the end here A whole
+
+502
+00:13:12,990 --> 00:13:13,000
+can and then at the end here A whole
+ 
+
+503
+00:13:13,000 --> 00:13:15,069
+can and then at the end here A whole
+stack of shims at the
+
+504
+00:13:15,069 --> 00:13:15,079
+stack of shims at the
+ 
+
+505
+00:13:15,079 --> 00:13:18,750
+stack of shims at the
+end well two really big fat ones and not
+
+506
+00:13:18,750 --> 00:13:18,760
+end well two really big fat ones and not
+ 
+
+507
+00:13:18,760 --> 00:13:20,150
+end well two really big fat ones and not
+only do you have to get the spacing
+
+508
+00:13:20,150 --> 00:13:20,160
+only do you have to get the spacing
+ 
+
+509
+00:13:20,160 --> 00:13:23,350
+only do you have to get the spacing
+right you want to minimize the side
+
+510
+00:13:23,350 --> 00:13:23,360
+right you want to minimize the side
+ 
+
+511
+00:13:23,360 --> 00:13:25,710
+right you want to minimize the side
+movement they've got to be loose and
+
+512
+00:13:25,710 --> 00:13:25,720
+movement they've got to be loose and
+ 
+
+513
+00:13:25,720 --> 00:13:30,230
+movement they've got to be loose and
+move but you don't want any play or
+
+514
+00:13:30,230 --> 00:13:30,240
+move but you don't want any play or
+ 
+
+515
+00:13:30,240 --> 00:13:33,230
+move but you don't want any play or
+sticking and um they're really nice and
+
+516
+00:13:33,230 --> 00:13:33,240
+sticking and um they're really nice and
+ 
+
+517
+00:13:33,240 --> 00:13:34,590
+sticking and um they're really nice and
+then I can't remember what they call
+
+518
+00:13:34,590 --> 00:13:34,600
+then I can't remember what they call
+ 
+
+519
+00:13:34,600 --> 00:13:35,710
+then I can't remember what they call
+these
+
+520
+00:13:35,710 --> 00:13:35,720
+these
+ 
+
+521
+00:13:35,720 --> 00:13:37,870
+these
+[Music]
+
+522
+00:13:37,870 --> 00:13:37,880
+[Music]
+ 
+
+523
+00:13:37,880 --> 00:13:41,670
+[Music]
+um where the the well the adjusters
+
+524
+00:13:41,670 --> 00:13:41,680
+um where the the well the adjusters
+ 
+
+525
+00:13:41,680 --> 00:13:42,990
+um where the the well the adjusters
+they've got like a ball bearing with a
+
+526
+00:13:42,990 --> 00:13:43,000
+they've got like a ball bearing with a
+ 
+
+527
+00:13:43,000 --> 00:13:45,949
+they've got like a ball bearing with a
+flat spot on them see if I can you see
+
+528
+00:13:45,949 --> 00:13:45,959
+flat spot on them see if I can you see
+ 
+
+529
+00:13:45,959 --> 00:13:46,990
+flat spot on them see if I can you see
+that it's like a ball bearing with a
+
+530
+00:13:46,990 --> 00:13:47,000
+that it's like a ball bearing with a
+ 
+
+531
+00:13:47,000 --> 00:13:48,350
+that it's like a ball bearing with a
+flat
+
+532
+00:13:48,350 --> 00:13:48,360
+flat
+ 
+
+533
+00:13:48,360 --> 00:13:53,550
+flat
+spot and that contacts the tip of the
+
+534
+00:13:53,550 --> 00:13:53,560
+spot and that contacts the tip of the
+ 
+
+535
+00:13:53,560 --> 00:13:55,910
+spot and that contacts the tip of the
+valve so the rocker arms are aligned to
+
+536
+00:13:55,910 --> 00:13:55,920
+valve so the rocker arms are aligned to
+ 
+
+537
+00:13:55,920 --> 00:13:56,910
+valve so the rocker arms are aligned to
+the valve
+
+538
+00:13:56,910 --> 00:13:56,920
+the valve
+ 
+
+539
+00:13:56,920 --> 00:14:01,870
+the valve
+stems I have
+
+540
+00:14:01,870 --> 00:14:01,880
+
+ 
+
+541
+00:14:01,880 --> 00:14:07,670
+
+an adjustable push
+
+542
+00:14:07,670 --> 00:14:07,680
+
+ 
+
+543
+00:14:07,680 --> 00:14:12,550
+
+rod and we are going to
+
+544
+00:14:12,550 --> 00:14:12,560
+
+ 
+
+545
+00:14:12,560 --> 00:14:14,269
+
+look
+
+546
+00:14:14,269 --> 00:14:14,279
+look
+ 
+
+547
+00:14:14,279 --> 00:14:16,550
+look
+at
+
+548
+00:14:16,550 --> 00:14:16,560
+at
+ 
+
+549
+00:14:16,560 --> 00:14:21,910
+at
+intake on number one to start
+
+550
+00:14:21,910 --> 00:14:21,920
+intake on number one to start
+ 
+
+551
+00:14:21,920 --> 00:14:35,230
+intake on number one to start
+with I take that off drop the tool in
+
+552
+00:14:35,230 --> 00:14:35,240
+
+ 
+
+553
+00:14:35,240 --> 00:14:37,470
+
+screw it
+
+554
+00:14:37,470 --> 00:14:37,480
+screw it
+ 
+
+555
+00:14:37,480 --> 00:14:40,829
+screw it
+in that is
+
+556
+00:14:40,829 --> 00:14:40,839
+in that is
+ 
+
+557
+00:14:40,839 --> 00:14:45,230
+in that is
+in the
+
+558
+00:14:45,230 --> 00:14:45,240
+
+ 
+
+559
+00:14:45,240 --> 00:14:47,509
+
+lifter put the Rockers back on no shims
+
+560
+00:14:47,509 --> 00:14:47,519
+lifter put the Rockers back on no shims
+ 
+
+561
+00:14:47,519 --> 00:14:51,269
+lifter put the Rockers back on no shims
+at the
+
+562
+00:14:51,269 --> 00:14:51,279
+
+ 
+
+563
+00:14:51,279 --> 00:14:55,430
+
+moment
+
+564
+00:14:55,430 --> 00:14:55,440
+
+ 
+
+565
+00:14:55,440 --> 00:14:58,629
+
+down and the engine is set to top dead
+
+566
+00:14:58,629 --> 00:14:58,639
+down and the engine is set to top dead
+ 
+
+567
+00:14:58,639 --> 00:15:17,509
+down and the engine is set to top dead
+center
+
+568
+00:15:17,509 --> 00:15:17,519
+
+ 
+
+569
+00:15:17,519 --> 00:15:19,389
+
+there we
+
+570
+00:15:19,389 --> 00:15:19,399
+there we
+ 
+
+571
+00:15:19,399 --> 00:15:22,110
+there we
+go here are the adapter
+
+572
+00:15:22,110 --> 00:15:22,120
+go here are the adapter
+ 
+
+573
+00:15:22,120 --> 00:15:24,629
+go here are the adapter
+nuts the valve
+
+574
+00:15:24,629 --> 00:15:24,639
+nuts the valve
+ 
+
+575
+00:15:24,639 --> 00:15:28,350
+nuts the valve
+covers CB performance valve covers um
+
+576
+00:15:28,350 --> 00:15:28,360
+covers CB performance valve covers um
+ 
+
+577
+00:15:28,360 --> 00:15:33,110
+covers CB performance valve covers um
+which are sted up I'll show you
+
+578
+00:15:33,110 --> 00:15:33,120
+
+ 
+
+579
+00:15:33,120 --> 00:15:36,910
+
+them stamped up claws buggies now
+
+580
+00:15:36,910 --> 00:15:36,920
+them stamped up claws buggies now
+ 
+
+581
+00:15:36,920 --> 00:15:39,430
+them stamped up claws buggies now
+apparently CB Performance used to be
+
+582
+00:15:39,430 --> 00:15:39,440
+apparently CB Performance used to be
+ 
+
+583
+00:15:39,440 --> 00:15:40,350
+apparently CB Performance used to be
+claw
+
+584
+00:15:40,350 --> 00:15:40,360
+claw
+ 
+
+585
+00:15:40,360 --> 00:15:43,749
+claw
+buggies many many years
+
+586
+00:15:43,749 --> 00:15:43,759
+buggies many many years
+ 
+
+587
+00:15:43,759 --> 00:15:47,829
+buggies many many years
+ago so these nuts once you've got the
+
+588
+00:15:47,829 --> 00:15:47,839
+ago so these nuts once you've got the
+ 
+
+589
+00:15:47,839 --> 00:15:50,110
+ago so these nuts once you've got the
+Rockers all finished you can wind in the
+
+590
+00:15:50,110 --> 00:15:50,120
+Rockers all finished you can wind in the
+ 
+
+591
+00:15:50,120 --> 00:15:53,350
+Rockers all finished you can wind in the
+studs to attach the valve covers I've
+
+592
+00:15:53,350 --> 00:15:53,360
+studs to attach the valve covers I've
+ 
+
+593
+00:15:53,360 --> 00:15:56,150
+studs to attach the valve covers I've
+never used aftermarket valve covers
+
+594
+00:15:56,150 --> 00:15:56,160
+never used aftermarket valve covers
+ 
+
+595
+00:15:56,160 --> 00:15:59,790
+never used aftermarket valve covers
+before ever always I've only ever used
+
+596
+00:15:59,790 --> 00:15:59,800
+before ever always I've only ever used
+ 
+
+597
+00:15:59,800 --> 00:16:01,670
+before ever always I've only ever used
+the stock type with the
+
+598
+00:16:01,670 --> 00:16:01,680
+the stock type with the
+ 
+
+599
+00:16:01,680 --> 00:16:03,949
+the stock type with the
+Bales 16 mil
+
+600
+00:16:03,949 --> 00:16:03,959
+Bales 16 mil
+ 
+
+601
+00:16:03,959 --> 00:16:06,150
+Bales 16 mil
+nuts 13
+
+602
+00:16:06,150 --> 00:16:06,160
+nuts 13
+ 
+
+603
+00:16:06,160 --> 00:16:11,350
+nuts 13
+footb give it snug down
+
+604
+00:16:11,350 --> 00:16:11,360
+
+ 
+
+605
+00:16:11,360 --> 00:16:18,269
+
+first so not very tight at
+
+606
+00:16:18,269 --> 00:16:18,279
+
+ 
+
+607
+00:16:18,279 --> 00:16:20,590
+
+all so you can
+
+608
+00:16:20,590 --> 00:16:20,600
+all so you can
+ 
+
+609
+00:16:20,600 --> 00:16:23,790
+all so you can
+see you can see the tool is in place I'm
+
+610
+00:16:23,790 --> 00:16:23,800
+see you can see the tool is in place I'm
+ 
+
+611
+00:16:23,800 --> 00:16:25,350
+see you can see the tool is in place I'm
+just going to wind it
+
+612
+00:16:25,350 --> 00:16:25,360
+just going to wind it
+ 
+
+613
+00:16:25,360 --> 00:16:28,670
+just going to wind it
+out and because I'm running Chrome aloy
+
+614
+00:16:28,670 --> 00:16:28,680
+out and because I'm running Chrome aloy
+ 
+
+615
+00:16:28,680 --> 00:16:31,910
+out and because I'm running Chrome aloy
+push
+
+616
+00:16:31,910 --> 00:16:31,920
+
+ 
+
+617
+00:16:31,920 --> 00:16:35,870
+
+rods you set the Lash to zero but you
+
+618
+00:16:35,870 --> 00:16:35,880
+rods you set the Lash to zero but you
+ 
+
+619
+00:16:35,880 --> 00:16:37,710
+rods you set the Lash to zero but you
+set it so that you can just turn with
+
+620
+00:16:37,710 --> 00:16:37,720
+set it so that you can just turn with
+ 
+
+621
+00:16:37,720 --> 00:16:39,470
+set it so that you can just turn with
+your
+
+622
+00:16:39,470 --> 00:16:39,480
+your
+ 
+
+623
+00:16:39,480 --> 00:16:42,670
+your
+fingers the
+
+624
+00:16:42,670 --> 00:16:42,680
+
+ 
+
+625
+00:16:42,680 --> 00:16:45,710
+
+rod so I'm just going to tighten
+
+626
+00:16:45,710 --> 00:16:45,720
+rod so I'm just going to tighten
+ 
+
+627
+00:16:45,720 --> 00:16:54,350
+rod so I'm just going to tighten
+up the Locking knot on the
+
+628
+00:16:54,350 --> 00:16:54,360
+
+ 
+
+629
+00:16:54,360 --> 00:17:09,870
+
+tool you can make your own one of these
+
+630
+00:17:09,870 --> 00:17:09,880
+
+ 
+
+631
+00:17:09,880 --> 00:17:11,590
+
+hasn't got to be that precise at the
+
+632
+00:17:11,590 --> 00:17:11,600
+hasn't got to be that precise at the
+ 
+
+633
+00:17:11,600 --> 00:17:20,029
+hasn't got to be that precise at the
+moment so there we
+
+634
+00:17:20,029 --> 00:17:20,039
+
+ 
+
+635
+00:17:20,039 --> 00:17:22,549
+
+go I've also got my degree wheel on
+
+636
+00:17:22,549 --> 00:17:22,559
+go I've also got my degree wheel on
+ 
+
+637
+00:17:22,559 --> 00:17:23,949
+go I've also got my degree wheel on
+instead of the pulley
+
+638
+00:17:23,949 --> 00:17:23,959
+instead of the pulley
+ 
+
+639
+00:17:23,959 --> 00:17:28,950
+instead of the pulley
+now zeroed in at top dead center
+
+640
+00:17:28,950 --> 00:17:28,960
+now zeroed in at top dead center
+ 
+
+641
+00:17:28,960 --> 00:17:30,350
+now zeroed in at top dead center
+now the reason I've got the degree wheel
+
+642
+00:17:30,350 --> 00:17:30,360
+now the reason I've got the degree wheel
+ 
+
+643
+00:17:30,360 --> 00:17:32,870
+now the reason I've got the degree wheel
+on is because when I was working out the
+
+644
+00:17:32,870 --> 00:17:32,880
+on is because when I was working out the
+ 
+
+645
+00:17:32,880 --> 00:17:37,470
+on is because when I was working out the
+cam timing I also measured when exactly
+
+646
+00:17:37,470 --> 00:17:37,480
+cam timing I also measured when exactly
+ 
+
+647
+00:17:37,480 --> 00:17:41,070
+cam timing I also measured when exactly
+50% of the lift is and I wrote that down
+
+648
+00:17:41,070 --> 00:17:41,080
+50% of the lift is and I wrote that down
+ 
+
+649
+00:17:41,080 --> 00:17:44,190
+50% of the lift is and I wrote that down
+um I think it was 22 and a half degrees
+
+650
+00:17:44,190 --> 00:17:44,200
+um I think it was 22 and a half degrees
+ 
+
+651
+00:17:44,200 --> 00:17:46,830
+um I think it was 22 and a half degrees
+I'll get my book out um after top dead
+
+652
+00:17:46,830 --> 00:17:46,840
+I'll get my book out um after top dead
+ 
+
+653
+00:17:46,840 --> 00:17:48,630
+I'll get my book out um after top dead
+sensor but I'm going to measure it on
+
+654
+00:17:48,630 --> 00:17:48,640
+sensor but I'm going to measure it on
+ 
+
+655
+00:17:48,640 --> 00:17:50,430
+sensor but I'm going to measure it on
+the valve
+
+656
+00:17:50,430 --> 00:17:50,440
+the valve
+ 
+
+657
+00:17:50,440 --> 00:17:53,710
+the valve
+spring find the halfway point and then
+
+658
+00:17:53,710 --> 00:17:53,720
+spring find the halfway point and then
+ 
+
+659
+00:17:53,720 --> 00:17:55,270
+spring find the halfway point and then
+I'm going to see if that's the same
+
+660
+00:17:55,270 --> 00:17:55,280
+I'm going to see if that's the same
+ 
+
+661
+00:17:55,280 --> 00:17:57,190
+I'm going to see if that's the same
+degrees it should be the same degrees
+
+662
+00:17:57,190 --> 00:17:57,200
+degrees it should be the same degrees
+ 
+
+663
+00:17:57,200 --> 00:17:58,510
+degrees it should be the same degrees
+there's no you don't have to do that at
+
+664
+00:17:58,510 --> 00:17:58,520
+there's no you don't have to do that at
+ 
+
+665
+00:17:58,520 --> 00:18:00,870
+there's no you don't have to do that at
+all just curious to see if that works
+
+666
+00:18:00,870 --> 00:18:00,880
+all just curious to see if that works
+ 
+
+667
+00:18:00,880 --> 00:18:05,070
+all just curious to see if that works
+out the
+
+668
+00:18:05,070 --> 00:18:05,080
+
+ 
+
+669
+00:18:05,080 --> 00:18:07,350
+
+same this is the first time I'm ever
+
+670
+00:18:07,350 --> 00:18:07,360
+same this is the first time I'm ever
+ 
+
+671
+00:18:07,360 --> 00:18:10,950
+same this is the first time I'm ever
+doing this
+
+672
+00:18:10,950 --> 00:18:10,960
+
+ 
+
+673
+00:18:10,960 --> 00:18:12,870
+
+procedure it's the first time ever doing
+
+674
+00:18:12,870 --> 00:18:12,880
+procedure it's the first time ever doing
+ 
+
+675
+00:18:12,880 --> 00:18:13,909
+procedure it's the first time ever doing
+this
+
+676
+00:18:13,909 --> 00:18:13,919
+this
+ 
+
+677
+00:18:13,919 --> 00:18:19,710
+this
+procedure so bear with me we have the
+
+678
+00:18:19,710 --> 00:18:19,720
+procedure so bear with me we have the
+ 
+
+679
+00:18:19,720 --> 00:18:24,110
+procedure so bear with me we have the
+Lash on The Rocker set to zero we're on
+
+680
+00:18:24,110 --> 00:18:24,120
+Lash on The Rocker set to zero we're on
+ 
+
+681
+00:18:24,120 --> 00:18:25,870
+Lash on The Rocker set to zero we're on
+clock sector zero and we're at top toad
+
+682
+00:18:25,870 --> 00:18:25,880
+clock sector zero and we're at top toad
+ 
+
+683
+00:18:25,880 --> 00:18:28,950
+clock sector zero and we're at top toad
+sensor
+
+684
+00:18:28,950 --> 00:18:28,960
+
+ 
+
+685
+00:18:28,960 --> 00:18:30,909
+
+number one so I'm going to turn the
+
+686
+00:18:30,909 --> 00:18:30,919
+number one so I'm going to turn the
+ 
+
+687
+00:18:30,919 --> 00:18:34,390
+number one so I'm going to turn the
+engine over I'm going to watch the valve
+
+688
+00:18:34,390 --> 00:18:34,400
+engine over I'm going to watch the valve
+ 
+
+689
+00:18:34,400 --> 00:18:36,750
+engine over I'm going to watch the valve
+open on the ding Cas I'm going to count
+
+690
+00:18:36,750 --> 00:18:36,760
+open on the ding Cas I'm going to count
+ 
+
+691
+00:18:36,760 --> 00:18:39,710
+open on the ding Cas I'm going to count
+the revolutions and find the measurement
+
+692
+00:18:39,710 --> 00:18:39,720
+the revolutions and find the measurement
+ 
+
+693
+00:18:39,720 --> 00:18:44,110
+the revolutions and find the measurement
+for maximum lift one
+
+694
+00:18:44,110 --> 00:18:44,120
+for maximum lift one
+ 
+
+695
+00:18:44,120 --> 00:18:49,110
+for maximum lift one
+two 3 4
+
+696
+00:18:49,110 --> 00:18:49,120
+two 3 4
+ 
+
+697
+00:18:49,120 --> 00:18:54,830
+two 3 4
+5 6 7
+
+698
+00:18:54,830 --> 00:18:54,840
+
+ 
+
+699
+00:18:54,840 --> 00:18:56,950
+
+8
+
+700
+00:18:56,950 --> 00:18:56,960
+8
+ 
+
+701
+00:18:56,960 --> 00:19:15,270
+8
+9 10
+
+702
+00:19:15,270 --> 00:19:15,280
+
+ 
+
+703
+00:19:15,280 --> 00:19:17,909
+
+10.8
+
+704
+00:19:17,909 --> 00:19:17,919
+10.8
+ 
+
+705
+00:19:17,919 --> 00:19:21,070
+10.8
+10.8 so half of
+
+706
+00:19:21,070 --> 00:19:21,080
+10.8 so half of
+ 
+
+707
+00:19:21,080 --> 00:19:25,590
+10.8 so half of
+10.8 is 5.4 that's 50% lift so we'll
+
+708
+00:19:25,590 --> 00:19:25,600
+10.8 is 5.4 that's 50% lift so we'll
+ 
+
+709
+00:19:25,600 --> 00:19:27,430
+10.8 is 5.4 that's 50% lift so we'll
+back it
+
+710
+00:19:27,430 --> 00:19:27,440
+back it
+ 
+
+711
+00:19:27,440 --> 00:19:46,830
+back it
+off to zero E's said and
+
+712
+00:19:46,830 --> 00:19:46,840
+
+ 
+
+713
+00:19:46,840 --> 00:19:49,710
+
+done so the inaccuracy of my gauge you
+
+714
+00:19:49,710 --> 00:19:49,720
+done so the inaccuracy of my gauge you
+ 
+
+715
+00:19:49,720 --> 00:19:51,669
+done so the inaccuracy of my gauge you
+see now we're
+
+716
+00:19:51,669 --> 00:19:51,679
+see now we're
+ 
+
+717
+00:19:51,679 --> 00:19:54,110
+see now we're
+half no we are on zero
+
+718
+00:19:54,110 --> 00:19:54,120
+half no we are on zero
+ 
+
+719
+00:19:54,120 --> 00:19:56,230
+half no we are on zero
+there give it a flick and it's G back to
+
+720
+00:19:56,230 --> 00:19:56,240
+there give it a flick and it's G back to
+ 
+
+721
+00:19:56,240 --> 00:19:57,710
+there give it a flick and it's G back to
+zero so I'm going to turn the engine
+
+722
+00:19:57,710 --> 00:19:57,720
+zero so I'm going to turn the engine
+ 
+
+723
+00:19:57,720 --> 00:19:59,430
+zero so I'm going to turn the engine
+over again
+
+724
+00:19:59,430 --> 00:19:59,440
+over again
+ 
+
+725
+00:19:59,440 --> 00:20:00,789
+over again
+and when we get to half leftt I'm going
+
+726
+00:20:00,789 --> 00:20:00,799
+and when we get to half leftt I'm going
+ 
+
+727
+00:20:00,799 --> 00:20:08,390
+and when we get to half leftt I'm going
+to stop so I'm looking for
+
+728
+00:20:08,390 --> 00:20:08,400
+
+ 
+
+729
+00:20:08,400 --> 00:20:13,669
+
+5.4 one 2 3
+
+730
+00:20:13,669 --> 00:20:13,679
+5.4 one 2 3
+ 
+
+731
+00:20:13,679 --> 00:20:21,310
+5.4 one 2 3
+4
+
+732
+00:20:21,310 --> 00:20:21,320
+
+ 
+
+733
+00:20:21,320 --> 00:20:24,510
+
+5
+
+734
+00:20:24,510 --> 00:20:24,520
+
+ 
+
+735
+00:20:24,520 --> 00:20:26,750
+
+four there we
+
+736
+00:20:26,750 --> 00:20:26,760
+four there we
+ 
+
+737
+00:20:26,760 --> 00:20:30,390
+four there we
+go now we have a look at The Rocker
+
+738
+00:20:30,390 --> 00:20:30,400
+go now we have a look at The Rocker
+ 
+
+739
+00:20:30,400 --> 00:20:33,190
+go now we have a look at The Rocker
+on I could have chosen the exhaust to
+
+740
+00:20:33,190 --> 00:20:33,200
+on I could have chosen the exhaust to
+ 
+
+741
+00:20:33,200 --> 00:20:34,470
+on I could have chosen the exhaust to
+start on could there rather than the
+
+742
+00:20:34,470 --> 00:20:34,480
+start on could there rather than the
+ 
+
+743
+00:20:34,480 --> 00:20:36,470
+start on could there rather than the
+inlet would have been easy to see but
+
+744
+00:20:36,470 --> 00:20:36,480
+inlet would have been easy to see but
+ 
+
+745
+00:20:36,480 --> 00:20:39,149
+inlet would have been easy to see but
+what we're looking for we're looking
+
+746
+00:20:39,149 --> 00:20:39,159
+what we're looking for we're looking
+ 
+
+747
+00:20:39,159 --> 00:20:42,990
+what we're looking for we're looking
+for the bottom of the cup which the push
+
+748
+00:20:42,990 --> 00:20:43,000
+for the bottom of the cup which the push
+ 
+
+749
+00:20:43,000 --> 00:20:44,029
+for the bottom of the cup which the push
+rod sits
+
+750
+00:20:44,029 --> 00:20:44,039
+rod sits
+ 
+
+751
+00:20:44,039 --> 00:20:46,990
+rod sits
+in and the
+
+752
+00:20:46,990 --> 00:20:47,000
+in and the
+ 
+
+753
+00:20:47,000 --> 00:20:52,870
+in and the
+tip of the valve to be level with the
+
+754
+00:20:52,870 --> 00:20:52,880
+tip of the valve to be level with the
+ 
+
+755
+00:20:52,880 --> 00:20:57,190
+tip of the valve to be level with the
+top of the head and I'm eyeballing it
+
+756
+00:20:57,190 --> 00:20:57,200
+top of the head and I'm eyeballing it
+ 
+
+757
+00:20:57,200 --> 00:20:59,950
+top of the head and I'm eyeballing it
+here
+
+758
+00:20:59,950 --> 00:20:59,960
+here
+ 
+
+759
+00:20:59,960 --> 00:21:01,950
+here
+and
+
+760
+00:21:01,950 --> 00:21:01,960
+and
+ 
+
+761
+00:21:01,960 --> 00:21:05,310
+and
+we we're miles off we're miles off so
+
+762
+00:21:05,310 --> 00:21:05,320
+we we're miles off we're miles off so
+ 
+
+763
+00:21:05,320 --> 00:21:08,270
+we we're miles off we're miles off so
+it's a lot
+
+764
+00:21:08,270 --> 00:21:08,280
+
+ 
+
+765
+00:21:08,280 --> 00:21:11,430
+
+lower at the push rod
+
+766
+00:21:11,430 --> 00:21:11,440
+lower at the push rod
+ 
+
+767
+00:21:11,440 --> 00:21:15,430
+lower at the push rod
+end so I was hoping I hav really thought
+
+768
+00:21:15,430 --> 00:21:15,440
+end so I was hoping I hav really thought
+ 
+
+769
+00:21:15,440 --> 00:21:21,470
+end so I was hoping I hav really thought
+about it I was hoping by
+
+770
+00:21:21,470 --> 00:21:21,480
+
+ 
+
+771
+00:21:21,480 --> 00:21:26,510
+
+adjusting the push
+
+772
+00:21:26,510 --> 00:21:26,520
+
+ 
+
+773
+00:21:26,520 --> 00:21:29,350
+
+rod um you
+
+774
+00:21:29,350 --> 00:21:29,360
+rod um you
+ 
+
+775
+00:21:29,360 --> 00:21:31,549
+rod um you
+could adjust this but it's the shims
+
+776
+00:21:31,549 --> 00:21:31,559
+could adjust this but it's the shims
+ 
+
+777
+00:21:31,559 --> 00:21:32,909
+could adjust this but it's the shims
+that are going to do it so I need to put
+
+778
+00:21:32,909 --> 00:21:32,919
+that are going to do it so I need to put
+ 
+
+779
+00:21:32,919 --> 00:21:35,269
+that are going to do it so I need to put
+a stack of shims take this all apart put
+
+780
+00:21:35,269 --> 00:21:35,279
+a stack of shims take this all apart put
+ 
+
+781
+00:21:35,279 --> 00:21:36,230
+a stack of shims take this all apart put
+a stack of
+
+782
+00:21:36,230 --> 00:21:36,240
+a stack of
+ 
+
+783
+00:21:36,240 --> 00:21:38,190
+a stack of
+shims
+
+784
+00:21:38,190 --> 00:21:38,200
+shims
+ 
+
+785
+00:21:38,200 --> 00:21:39,909
+shims
+underneath the
+
+786
+00:21:39,909 --> 00:21:39,919
+underneath the
+ 
+
+787
+00:21:39,919 --> 00:21:43,350
+underneath the
+rocker to lift it
+
+788
+00:21:43,350 --> 00:21:43,360
+rocker to lift it
+ 
+
+789
+00:21:43,360 --> 00:21:48,310
+rocker to lift it
+up in order to create more height so
+
+790
+00:21:48,310 --> 00:21:48,320
+up in order to create more height so
+ 
+
+791
+00:21:48,320 --> 00:21:51,070
+up in order to create more height so
+that this is higher in comparison to the
+
+792
+00:21:51,070 --> 00:21:51,080
+that this is higher in comparison to the
+ 
+
+793
+00:21:51,080 --> 00:21:55,110
+that this is higher in comparison to the
+valve which will always remain
+
+794
+00:21:55,110 --> 00:21:55,120
+
+ 
+
+795
+00:21:55,120 --> 00:21:58,630
+
+staticor set zero had to lengthen the
+
+796
+00:21:58,630 --> 00:21:58,640
+staticor set zero had to lengthen the
+ 
+
+797
+00:21:58,640 --> 00:22:01,029
+staticor set zero had to lengthen the
+push rod lash is set to zero top dead
+
+798
+00:22:01,029 --> 00:22:01,039
+push rod lash is set to zero top dead
+ 
+
+799
+00:22:01,039 --> 00:22:04,510
+push rod lash is set to zero top dead
+center on the engine three shims each
+
+800
+00:22:04,510 --> 00:22:04,520
+center on the engine three shims each
+ 
+
+801
+00:22:04,520 --> 00:22:08,870
+center on the engine three shims each
+side so I've put three shims
+
+802
+00:22:08,870 --> 00:22:08,880
+
+ 
+
+803
+00:22:08,880 --> 00:22:10,640
+
+in turn the engine
+
+804
+00:22:10,640 --> 00:22:10,650
+in turn the engine
+ 
+
+805
+00:22:10,650 --> 00:22:11,830
+in turn the engine
+[Music]
+
+806
+00:22:11,830 --> 00:22:11,840
+[Music]
+ 
+
+807
+00:22:11,840 --> 00:22:14,870
+[Music]
+over count the number of revolutions
+
+808
+00:22:14,870 --> 00:22:14,880
+over count the number of revolutions
+ 
+
+809
+00:22:14,880 --> 00:22:17,070
+over count the number of revolutions
+again just going to double check the
+
+810
+00:22:17,070 --> 00:22:17,080
+again just going to double check the
+ 
+
+811
+00:22:17,080 --> 00:22:18,470
+again just going to double check the
+maximum lift again might as well whilst
+
+812
+00:22:18,470 --> 00:22:18,480
+maximum lift again might as well whilst
+ 
+
+813
+00:22:18,480 --> 00:22:22,390
+maximum lift again might as well whilst
+we're here doing it
+
+814
+00:22:22,390 --> 00:22:22,400
+we're here doing it
+ 
+
+815
+00:22:22,400 --> 00:22:26,070
+we're here doing it
+again one two
+
+816
+00:22:26,070 --> 00:22:26,080
+again one two
+ 
+
+817
+00:22:26,080 --> 00:22:30,110
+again one two
+three four five
+
+818
+00:22:30,110 --> 00:22:30,120
+three four five
+ 
+
+819
+00:22:30,120 --> 00:22:32,750
+three four five
+six
+
+820
+00:22:32,750 --> 00:22:32,760
+six
+ 
+
+821
+00:22:32,760 --> 00:22:34,750
+six
+seven
+
+822
+00:22:34,750 --> 00:22:34,760
+seven
+ 
+
+823
+00:22:34,760 --> 00:22:43,070
+seven
+eight it's getting
+
+824
+00:22:43,070 --> 00:22:43,080
+
+ 
+
+825
+00:22:43,080 --> 00:22:46,070
+
+sticky oh it slipped off the edge of the
+
+826
+00:22:46,070 --> 00:22:46,080
+sticky oh it slipped off the edge of the
+ 
+
+827
+00:22:46,080 --> 00:22:55,070
+sticky oh it slipped off the edge of the
+uh heel so let's readjust
+
+828
+00:22:55,070 --> 00:22:55,080
+
+ 
+
+829
+00:22:55,080 --> 00:22:57,269
+
+the that's the problem we're doing it on
+
+830
+00:22:57,269 --> 00:22:57,279
+the that's the problem we're doing it on
+ 
+
+831
+00:22:57,279 --> 00:23:02,350
+the that's the problem we're doing it on
+the heel
+
+832
+00:23:02,350 --> 00:23:02,360
+
+ 
+
+833
+00:23:02,360 --> 00:23:03,710
+
+it's traveling in a sort of Arc so I
+
+834
+00:23:03,710 --> 00:23:03,720
+it's traveling in a sort of Arc so I
+ 
+
+835
+00:23:03,720 --> 00:23:15,669
+it's traveling in a sort of Arc so I
+should really sort
+
+836
+00:23:15,669 --> 00:23:15,679
+
+ 
+
+837
+00:23:15,679 --> 00:23:17,909
+
+of there's got to be a better invention
+
+838
+00:23:17,909 --> 00:23:17,919
+of there's got to be a better invention
+ 
+
+839
+00:23:17,919 --> 00:23:24,029
+of there's got to be a better invention
+than these stupid things isn't
+
+840
+00:23:24,029 --> 00:23:24,039
+
+ 
+
+841
+00:23:24,039 --> 00:23:25,870
+
+there's got to come up with something
+
+842
+00:23:25,870 --> 00:23:25,880
+there's got to come up with something
+ 
+
+843
+00:23:25,880 --> 00:23:29,669
+there's got to come up with something
+better
+
+844
+00:23:29,669 --> 00:23:29,679
+
+ 
+
+845
+00:23:29,679 --> 00:23:31,789
+
+I'm guessing if I've got enough preload
+
+846
+00:23:31,789 --> 00:23:31,799
+I'm guessing if I've got enough preload
+ 
+
+847
+00:23:31,799 --> 00:23:41,789
+I'm guessing if I've got enough preload
+in there
+
+848
+00:23:41,789 --> 00:23:41,799
+
+ 
+
+849
+00:23:41,799 --> 00:23:44,390
+
+now there we
+
+850
+00:23:44,390 --> 00:23:44,400
+now there we
+ 
+
+851
+00:23:44,400 --> 00:23:52,269
+now there we
+go back we
+
+852
+00:23:52,269 --> 00:23:52,279
+
+ 
+
+853
+00:23:52,279 --> 00:23:54,549
+
+go yeah not enough
+
+854
+00:23:54,549 --> 00:23:54,559
+go yeah not enough
+ 
+
+855
+00:23:54,559 --> 00:24:00,909
+go yeah not enough
+preload God damn it
+
+856
+00:24:00,909 --> 00:24:00,919
+
+ 
+
+857
+00:24:00,919 --> 00:24:07,590
+
+God damn
+
+858
+00:24:07,590 --> 00:24:07,600
+
+ 
+
+859
+00:24:07,600 --> 00:24:13,669
+
+it need some better
+
+860
+00:24:13,669 --> 00:24:13,679
+
+ 
+
+861
+00:24:13,679 --> 00:24:17,070
+
+tools well need a better Dar
+
+862
+00:24:17,070 --> 00:24:17,080
+tools well need a better Dar
+ 
+
+863
+00:24:17,080 --> 00:24:19,390
+tools well need a better Dar
+indicator and with enough travel and a
+
+864
+00:24:19,390 --> 00:24:19,400
+indicator and with enough travel and a
+ 
+
+865
+00:24:19,400 --> 00:24:30,430
+indicator and with enough travel and a
+better stand a
+
+866
+00:24:30,430 --> 00:24:30,440
+
+ 
+
+867
+00:24:30,440 --> 00:24:33,950
+
+yeah it's such in the cusp of the amount
+
+868
+00:24:33,950 --> 00:24:33,960
+yeah it's such in the cusp of the amount
+ 
+
+869
+00:24:33,960 --> 00:24:36,070
+yeah it's such in the cusp of the amount
+of travel I've got to really just get it
+
+870
+00:24:36,070 --> 00:24:36,080
+of travel I've got to really just get it
+ 
+
+871
+00:24:36,080 --> 00:24:37,990
+of travel I've got to really just get it
+on the edge of the
+
+872
+00:24:37,990 --> 00:24:38,000
+on the edge of the
+ 
+
+873
+00:24:38,000 --> 00:24:41,149
+on the edge of the
+travel as it w it bottom out before it
+
+874
+00:24:41,149 --> 00:24:41,159
+travel as it w it bottom out before it
+ 
+
+875
+00:24:41,159 --> 00:24:44,470
+travel as it w it bottom out before it
+gets to the top of the
+
+876
+00:24:44,470 --> 00:24:44,480
+
+ 
+
+877
+00:24:44,480 --> 00:24:48,029
+
+lift and then these hand Nails you going
+
+878
+00:24:48,029 --> 00:24:48,039
+lift and then these hand Nails you going
+ 
+
+879
+00:24:48,039 --> 00:24:49,710
+lift and then these hand Nails you going
+have tighten them up by hand you've got
+
+880
+00:24:49,710 --> 00:24:49,720
+have tighten them up by hand you've got
+ 
+
+881
+00:24:49,720 --> 00:24:50,590
+have tighten them up by hand you've got
+to
+
+882
+00:24:50,590 --> 00:24:50,600
+to
+ 
+
+883
+00:24:50,600 --> 00:24:56,789
+to
+use pair of
+
+884
+00:24:56,789 --> 00:24:56,799
+
+ 
+
+885
+00:24:56,799 --> 00:25:03,909
+
+pliers he
+
+886
+00:25:03,909 --> 00:25:03,919
+
+ 
+
+887
+00:25:03,919 --> 00:25:08,310
+
+here right let's try
+
+888
+00:25:08,310 --> 00:25:08,320
+
+ 
+
+889
+00:25:08,320 --> 00:25:13,230
+
+again one two 3
+
+890
+00:25:13,230 --> 00:25:13,240
+again one two 3
+ 
+
+891
+00:25:13,240 --> 00:25:18,549
+again one two 3
+4 5 six 7even
+
+892
+00:25:18,549 --> 00:25:18,559
+4 5 six 7even
+ 
+
+893
+00:25:18,559 --> 00:25:21,789
+4 5 six 7even
+8
+
+894
+00:25:21,789 --> 00:25:21,799
+
+ 
+
+895
+00:25:21,799 --> 00:25:24,789
+
+n 10 and it stopped at eight last one
+
+896
+00:25:24,789 --> 00:25:24,799
+n 10 and it stopped at eight last one
+ 
+
+897
+00:25:24,799 --> 00:25:29,269
+n 10 and it stopped at eight last one
+didn't it
+
+898
+00:25:29,269 --> 00:25:29,279
+
+ 
+
+899
+00:25:29,279 --> 00:25:30,549
+
+well that went up
+
+900
+00:25:30,549 --> 00:25:30,559
+well that went up
+ 
+
+901
+00:25:30,559 --> 00:25:32,909
+well that went up
+to 84
+
+902
+00:25:32,909 --> 00:25:32,919
+to 84
+ 
+
+903
+00:25:32,919 --> 00:25:36,630
+to 84
+so that is half lift of
+
+904
+00:25:36,630 --> 00:25:36,640
+so that is half lift of
+ 
+
+905
+00:25:36,640 --> 00:25:42,350
+so that is half lift of
+four sorry
+
+906
+00:25:42,350 --> 00:25:42,360
+
+ 
+
+907
+00:25:42,360 --> 00:25:51,029
+
+5.44 let's back to
+
+908
+00:25:51,029 --> 00:25:51,039
+
+ 
+
+909
+00:25:51,039 --> 00:25:57,230
+
+zero there we
+
+910
+00:25:57,230 --> 00:25:57,240
+
+ 
+
+911
+00:25:57,240 --> 00:26:08,669
+
+go 1 2 3 4 5 four four that's bang
+
+912
+00:26:08,669 --> 00:26:08,679
+
+ 
+
+913
+00:26:08,679 --> 00:26:17,070
+
+on eyeballing
+
+914
+00:26:17,070 --> 00:26:17,080
+
+ 
+
+915
+00:26:17,080 --> 00:26:23,909
+
+it and it's still
+
+916
+00:26:23,909 --> 00:26:23,919
+
+ 
+
+917
+00:26:23,919 --> 00:26:29,310
+
+low so eyeballing it this cut
+
+918
+00:26:29,310 --> 00:26:29,320
+low so eyeballing it this cut
+ 
+
+919
+00:26:29,320 --> 00:26:31,110
+low so eyeballing it this cut
+is still
+
+920
+00:26:31,110 --> 00:26:31,120
+is still
+ 
+
+921
+00:26:31,120 --> 00:26:33,750
+is still
+lower okay it's still
+
+922
+00:26:33,750 --> 00:26:33,760
+lower okay it's still
+ 
+
+923
+00:26:33,760 --> 00:26:37,029
+lower okay it's still
+lower than the valve stem so we need
+
+924
+00:26:37,029 --> 00:26:37,039
+lower than the valve stem so we need
+ 
+
+925
+00:26:37,039 --> 00:26:38,549
+lower than the valve stem so we need
+some more
+
+926
+00:26:38,549 --> 00:26:38,559
+some more
+ 
+
+927
+00:26:38,559 --> 00:26:41,590
+some more
+shims now this could be a
+
+928
+00:26:41,590 --> 00:26:41,600
+shims now this could be a
+ 
+
+929
+00:26:41,600 --> 00:26:43,389
+shims now this could be a
+problem
+
+930
+00:26:43,389 --> 00:26:43,399
+problem
+ 
+
+931
+00:26:43,399 --> 00:26:45,750
+problem
+because if I'm putting four shims on
+
+932
+00:26:45,750 --> 00:26:45,760
+because if I'm putting four shims on
+ 
+
+933
+00:26:45,760 --> 00:26:46,710
+because if I'm putting four shims on
+this
+
+934
+00:26:46,710 --> 00:26:46,720
+this
+ 
+
+935
+00:26:46,720 --> 00:26:49,029
+this
+side and I need to put four shims on the
+
+936
+00:26:49,029 --> 00:26:49,039
+side and I need to put four shims on the
+ 
+
+937
+00:26:49,039 --> 00:26:51,549
+side and I need to put four shims on the
+other side they haven't supplied enough
+
+938
+00:26:51,549 --> 00:26:51,559
+other side they haven't supplied enough
+ 
+
+939
+00:26:51,559 --> 00:26:53,789
+other side they haven't supplied enough
+shims they've only supplied enough for
+
+940
+00:26:53,789 --> 00:26:53,799
+shims they've only supplied enough for
+ 
+
+941
+00:26:53,799 --> 00:26:55,710
+shims they've only supplied enough for
+four on one side and three on the
+
+942
+00:26:55,710 --> 00:26:55,720
+four on one side and three on the
+ 
+
+943
+00:26:55,720 --> 00:26:59,710
+four on one side and three on the
+other so I'm going to have have
+
+944
+00:26:59,710 --> 00:26:59,720
+other so I'm going to have have
+ 
+
+945
+00:26:59,720 --> 00:27:02,269
+other so I'm going to have have
+to send out for some new shims if that's
+
+946
+00:27:02,269 --> 00:27:02,279
+to send out for some new shims if that's
+ 
+
+947
+00:27:02,279 --> 00:27:04,430
+to send out for some new shims if that's
+the
+
+948
+00:27:04,430 --> 00:27:04,440
+the
+ 
+
+949
+00:27:04,440 --> 00:27:08,909
+the
+case so with the valves half open so to
+
+950
+00:27:08,909 --> 00:27:08,919
+case so with the valves half open so to
+ 
+
+951
+00:27:08,919 --> 00:27:11,310
+case so with the valves half open so to
+speak I'm looking at the degree
+
+952
+00:27:11,310 --> 00:27:11,320
+speak I'm looking at the degree
+ 
+
+953
+00:27:11,320 --> 00:27:14,750
+speak I'm looking at the degree
+wheel and I
+
+954
+00:27:14,750 --> 00:27:14,760
+wheel and I
+ 
+
+955
+00:27:14,760 --> 00:27:18,750
+wheel and I
+am looking and it's
+
+956
+00:27:18,750 --> 00:27:18,760
+
+ 
+
+957
+00:27:18,760 --> 00:27:23,029
+
+about nearly 19 18.
+
+958
+00:27:23,029 --> 00:27:23,039
+about nearly 19 18.
+ 
+
+959
+00:27:23,039 --> 00:27:26,710
+about nearly 19 18.
+75° after top dead sensor and in my
+
+960
+00:27:26,710 --> 00:27:26,720
+75° after top dead sensor and in my
+ 
+
+961
+00:27:26,720 --> 00:27:28,590
+75° after top dead sensor and in my
+notes when I did the valve timing I've
+
+962
+00:27:28,590 --> 00:27:28,600
+notes when I did the valve timing I've
+ 
+
+963
+00:27:28,600 --> 00:27:30,870
+notes when I did the valve timing I've
+got 50% maximum
+
+964
+00:27:30,870 --> 00:27:30,880
+got 50% maximum
+ 
+
+965
+00:27:30,880 --> 00:27:34,149
+got 50% maximum
+lift at 22 and a half degrees top dead
+
+966
+00:27:34,149 --> 00:27:34,159
+lift at 22 and a half degrees top dead
+ 
+
+967
+00:27:34,159 --> 00:27:36,149
+lift at 22 and a half degrees top dead
+sensor so I'm just going to turn it
+
+968
+00:27:36,149 --> 00:27:36,159
+sensor so I'm just going to turn it
+ 
+
+969
+00:27:36,159 --> 00:27:38,669
+sensor so I'm just going to turn it
+around to there and see what happens
+
+970
+00:27:38,669 --> 00:27:38,679
+around to there and see what happens
+ 
+
+971
+00:27:38,679 --> 00:27:41,590
+around to there and see what happens
+going to move it to 22 and a half e sit
+
+972
+00:27:41,590 --> 00:27:41,600
+going to move it to 22 and a half e sit
+ 
+
+973
+00:27:41,600 --> 00:28:01,750
+going to move it to 22 and a half e sit
+done it's quite stiff
+
+974
+00:28:01,750 --> 00:28:01,760
+
+ 
+
+975
+00:28:01,760 --> 00:28:06,669
+
+22 and a half what it reading on
+
+976
+00:28:06,669 --> 00:28:06,679
+22 and a half what it reading on
+ 
+
+977
+00:28:06,679 --> 00:28:09,950
+22 and a half what it reading on
+there where are
+
+978
+00:28:09,950 --> 00:28:09,960
+there where are
+ 
+
+979
+00:28:09,960 --> 00:28:13,470
+there where are
+we that is closer to being level but
+
+980
+00:28:13,470 --> 00:28:13,480
+we that is closer to being level but
+ 
+
+981
+00:28:13,480 --> 00:28:15,310
+we that is closer to being level but
+still not
+
+982
+00:28:15,310 --> 00:28:15,320
+still not
+ 
+
+983
+00:28:15,320 --> 00:28:18,190
+still not
+level to another set of shims and since
+
+984
+00:28:18,190 --> 00:28:18,200
+level to another set of shims and since
+ 
+
+985
+00:28:18,200 --> 00:28:21,190
+level to another set of shims and since
+I'm went to get my notebook I noticed I
+
+986
+00:28:21,190 --> 00:28:21,200
+I'm went to get my notebook I noticed I
+ 
+
+987
+00:28:21,200 --> 00:28:22,310
+I'm went to get my notebook I noticed I
+noticed some of these shims were
+
+988
+00:28:22,310 --> 00:28:22,320
+noticed some of these shims were
+ 
+
+989
+00:28:22,320 --> 00:28:24,350
+noticed some of these shims were
+actually cuz they oiled up they were
+
+990
+00:28:24,350 --> 00:28:24,360
+actually cuz they oiled up they were
+ 
+
+991
+00:28:24,360 --> 00:28:27,110
+actually cuz they oiled up they were
+stuck together so I have got enough for
+
+992
+00:28:27,110 --> 00:28:27,120
+stuck together so I have got enough for
+ 
+
+993
+00:28:27,120 --> 00:28:31,830
+stuck together so I have got enough for
+four underneath each foot on each side
+
+994
+00:28:31,830 --> 00:28:31,840
+four underneath each foot on each side
+ 
+
+995
+00:28:31,840 --> 00:28:33,470
+four underneath each foot on each side
+so I'm going to put another shim on and
+
+996
+00:28:33,470 --> 00:28:33,480
+so I'm going to put another shim on and
+ 
+
+997
+00:28:33,480 --> 00:28:35,710
+so I'm going to put another shim on and
+we'll see where we are with
+
+998
+00:28:35,710 --> 00:28:35,720
+we'll see where we are with
+ 
+
+999
+00:28:35,720 --> 00:28:38,990
+we'll see where we are with
+geometry so I have four shims in and
+
+1000
+00:28:38,990 --> 00:28:39,000
+geometry so I have four shims in and
+ 
+
+1001
+00:28:39,000 --> 00:28:40,710
+geometry so I have four shims in and
+we're at half
+
+1002
+00:28:40,710 --> 00:28:40,720
+we're at half
+ 
+
+1003
+00:28:40,720 --> 00:28:44,509
+we're at half
+lift and it's it's really hard to to see
+
+1004
+00:28:44,509 --> 00:28:44,519
+lift and it's it's really hard to to see
+ 
+
+1005
+00:28:44,519 --> 00:28:46,909
+lift and it's it's really hard to to see
+on here but if I try and get level you
+
+1006
+00:28:46,909 --> 00:28:46,919
+on here but if I try and get level you
+ 
+
+1007
+00:28:46,919 --> 00:28:48,909
+on here but if I try and get level you
+can see the valve poking
+
+1008
+00:28:48,909 --> 00:28:48,919
+can see the valve poking
+ 
+
+1009
+00:28:48,919 --> 00:28:52,909
+can see the valve poking
+up on uh the inlet so
+
+1010
+00:28:52,909 --> 00:28:52,919
+up on uh the inlet so
+ 
+
+1011
+00:28:52,919 --> 00:28:56,830
+up on uh the inlet so
+here um and you can see the
+
+1012
+00:28:56,830 --> 00:28:56,840
+here um and you can see the
+ 
+
+1013
+00:28:56,840 --> 00:28:59,950
+here um and you can see the
+bottom of the valve cup if I drop to the
+
+1014
+00:28:59,950 --> 00:28:59,960
+bottom of the valve cup if I drop to the
+ 
+
+1015
+00:28:59,960 --> 00:29:01,310
+bottom of the valve cup if I drop to the
+same
+
+1016
+00:29:01,310 --> 00:29:01,320
+same
+ 
+
+1017
+00:29:01,320 --> 00:29:03,750
+same
+level poking up and they're about the
+
+1018
+00:29:03,750 --> 00:29:03,760
+level poking up and they're about the
+ 
+
+1019
+00:29:03,760 --> 00:29:06,669
+level poking up and they're about the
+same I mean you just eyeball this I mean
+
+1020
+00:29:06,669 --> 00:29:06,679
+same I mean you just eyeball this I mean
+ 
+
+1021
+00:29:06,679 --> 00:29:09,070
+same I mean you just eyeball this I mean
+you could get really anal and somehow
+
+1022
+00:29:09,070 --> 00:29:09,080
+you could get really anal and somehow
+ 
+
+1023
+00:29:09,080 --> 00:29:12,149
+you could get really anal and somehow
+make a gauge that runs off the flat the
+
+1024
+00:29:12,149 --> 00:29:12,159
+make a gauge that runs off the flat the
+ 
+
+1025
+00:29:12,159 --> 00:29:14,230
+make a gauge that runs off the flat the
+head there and measure it but you're
+
+1026
+00:29:14,230 --> 00:29:14,240
+head there and measure it but you're
+ 
+
+1027
+00:29:14,240 --> 00:29:15,710
+head there and measure it but you're
+just supposed to eyeball it so a half
+
+1028
+00:29:15,710 --> 00:29:15,720
+just supposed to eyeball it so a half
+ 
+
+1029
+00:29:15,720 --> 00:29:18,710
+just supposed to eyeball it so a half
+lift we have the correct rocker
+
+1030
+00:29:18,710 --> 00:29:18,720
+lift we have the correct rocker
+ 
+
+1031
+00:29:18,720 --> 00:29:21,830
+lift we have the correct rocker
+geometry so I know my push rod
+
+1032
+00:29:21,830 --> 00:29:21,840
+geometry so I know my push rod
+ 
+
+1033
+00:29:21,840 --> 00:29:24,269
+geometry so I know my push rod
+length and I'm going to test
+
+1034
+00:29:24,269 --> 00:29:24,279
+length and I'm going to test
+ 
+
+1035
+00:29:24,279 --> 00:29:26,669
+length and I'm going to test
+that on the
+
+1036
+00:29:26,669 --> 00:29:26,679
+that on the
+ 
+
+1037
+00:29:26,679 --> 00:29:30,789
+that on the
+exhaust and once I've done that I will
+
+1038
+00:29:30,789 --> 00:29:30,799
+exhaust and once I've done that I will
+ 
+
+1039
+00:29:30,799 --> 00:29:32,789
+exhaust and once I've done that I will
+you'll get a clearer look of what the
+
+1040
+00:29:32,789 --> 00:29:32,799
+you'll get a clearer look of what the
+ 
+
+1041
+00:29:32,799 --> 00:29:34,549
+you'll get a clearer look of what the
+rocket geometry should look
+
+1042
+00:29:34,549 --> 00:29:34,559
+rocket geometry should look
+ 
+
+1043
+00:29:34,559 --> 00:29:36,870
+rocket geometry should look
+like tricky for me to get the tripod in
+
+1044
+00:29:36,870 --> 00:29:36,880
+like tricky for me to get the tripod in
+ 
+
+1045
+00:29:36,880 --> 00:29:37,950
+like tricky for me to get the tripod in
+here so you're going to have to deal
+
+1046
+00:29:37,950 --> 00:29:37,960
+here so you're going to have to deal
+ 
+
+1047
+00:29:37,960 --> 00:29:40,870
+here so you're going to have to deal
+with handheld so here's the exhaust
+
+1048
+00:29:40,870 --> 00:29:40,880
+with handheld so here's the exhaust
+ 
+
+1049
+00:29:40,880 --> 00:29:43,909
+with handheld so here's the exhaust
+rocker and that's at half lift
+
+1050
+00:29:43,909 --> 00:29:43,919
+rocker and that's at half lift
+ 
+
+1051
+00:29:43,919 --> 00:29:45,870
+rocker and that's at half lift
+exactly and you can see the bottom of
+
+1052
+00:29:45,870 --> 00:29:45,880
+exactly and you can see the bottom of
+ 
+
+1053
+00:29:45,880 --> 00:29:50,389
+exactly and you can see the bottom of
+the cup is level with the top of the
+
+1054
+00:29:50,389 --> 00:29:50,399
+the cup is level with the top of the
+ 
+
+1055
+00:29:50,399 --> 00:29:51,669
+the cup is level with the top of the
+valve
+
+1056
+00:29:51,669 --> 00:29:51,679
+valve
+ 
+
+1057
+00:29:51,679 --> 00:29:54,190
+valve
+stem so four
+
+1058
+00:29:54,190 --> 00:29:54,200
+stem so four
+ 
+
+1059
+00:29:54,200 --> 00:29:56,750
+stem so four
+shims has set the geometry on this side
+
+1060
+00:29:56,750 --> 00:29:56,760
+shims has set the geometry on this side
+ 
+
+1061
+00:29:56,760 --> 00:29:59,190
+shims has set the geometry on this side
+perfectly brilliantly well
+
+1062
+00:29:59,190 --> 00:29:59,200
+perfectly brilliantly well
+ 
+
+1063
+00:29:59,200 --> 00:30:01,110
+perfectly brilliantly well
+and they also have a push rod
+
+1064
+00:30:01,110 --> 00:30:01,120
+and they also have a push rod
+ 
+
+1065
+00:30:01,120 --> 00:30:03,430
+and they also have a push rod
+length The Rocker geometry is set that
+
+1066
+00:30:03,430 --> 00:30:03,440
+length The Rocker geometry is set that
+ 
+
+1067
+00:30:03,440 --> 00:30:05,669
+length The Rocker geometry is set that
+was a lot easier than I thought it was
+
+1068
+00:30:05,669 --> 00:30:05,679
+was a lot easier than I thought it was
+ 
+
+1069
+00:30:05,679 --> 00:30:07,710
+was a lot easier than I thought it was
+going to be me a lot of toing and
+
+1070
+00:30:07,710 --> 00:30:07,720
+going to be me a lot of toing and
+ 
+
+1071
+00:30:07,720 --> 00:30:12,750
+going to be me a lot of toing and
+throwing building up the Rockers and uh
+
+1072
+00:30:12,750 --> 00:30:12,760
+throwing building up the Rockers and uh
+ 
+
+1073
+00:30:12,760 --> 00:30:14,669
+throwing building up the Rockers and uh
+putting different number of shims on to
+
+1074
+00:30:14,669 --> 00:30:14,679
+putting different number of shims on to
+ 
+
+1075
+00:30:14,679 --> 00:30:16,549
+putting different number of shims on to
+get the geometry but it's relatively
+
+1076
+00:30:16,549 --> 00:30:16,559
+get the geometry but it's relatively
+ 
+
+1077
+00:30:16,559 --> 00:30:18,070
+get the geometry but it's relatively
+straightforward I mean you just got to
+
+1078
+00:30:18,070 --> 00:30:18,080
+straightforward I mean you just got to
+ 
+
+1079
+00:30:18,080 --> 00:30:19,310
+straightforward I mean you just got to
+eyeball it
+
+1080
+00:30:19,310 --> 00:30:19,320
+eyeball it
+ 
+
+1081
+00:30:19,320 --> 00:30:21,750
+eyeball it
+really so what I'll do is I've got got
+
+1082
+00:30:21,750 --> 00:30:21,760
+really so what I'll do is I've got got
+ 
+
+1083
+00:30:21,760 --> 00:30:23,909
+really so what I'll do is I've got got
+one side done so I'll spin the engine
+
+1084
+00:30:23,909 --> 00:30:23,919
+one side done so I'll spin the engine
+ 
+
+1085
+00:30:23,919 --> 00:30:27,310
+one side done so I'll spin the engine
+over I've got a push rod length set so
+
+1086
+00:30:27,310 --> 00:30:27,320
+over I've got a push rod length set so
+ 
+
+1087
+00:30:27,320 --> 00:30:28,350
+over I've got a push rod length set so
+hopefully that's going to be good for
+
+1088
+00:30:28,350 --> 00:30:28,360
+hopefully that's going to be good for
+ 
+
+1089
+00:30:28,360 --> 00:30:30,269
+hopefully that's going to be good for
+the other side as well and we'll look at
+
+1090
+00:30:30,269 --> 00:30:30,279
+the other side as well and we'll look at
+ 
+
+1091
+00:30:30,279 --> 00:30:33,350
+the other side as well and we'll look at
+rocker geometry on the other side so
+
+1092
+00:30:33,350 --> 00:30:33,360
+rocker geometry on the other side so
+ 
+
+1093
+00:30:33,360 --> 00:30:35,750
+rocker geometry on the other side so
+here's the three four side it's worth
+
+1094
+00:30:35,750 --> 00:30:35,760
+here's the three four side it's worth
+ 
+
+1095
+00:30:35,760 --> 00:30:38,389
+here's the three four side it's worth
+noting that the
+
+1096
+00:30:38,389 --> 00:30:38,399
+noting that the
+ 
+
+1097
+00:30:38,399 --> 00:30:41,310
+noting that the
+shimming between the rocker arms and the
+
+1098
+00:30:41,310 --> 00:30:41,320
+shimming between the rocker arms and the
+ 
+
+1099
+00:30:41,320 --> 00:30:43,350
+shimming between the rocker arms and the
+stand and the
+
+1100
+00:30:43,350 --> 00:30:43,360
+stand and the
+ 
+
+1101
+00:30:43,360 --> 00:30:46,430
+stand and the
+spacer is completely different to the
+
+1102
+00:30:46,430 --> 00:30:46,440
+spacer is completely different to the
+ 
+
+1103
+00:30:46,440 --> 00:30:49,509
+spacer is completely different to the
+one two side I mean I started there and
+
+1104
+00:30:49,509 --> 00:30:49,519
+one two side I mean I started there and
+ 
+
+1105
+00:30:49,519 --> 00:30:52,190
+one two side I mean I started there and
+it was pretty close but I noticed there
+
+1106
+00:30:52,190 --> 00:30:52,200
+it was pretty close but I noticed there
+ 
+
+1107
+00:30:52,200 --> 00:30:55,470
+it was pretty close but I noticed there
+was a lot more play so wider shims were
+
+1108
+00:30:55,470 --> 00:30:55,480
+was a lot more play so wider shims were
+ 
+
+1109
+00:30:55,480 --> 00:30:57,269
+was a lot more play so wider shims were
+needed and the shims needed in different
+
+1110
+00:30:57,269 --> 00:30:57,279
+needed and the shims needed in different
+ 
+
+1111
+00:30:57,279 --> 00:30:58,470
+needed and the shims needed in different
+places
+
+1112
+00:30:58,470 --> 00:30:58,480
+places
+ 
+
+1113
+00:30:58,480 --> 00:31:01,750
+places
+to get the adjusters offset nicely
+
+1114
+00:31:01,750 --> 00:31:01,760
+to get the adjusters offset nicely
+ 
+
+1115
+00:31:01,760 --> 00:31:04,190
+to get the adjusters offset nicely
+slightly off from the
+
+1116
+00:31:04,190 --> 00:31:04,200
+slightly off from the
+ 
+
+1117
+00:31:04,200 --> 00:31:08,310
+slightly off from the
+sensors on each of the valve stems
+
+1118
+00:31:08,310 --> 00:31:08,320
+sensors on each of the valve stems
+ 
+
+1119
+00:31:08,320 --> 00:31:09,950
+sensors on each of the valve stems
+here's a 34
+
+1120
+00:31:09,950 --> 00:31:09,960
+here's a 34
+ 
+
+1121
+00:31:09,960 --> 00:31:13,509
+here's a 34
+side it's looking pretty level it's not
+
+1122
+00:31:13,509 --> 00:31:13,519
+side it's looking pretty level it's not
+ 
+
+1123
+00:31:13,519 --> 00:31:14,909
+side it's looking pretty level it's not
+quite as level as the other side but I'm
+
+1124
+00:31:14,909 --> 00:31:14,919
+quite as level as the other side but I'm
+ 
+
+1125
+00:31:14,919 --> 00:31:16,789
+quite as level as the other side but I'm
+using all four shims that are available
+
+1126
+00:31:16,789 --> 00:31:16,799
+using all four shims that are available
+ 
+
+1127
+00:31:16,799 --> 00:31:20,149
+using all four shims that are available
+to me with the rocker kit so if I wanted
+
+1128
+00:31:20,149 --> 00:31:20,159
+to me with the rocker kit so if I wanted
+ 
+
+1129
+00:31:20,159 --> 00:31:22,950
+to me with the rocker kit so if I wanted
+to get it any flatter which I don't
+
+1130
+00:31:22,950 --> 00:31:22,960
+to get it any flatter which I don't
+ 
+
+1131
+00:31:22,960 --> 00:31:28,430
+to get it any flatter which I don't
+think is really necessary on such a mild
+
+1132
+00:31:28,430 --> 00:31:28,440
+think is really necessary on such a mild
+ 
+
+1133
+00:31:28,440 --> 00:31:31,629
+think is really necessary on such a mild
+engine is this get it down like that you
+
+1134
+00:31:31,629 --> 00:31:31,639
+engine is this get it down like that you
+ 
+
+1135
+00:31:31,639 --> 00:31:34,590
+engine is this get it down like that you
+can see the valve stem is poking up a
+
+1136
+00:31:34,590 --> 00:31:34,600
+can see the valve stem is poking up a
+ 
+
+1137
+00:31:34,600 --> 00:31:35,950
+can see the valve stem is poking up a
+way bit
+
+1138
+00:31:35,950 --> 00:31:35,960
+way bit
+ 
+
+1139
+00:31:35,960 --> 00:31:38,470
+way bit
+more than the bottom of the cup I'd say
+
+1140
+00:31:38,470 --> 00:31:38,480
+more than the bottom of the cup I'd say
+ 
+
+1141
+00:31:38,480 --> 00:31:40,870
+more than the bottom of the cup I'd say
+there like a mill in it so it's pretty
+
+1142
+00:31:40,870 --> 00:31:40,880
+there like a mill in it so it's pretty
+ 
+
+1143
+00:31:40,880 --> 00:31:43,590
+there like a mill in it so it's pretty
+close I'm happy with that so rocker
+
+1144
+00:31:43,590 --> 00:31:43,600
+close I'm happy with that so rocker
+ 
+
+1145
+00:31:43,600 --> 00:31:47,149
+close I'm happy with that so rocker
+geometry pretty much sorted at half lift
+
+1146
+00:31:47,149 --> 00:31:47,159
+geometry pretty much sorted at half lift
+ 
+
+1147
+00:31:47,159 --> 00:31:48,590
+geometry pretty much sorted at half lift
+it's flat as flat as I can get it with
+
+1148
+00:31:48,590 --> 00:31:48,600
+it's flat as flat as I can get it with
+ 
+
+1149
+00:31:48,600 --> 00:31:50,470
+it's flat as flat as I can get it with
+the shims I've got available um I'm
+
+1150
+00:31:50,470 --> 00:31:50,480
+the shims I've got available um I'm
+ 
+
+1151
+00:31:50,480 --> 00:31:53,230
+the shims I've got available um I'm
+pretty happy with that uh I've got a
+
+1152
+00:31:53,230 --> 00:31:53,240
+pretty happy with that uh I've got a
+ 
+
+1153
+00:31:53,240 --> 00:31:57,029
+pretty happy with that uh I've got a
+push rod length using my push rod tool
+
+1154
+00:31:57,029 --> 00:31:57,039
+push rod length using my push rod tool
+ 
+
+1155
+00:31:57,039 --> 00:31:58,629
+push rod length using my push rod tool
+and now the next job will be to cut
+
+1156
+00:31:58,629 --> 00:31:58,639
+and now the next job will be to cut
+ 
+
+1157
+00:31:58,639 --> 00:32:00,310
+and now the next job will be to cut
+these and I've never
+
+1158
+00:32:00,310 --> 00:32:00,320
+these and I've never
+ 
+
+1159
+00:32:00,320 --> 00:32:02,669
+these and I've never
+cut push rods to length before so this
+
+1160
+00:32:02,669 --> 00:32:02,679
+cut push rods to length before so this
+ 
+
+1161
+00:32:02,679 --> 00:32:04,549
+cut push rods to length before so this
+is the first time so there these are
+
+1162
+00:32:04,549 --> 00:32:04,559
+is the first time so there these are
+ 
+
+1163
+00:32:04,559 --> 00:32:08,750
+is the first time so there these are
+Chrome push rods which you set with a
+
+1164
+00:32:08,750 --> 00:32:08,760
+Chrome push rods which you set with a
+ 
+
+1165
+00:32:08,760 --> 00:32:10,470
+Chrome push rods which you set with a
+loose
+
+1166
+00:32:10,470 --> 00:32:10,480
+loose
+ 
+
+1167
+00:32:10,480 --> 00:32:14,909
+loose
+zero fit Apparently that is you set your
+
+1168
+00:32:14,909 --> 00:32:14,919
+zero fit Apparently that is you set your
+ 
+
+1169
+00:32:14,919 --> 00:32:17,029
+zero fit Apparently that is you set your
+adjusters to zero so that you can still
+
+1170
+00:32:17,029 --> 00:32:17,039
+adjusters to zero so that you can still
+ 
+
+1171
+00:32:17,039 --> 00:32:19,389
+adjusters to zero so that you can still
+just turn the end still with your
+
+1172
+00:32:19,389 --> 00:32:19,399
+just turn the end still with your
+ 
+
+1173
+00:32:19,399 --> 00:32:21,750
+just turn the end still with your
+fingers still turn the the push rod cuz
+
+1174
+00:32:21,750 --> 00:32:21,760
+fingers still turn the the push rod cuz
+ 
+
+1175
+00:32:21,760 --> 00:32:25,430
+fingers still turn the the push rod cuz
+apparently these bad boys don't
+
+1176
+00:32:25,430 --> 00:32:25,440
+
+ 
+
+1177
+00:32:25,440 --> 00:32:30,590
+
+expand like aluminum ones or ones um or
+
+1178
+00:32:30,590 --> 00:32:30,600
+expand like aluminum ones or ones um or
+ 
+
+1179
+00:32:30,600 --> 00:32:32,950
+expand like aluminum ones or ones um or
+aluminum ones rather um so they come
+
+1180
+00:32:32,950 --> 00:32:32,960
+aluminum ones rather um so they come
+ 
+
+1181
+00:32:32,960 --> 00:32:36,389
+aluminum ones rather um so they come
+without an end and in the bag there is a
+
+1182
+00:32:36,389 --> 00:32:36,399
+without an end and in the bag there is a
+ 
+
+1183
+00:32:36,399 --> 00:32:39,389
+without an end and in the bag there is a
+a pack of ends so you measure them up to
+
+1184
+00:32:39,389 --> 00:32:39,399
+a pack of ends so you measure them up to
+ 
+
+1185
+00:32:39,399 --> 00:32:42,389
+a pack of ends so you measure them up to
+length you cut a lump off the end and
+
+1186
+00:32:42,389 --> 00:32:42,399
+length you cut a lump off the end and
+ 
+
+1187
+00:32:42,399 --> 00:32:44,269
+length you cut a lump off the end and
+then you fit the ends I'm kind of a
+
+1188
+00:32:44,269 --> 00:32:44,279
+then you fit the ends I'm kind of a
+ 
+
+1189
+00:32:44,279 --> 00:32:46,549
+then you fit the ends I'm kind of a
+little bit dreading this let's see how
+
+1190
+00:32:46,549 --> 00:32:46,559
+little bit dreading this let's see how
+ 
+
+1191
+00:32:46,559 --> 00:32:49,230
+little bit dreading this let's see how
+it goes right I am 100% making this up
+
+1192
+00:32:49,230 --> 00:32:49,240
+it goes right I am 100% making this up
+ 
+
+1193
+00:32:49,240 --> 00:32:54,389
+it goes right I am 100% making this up
+as I go along so I've clamped piece of
+
+1194
+00:32:54,389 --> 00:32:54,399
+as I go along so I've clamped piece of
+ 
+
+1195
+00:32:54,399 --> 00:32:59,190
+as I go along so I've clamped piece of
+uh bar to the bench so I can butt the uh
+
+1196
+00:32:59,190 --> 00:32:59,200
+uh bar to the bench so I can butt the uh
+ 
+
+1197
+00:32:59,200 --> 00:33:01,990
+uh bar to the bench so I can butt the uh
+required length with the rod that needs
+
+1198
+00:33:01,990 --> 00:33:02,000
+required length with the rod that needs
+ 
+
+1199
+00:33:02,000 --> 00:33:05,909
+required length with the rod that needs
+to be cut I um
+
+1200
+00:33:05,909 --> 00:33:05,919
+to be cut I um
+ 
+
+1201
+00:33:05,919 --> 00:33:10,389
+to be cut I um
+am using a set Square just to make sure
+
+1202
+00:33:10,389 --> 00:33:10,399
+am using a set Square just to make sure
+ 
+
+1203
+00:33:10,399 --> 00:33:11,750
+am using a set Square just to make sure
+they're sort of like parallel with each
+
+1204
+00:33:11,750 --> 00:33:11,760
+they're sort of like parallel with each
+ 
+
+1205
+00:33:11,760 --> 00:33:14,590
+they're sort of like parallel with each
+other it doesn't suppose I mean this
+
+1206
+00:33:14,590 --> 00:33:14,600
+other it doesn't suppose I mean this
+ 
+
+1207
+00:33:14,600 --> 00:33:16,549
+other it doesn't suppose I mean this
+whole thing is pretty inaccurate you'll
+
+1208
+00:33:16,549 --> 00:33:16,559
+whole thing is pretty inaccurate you'll
+ 
+
+1209
+00:33:16,559 --> 00:33:19,350
+whole thing is pretty inaccurate you'll
+see why I just had to go at looking at
+
+1210
+00:33:19,350 --> 00:33:19,360
+see why I just had to go at looking at
+ 
+
+1211
+00:33:19,360 --> 00:33:22,470
+see why I just had to go at looking at
+this and then I kind of want to match
+
+1212
+00:33:22,470 --> 00:33:22,480
+this and then I kind of want to match
+ 
+
+1213
+00:33:22,480 --> 00:33:25,310
+this and then I kind of want to match
+the end
+
+1214
+00:33:25,310 --> 00:33:25,320
+
+ 
+
+1215
+00:33:25,320 --> 00:33:28,990
+
+up with the end of the adjustable rod
+
+1216
+00:33:28,990 --> 00:33:29,000
+up with the end of the adjustable rod
+ 
+
+1217
+00:33:29,000 --> 00:33:30,830
+up with the end of the adjustable rod
+and then make a mark where the
+
+1218
+00:33:30,830 --> 00:33:30,840
+and then make a mark where the
+ 
+
+1219
+00:33:30,840 --> 00:33:32,470
+and then make a mark where the
+shoulder's going to sit on the
+
+1220
+00:33:32,470 --> 00:33:32,480
+shoulder's going to sit on the
+ 
+
+1221
+00:33:32,480 --> 00:33:36,669
+shoulder's going to sit on the
+tube now I saw easy doing this and he
+
+1222
+00:33:36,669 --> 00:33:36,679
+tube now I saw easy doing this and he
+ 
+
+1223
+00:33:36,679 --> 00:33:38,590
+tube now I saw easy doing this and he
+had a good idea he's got loads of good
+
+1224
+00:33:38,590 --> 00:33:38,600
+had a good idea he's got loads of good
+ 
+
+1225
+00:33:38,600 --> 00:33:41,350
+had a good idea he's got loads of good
+ideas that guy he put
+
+1226
+00:33:41,350 --> 00:33:41,360
+ideas that guy he put
+ 
+
+1227
+00:33:41,360 --> 00:33:45,070
+ideas that guy he put
+some Sharpie magic marker on the rod
+
+1228
+00:33:45,070 --> 00:33:45,080
+some Sharpie magic marker on the rod
+ 
+
+1229
+00:33:45,080 --> 00:33:46,470
+some Sharpie magic marker on the rod
+like
+
+1230
+00:33:46,470 --> 00:33:46,480
+like
+ 
+
+1231
+00:33:46,480 --> 00:33:49,830
+like
+thus then we line up the end put the lid
+
+1232
+00:33:49,830 --> 00:33:49,840
+thus then we line up the end put the lid
+ 
+
+1233
+00:33:49,840 --> 00:33:50,909
+thus then we line up the end put the lid
+back on the thing I'm not sure if I'm
+
+1234
+00:33:50,909 --> 00:33:50,919
+back on the thing I'm not sure if I'm
+ 
+
+1235
+00:33:50,919 --> 00:33:54,590
+back on the thing I'm not sure if I'm
+going to be blocking you I'm putting
+
+1236
+00:33:54,590 --> 00:33:54,600
+going to be blocking you I'm putting
+ 
+
+1237
+00:33:54,600 --> 00:33:58,029
+going to be blocking you I'm putting
+a a ruler on the end making sure as
+
+1238
+00:33:58,029 --> 00:33:58,039
+a a ruler on the end making sure as
+ 
+
+1239
+00:33:58,039 --> 00:33:59,430
+a a ruler on the end making sure as
+levers I can
+
+1240
+00:33:59,430 --> 00:33:59,440
+levers I can
+ 
+
+1241
+00:33:59,440 --> 00:34:05,549
+levers I can
+get and placing the new end against the
+
+1242
+00:34:05,549 --> 00:34:05,559
+get and placing the new end against the
+ 
+
+1243
+00:34:05,559 --> 00:34:07,950
+get and placing the new end against the
+ruler so that they're the same length
+
+1244
+00:34:07,950 --> 00:34:07,960
+ruler so that they're the same length
+ 
+
+1245
+00:34:07,960 --> 00:34:10,710
+ruler so that they're the same length
+this is so inaccurate isn't it but
+
+1246
+00:34:10,710 --> 00:34:10,720
+this is so inaccurate isn't it but
+ 
+
+1247
+00:34:10,720 --> 00:34:12,790
+this is so inaccurate isn't it but
+you've got you know the adjusters on the
+
+1248
+00:34:12,790 --> 00:34:12,800
+you've got you know the adjusters on the
+ 
+
+1249
+00:34:12,800 --> 00:34:15,750
+you've got you know the adjusters on the
+Rockers to take up any inaccuracy as
+
+1250
+00:34:15,750 --> 00:34:15,760
+Rockers to take up any inaccuracy as
+ 
+
+1251
+00:34:15,760 --> 00:34:18,109
+Rockers to take up any inaccuracy as
+long as you're within a mill I
+
+1252
+00:34:18,109 --> 00:34:18,119
+long as you're within a mill I
+ 
+
+1253
+00:34:18,119 --> 00:34:25,510
+long as you're within a mill I
+reckon or less and I'm using a blade to
+
+1254
+00:34:25,510 --> 00:34:25,520
+
+ 
+
+1255
+00:34:25,520 --> 00:34:28,510
+
+scratch where I put them
+
+1256
+00:34:28,510 --> 00:34:28,520
+scratch where I put them
+ 
+
+1257
+00:34:28,520 --> 00:34:31,470
+scratch where I put them
+magic
+
+1258
+00:34:31,470 --> 00:34:31,480
+
+ 
+
+1259
+00:34:31,480 --> 00:34:34,829
+
+marker you see that there's a very fine
+
+1260
+00:34:34,829 --> 00:34:34,839
+marker you see that there's a very fine
+ 
+
+1261
+00:34:34,839 --> 00:34:37,470
+marker you see that there's a very fine
+scratch on the black of the magic
+
+1262
+00:34:37,470 --> 00:34:37,480
+scratch on the black of the magic
+ 
+
+1263
+00:34:37,480 --> 00:34:41,510
+scratch on the black of the magic
+marker so measure twice cut
+
+1264
+00:34:41,510 --> 00:34:41,520
+marker so measure twice cut
+ 
+
+1265
+00:34:41,520 --> 00:34:44,109
+marker so measure twice cut
+once measure 10 times cut
+
+1266
+00:34:44,109 --> 00:34:44,119
+once measure 10 times cut
+ 
+
+1267
+00:34:44,119 --> 00:34:51,829
+once measure 10 times cut
+once let offer that up
+
+1268
+00:34:51,829 --> 00:34:51,839
+
+ 
+
+1269
+00:34:51,839 --> 00:34:55,310
+
+again yeah that looks pretty good so I'm
+
+1270
+00:34:55,310 --> 00:34:55,320
+again yeah that looks pretty good so I'm
+ 
+
+1271
+00:34:55,320 --> 00:34:58,310
+again yeah that looks pretty good so I'm
+now going to cut it I've clamped
+
+1272
+00:34:58,310 --> 00:34:58,320
+now going to cut it I've clamped
+ 
+
+1273
+00:34:58,320 --> 00:35:01,230
+now going to cut it I've clamped
+the rod in the vice with a very soft
+
+1274
+00:35:01,230 --> 00:35:01,240
+the rod in the vice with a very soft
+ 
+
+1275
+00:35:01,240 --> 00:35:02,390
+the rod in the vice with a very soft
+piece of
+
+1276
+00:35:02,390 --> 00:35:02,400
+piece of
+ 
+
+1277
+00:35:02,400 --> 00:35:06,390
+piece of
+rubber um and it's you know like it's
+
+1278
+00:35:06,390 --> 00:35:06,400
+rubber um and it's you know like it's
+ 
+
+1279
+00:35:06,400 --> 00:35:08,790
+rubber um and it's you know like it's
+I've not tied it down too much cuz you
+
+1280
+00:35:08,790 --> 00:35:08,800
+I've not tied it down too much cuz you
+ 
+
+1281
+00:35:08,800 --> 00:35:10,270
+I've not tied it down too much cuz you
+obviously you don't want
+
+1282
+00:35:10,270 --> 00:35:10,280
+obviously you don't want
+ 
+
+1283
+00:35:10,280 --> 00:35:12,390
+obviously you don't want
+to
+
+1284
+00:35:12,390 --> 00:35:12,400
+to
+ 
+
+1285
+00:35:12,400 --> 00:35:16,150
+to
+um overate the tube do you I can see my
+
+1286
+00:35:16,150 --> 00:35:16,160
+um overate the tube do you I can see my
+ 
+
+1287
+00:35:16,160 --> 00:35:18,270
+um overate the tube do you I can see my
+mark on the cut and one of you guys
+
+1288
+00:35:18,270 --> 00:35:18,280
+mark on the cut and one of you guys
+ 
+
+1289
+00:35:18,280 --> 00:35:20,349
+mark on the cut and one of you guys
+suggested
+
+1290
+00:35:20,349 --> 00:35:20,359
+suggested
+ 
+
+1291
+00:35:20,359 --> 00:35:22,790
+suggested
+using a tubing cutter which I think is a
+
+1292
+00:35:22,790 --> 00:35:22,800
+using a tubing cutter which I think is a
+ 
+
+1293
+00:35:22,800 --> 00:35:24,870
+using a tubing cutter which I think is a
+brilliant idea if it works I'm sure it's
+
+1294
+00:35:24,870 --> 00:35:24,880
+brilliant idea if it works I'm sure it's
+ 
+
+1295
+00:35:24,880 --> 00:35:26,630
+brilliant idea if it works I'm sure it's
+going to work I cut stainless steel fuel
+
+1296
+00:35:26,630 --> 00:35:26,640
+going to work I cut stainless steel fuel
+ 
+
+1297
+00:35:26,640 --> 00:35:29,230
+going to work I cut stainless steel fuel
+line with this so there's no reason why
+
+1298
+00:35:29,230 --> 00:35:29,240
+line with this so there's no reason why
+ 
+
+1299
+00:35:29,240 --> 00:35:31,109
+line with this so there's no reason why
+this shouldn't work and line the
+
+1300
+00:35:31,109 --> 00:35:31,119
+this shouldn't work and line the
+ 
+
+1301
+00:35:31,119 --> 00:35:33,069
+this shouldn't work and line the
+circular blade of the pipe cutter up
+
+1302
+00:35:33,069 --> 00:35:33,079
+circular blade of the pipe cutter up
+ 
+
+1303
+00:35:33,079 --> 00:35:34,510
+circular blade of the pipe cutter up
+with my
+
+1304
+00:35:34,510 --> 00:35:34,520
+with my
+ 
+
+1305
+00:35:34,520 --> 00:35:40,510
+with my
+mark help if I straighten that a
+
+1306
+00:35:40,510 --> 00:35:40,520
+
+ 
+
+1307
+00:35:40,520 --> 00:35:42,870
+
+bit I want to get this as accurate as
+
+1308
+00:35:42,870 --> 00:35:42,880
+bit I want to get this as accurate as
+ 
+
+1309
+00:35:42,880 --> 00:35:52,670
+bit I want to get this as accurate as
+possible get right on that
+
+1310
+00:35:52,670 --> 00:35:52,680
+
+ 
+
+1311
+00:35:52,680 --> 00:35:55,950
+
+line don't tighten it too
+
+1312
+00:35:55,950 --> 00:35:55,960
+line don't tighten it too
+ 
+
+1313
+00:35:55,960 --> 00:35:59,309
+line don't tighten it too
+much yeah that's bang on the
+
+1314
+00:35:59,309 --> 00:35:59,319
+much yeah that's bang on the
+ 
+
+1315
+00:35:59,319 --> 00:36:03,270
+much yeah that's bang on the
+mark
+
+1316
+00:36:03,270 --> 00:36:03,280
+
+ 
+
+1317
+00:36:03,280 --> 00:36:05,750
+
+right this could take some time so I'll
+
+1318
+00:36:05,750 --> 00:36:05,760
+right this could take some time so I'll
+ 
+
+1319
+00:36:05,760 --> 00:36:20,510
+right this could take some time so I'll
+probably fast
+
+1320
+00:36:20,510 --> 00:36:20,520
+
+ 
+
+1321
+00:36:20,520 --> 00:36:22,910
+
+forward okay quite a sizeable chunk
+
+1322
+00:36:22,910 --> 00:36:22,920
+forward okay quite a sizeable chunk
+ 
+
+1323
+00:36:22,920 --> 00:36:28,069
+forward okay quite a sizeable chunk
+comes off
+
+1324
+00:36:28,069 --> 00:36:28,079
+
+ 
+
+1325
+00:36:28,079 --> 00:36:29,510
+
+and there we have the
+
+1326
+00:36:29,510 --> 00:36:29,520
+and there we have the
+ 
+
+1327
+00:36:29,520 --> 00:36:32,190
+and there we have the
+rod cut to
+
+1328
+00:36:32,190 --> 00:36:32,200
+rod cut to
+ 
+
+1329
+00:36:32,200 --> 00:36:35,150
+rod cut to
+length now with the first one cut I can
+
+1330
+00:36:35,150 --> 00:36:35,160
+length now with the first one cut I can
+ 
+
+1331
+00:36:35,160 --> 00:36:38,349
+length now with the first one cut I can
+discard the tool his work is done or her
+
+1332
+00:36:38,349 --> 00:36:38,359
+discard the tool his work is done or her
+ 
+
+1333
+00:36:38,359 --> 00:36:40,550
+discard the tool his work is done or her
+work is done whichever way you want to
+
+1334
+00:36:40,550 --> 00:36:40,560
+work is done whichever way you want to
+ 
+
+1335
+00:36:40,560 --> 00:36:43,510
+work is done whichever way you want to
+look at it and I can
+
+1336
+00:36:43,510 --> 00:36:43,520
+look at it and I can
+ 
+
+1337
+00:36:43,520 --> 00:36:51,030
+look at it and I can
+use the one I've cut to
+
+1338
+00:36:51,030 --> 00:36:51,040
+
+ 
+
+1339
+00:36:51,040 --> 00:36:53,790
+
+match there you
+
+1340
+00:36:53,790 --> 00:36:53,800
+match there you
+ 
+
+1341
+00:36:53,800 --> 00:36:57,230
+match there you
+go the others exactly well not exactly
+
+1342
+00:36:57,230 --> 00:36:57,240
+go the others exactly well not exactly
+ 
+
+1343
+00:36:57,240 --> 00:37:00,230
+go the others exactly well not exactly
+but very
+
+1344
+00:37:00,230 --> 00:37:00,240
+but very
+ 
+
+1345
+00:37:00,240 --> 00:37:04,750
+but very
+closely make a scribe
+
+1346
+00:37:04,750 --> 00:37:04,760
+
+ 
+
+1347
+00:37:04,760 --> 00:37:10,550
+
+Mark making sure we're
+
+1348
+00:37:10,550 --> 00:37:10,560
+
+ 
+
+1349
+00:37:10,560 --> 00:37:13,990
+
+level
+
+1350
+00:37:13,990 --> 00:37:14,000
+
+ 
+
+1351
+00:37:14,000 --> 00:37:16,829
+
+y so I'll use this
+
+1352
+00:37:16,829 --> 00:37:16,839
+y so I'll use this
+ 
+
+1353
+00:37:16,839 --> 00:37:18,750
+y so I'll use this
+one as the
+
+1354
+00:37:18,750 --> 00:37:18,760
+one as the
+ 
+
+1355
+00:37:18,760 --> 00:37:21,750
+one as the
+master to cut the other seven well
+
+1356
+00:37:21,750 --> 00:37:21,760
+master to cut the other seven well
+ 
+
+1357
+00:37:21,760 --> 00:37:24,430
+master to cut the other seven well
+that's all eight push rods cut to length
+
+1358
+00:37:24,430 --> 00:37:24,440
+that's all eight push rods cut to length
+ 
+
+1359
+00:37:24,440 --> 00:37:27,309
+that's all eight push rods cut to length
+didn't take too long at all um but as
+
+1360
+00:37:27,309 --> 00:37:27,319
+didn't take too long at all um but as
+ 
+
+1361
+00:37:27,319 --> 00:37:29,710
+didn't take too long at all um but as
+you you'll see if you look they're all
+
+1362
+00:37:29,710 --> 00:37:29,720
+you you'll see if you look they're all
+ 
+
+1363
+00:37:29,720 --> 00:37:32,829
+you you'll see if you look they're all
+buted up against the block here as
+
+1364
+00:37:32,829 --> 00:37:32,839
+buted up against the block here as
+ 
+
+1365
+00:37:32,839 --> 00:37:33,750
+buted up against the block here as
+you'll
+
+1366
+00:37:33,750 --> 00:37:33,760
+you'll
+ 
+
+1367
+00:37:33,760 --> 00:37:37,030
+you'll
+see there is some variance in length
+
+1368
+00:37:37,030 --> 00:37:37,040
+see there is some variance in length
+ 
+
+1369
+00:37:37,040 --> 00:37:38,349
+see there is some variance in length
+like this one on the
+
+1370
+00:37:38,349 --> 00:37:38,359
+like this one on the
+ 
+
+1371
+00:37:38,359 --> 00:37:42,030
+like this one on the
+end I'd say is half a mil longer than
+
+1372
+00:37:42,030 --> 00:37:42,040
+end I'd say is half a mil longer than
+ 
+
+1373
+00:37:42,040 --> 00:37:44,430
+end I'd say is half a mil longer than
+the one next to it one next to it is
+
+1374
+00:37:44,430 --> 00:37:44,440
+the one next to it one next to it is
+ 
+
+1375
+00:37:44,440 --> 00:37:46,430
+the one next to it one next to it is
+like quarter of a mil shorter than one
+
+1376
+00:37:46,430 --> 00:37:46,440
+like quarter of a mil shorter than one
+ 
+
+1377
+00:37:46,440 --> 00:37:49,630
+like quarter of a mil shorter than one
+next to that then all the others are
+
+1378
+00:37:49,630 --> 00:37:49,640
+next to that then all the others are
+ 
+
+1379
+00:37:49,640 --> 00:37:51,910
+next to that then all the others are
+pretty good this one on the end sorry
+
+1380
+00:37:51,910 --> 00:37:51,920
+pretty good this one on the end sorry
+ 
+
+1381
+00:37:51,920 --> 00:37:53,670
+pretty good this one on the end sorry
+this one on the end here is a we bit
+
+1382
+00:37:53,670 --> 00:37:53,680
+this one on the end here is a we bit
+ 
+
+1383
+00:37:53,680 --> 00:37:56,470
+this one on the end here is a we bit
+longer i' say another quarter of a mil
+
+1384
+00:37:56,470 --> 00:37:56,480
+longer i' say another quarter of a mil
+ 
+
+1385
+00:37:56,480 --> 00:38:01,309
+longer i' say another quarter of a mil
+so if I put a and a ruler along the edge
+
+1386
+00:38:01,309 --> 00:38:01,319
+
+ 
+
+1387
+00:38:01,319 --> 00:38:04,390
+
+here um you can see there's a few
+
+1388
+00:38:04,390 --> 00:38:04,400
+here um you can see there's a few
+ 
+
+1389
+00:38:04,400 --> 00:38:08,550
+here um you can see there's a few
+gaps I hold it
+
+1390
+00:38:08,550 --> 00:38:08,560
+
+ 
+
+1391
+00:38:08,560 --> 00:38:11,109
+
+straight I'm not worried about these
+
+1392
+00:38:11,109 --> 00:38:11,119
+straight I'm not worried about these
+ 
+
+1393
+00:38:11,119 --> 00:38:12,829
+straight I'm not worried about these
+very small indiscrepancies in the length
+
+1394
+00:38:12,829 --> 00:38:12,839
+very small indiscrepancies in the length
+ 
+
+1395
+00:38:12,839 --> 00:38:14,430
+very small indiscrepancies in the length
+of the rods obviously you have the
+
+1396
+00:38:14,430 --> 00:38:14,440
+of the rods obviously you have the
+ 
+
+1397
+00:38:14,440 --> 00:38:16,670
+of the rods obviously you have the
+adjusters on the Rockers to take up you
+
+1398
+00:38:16,670 --> 00:38:16,680
+adjusters on the Rockers to take up you
+ 
+
+1399
+00:38:16,680 --> 00:38:18,630
+adjusters on the Rockers to take up you
+know any
+
+1400
+00:38:18,630 --> 00:38:18,640
+know any
+ 
+
+1401
+00:38:18,640 --> 00:38:20,309
+know any
+excess
+
+1402
+00:38:20,309 --> 00:38:20,319
+excess
+ 
+
+1403
+00:38:20,319 --> 00:38:23,030
+excess
+differences uh and all in all I can't
+
+1404
+00:38:23,030 --> 00:38:23,040
+differences uh and all in all I can't
+ 
+
+1405
+00:38:23,040 --> 00:38:25,069
+differences uh and all in all I can't
+remember who it was who suggested using
+
+1406
+00:38:25,069 --> 00:38:25,079
+remember who it was who suggested using
+ 
+
+1407
+00:38:25,079 --> 00:38:26,349
+remember who it was who suggested using
+a tube cutter but it's worked
+
+1408
+00:38:26,349 --> 00:38:26,359
+a tube cutter but it's worked
+ 
+
+1409
+00:38:26,359 --> 00:38:30,710
+a tube cutter but it's worked
+brilliantly well that was um very
+
+1410
+00:38:30,710 --> 00:38:30,720
+brilliantly well that was um very
+ 
+
+1411
+00:38:30,720 --> 00:38:32,829
+brilliantly well that was um very
+painless um quite quick and took about
+
+1412
+00:38:32,829 --> 00:38:32,839
+painless um quite quick and took about
+ 
+
+1413
+00:38:32,839 --> 00:38:34,950
+painless um quite quick and took about
+half an hour to cut all these down they
+
+1414
+00:38:34,950 --> 00:38:34,960
+half an hour to cut all these down they
+ 
+
+1415
+00:38:34,960 --> 00:38:36,430
+half an hour to cut all these down they
+now all need to be cleaned up you see
+
+1416
+00:38:36,430 --> 00:38:36,440
+now all need to be cleaned up you see
+ 
+
+1417
+00:38:36,440 --> 00:38:37,990
+now all need to be cleaned up you see
+there's a bur
+
+1418
+00:38:37,990 --> 00:38:38,000
+there's a bur
+ 
+
+1419
+00:38:38,000 --> 00:38:41,190
+there's a bur
+inside um where the pipe tubing cutter
+
+1420
+00:38:41,190 --> 00:38:41,200
+inside um where the pipe tubing cutter
+ 
+
+1421
+00:38:41,200 --> 00:38:45,030
+inside um where the pipe tubing cutter
+has pushed the material inside and could
+
+1422
+00:38:45,030 --> 00:38:45,040
+has pushed the material inside and could
+ 
+
+1423
+00:38:45,040 --> 00:38:46,309
+has pushed the material inside and could
+probably do with cleaning up the
+
+1424
+00:38:46,309 --> 00:38:46,319
+probably do with cleaning up the
+ 
+
+1425
+00:38:46,319 --> 00:38:49,910
+probably do with cleaning up the
+outsides as well before we did a bit
+
+1426
+00:38:49,910 --> 00:38:49,920
+outsides as well before we did a bit
+ 
+
+1427
+00:38:49,920 --> 00:38:51,670
+outsides as well before we did a bit
+that I'm not looking forward to which
+
+1428
+00:38:51,670 --> 00:38:51,680
+that I'm not looking forward to which
+ 
+
+1429
+00:38:51,680 --> 00:38:55,470
+that I'm not looking forward to which
+is pushing the ends on and of course
+
+1430
+00:38:55,470 --> 00:38:55,480
+is pushing the ends on and of course
+ 
+
+1431
+00:38:55,480 --> 00:38:57,069
+is pushing the ends on and of course
+once we've finished cleaning them up we
+
+1432
+00:38:57,069 --> 00:38:57,079
+once we've finished cleaning them up we
+ 
+
+1433
+00:38:57,079 --> 00:38:58,670
+once we've finished cleaning them up we
+need to clean them thoroughly I'll show
+
+1434
+00:38:58,670 --> 00:38:58,680
+need to clean them thoroughly I'll show
+ 
+
+1435
+00:38:58,680 --> 00:39:01,390
+need to clean them thoroughly I'll show
+you me doing that on just the just
+
+1436
+00:39:01,390 --> 00:39:01,400
+you me doing that on just the just
+ 
+
+1437
+00:39:01,400 --> 00:39:04,990
+you me doing that on just the just
+one uh but the the benefit of using the
+
+1438
+00:39:04,990 --> 00:39:05,000
+one uh but the the benefit of using the
+ 
+
+1439
+00:39:05,000 --> 00:39:10,270
+one uh but the the benefit of using the
+tubing cutter over cutting it with a uh
+
+1440
+00:39:10,270 --> 00:39:10,280
+tubing cutter over cutting it with a uh
+ 
+
+1441
+00:39:10,280 --> 00:39:13,630
+tubing cutter over cutting it with a uh
+a grinding disc or a Dremel or a hacksaw
+
+1442
+00:39:13,630 --> 00:39:13,640
+a grinding disc or a Dremel or a hacksaw
+ 
+
+1443
+00:39:13,640 --> 00:39:14,589
+a grinding disc or a Dremel or a hacksaw
+I mean I wouldn't want to cut these with
+
+1444
+00:39:14,589 --> 00:39:14,599
+I mean I wouldn't want to cut these with
+ 
+
+1445
+00:39:14,599 --> 00:39:17,349
+I mean I wouldn't want to cut these with
+a hexa that's a lot of work isn't it is
+
+1446
+00:39:17,349 --> 00:39:17,359
+a hexa that's a lot of work isn't it is
+ 
+
+1447
+00:39:17,359 --> 00:39:19,109
+a hexa that's a lot of work isn't it is
+that you wouldn't get a perfectly
+
+1448
+00:39:19,109 --> 00:39:19,119
+that you wouldn't get a perfectly
+ 
+
+1449
+00:39:19,119 --> 00:39:21,870
+that you wouldn't get a perfectly
+straight edge cuz obviously the end of
+
+1450
+00:39:21,870 --> 00:39:21,880
+straight edge cuz obviously the end of
+ 
+
+1451
+00:39:21,880 --> 00:39:25,030
+straight edge cuz obviously the end of
+the um push rod tube has to has to sit
+
+1452
+00:39:25,030 --> 00:39:25,040
+the um push rod tube has to has to sit
+ 
+
+1453
+00:39:25,040 --> 00:39:27,510
+the um push rod tube has to has to sit
+in see so much bow won't even get
+
+1454
+00:39:27,510 --> 00:39:27,520
+in see so much bow won't even get
+ 
+
+1455
+00:39:27,520 --> 00:39:29,230
+in see so much bow won't even get
+started it has to sit in flat against
+
+1456
+00:39:29,230 --> 00:39:29,240
+started it has to sit in flat against
+ 
+
+1457
+00:39:29,240 --> 00:39:31,910
+started it has to sit in flat against
+the edge and um if it wasn't a
+
+1458
+00:39:31,910 --> 00:39:31,920
+the edge and um if it wasn't a
+ 
+
+1459
+00:39:31,920 --> 00:39:36,109
+the edge and um if it wasn't a
+completely straight cut then it's not
+
+1460
+00:39:36,109 --> 00:39:36,119
+completely straight cut then it's not
+ 
+
+1461
+00:39:36,119 --> 00:39:38,470
+completely straight cut then it's not
+going to marry up with the the push rod
+
+1462
+00:39:38,470 --> 00:39:38,480
+going to marry up with the the push rod
+ 
+
+1463
+00:39:38,480 --> 00:39:40,390
+going to marry up with the the push rod
+tube and you get all sorts of nastiness
+
+1464
+00:39:40,390 --> 00:39:40,400
+tube and you get all sorts of nastiness
+ 
+
+1465
+00:39:40,400 --> 00:39:42,910
+tube and you get all sorts of nastiness
+happening of course the way to do this
+
+1466
+00:39:42,910 --> 00:39:42,920
+happening of course the way to do this
+ 
+
+1467
+00:39:42,920 --> 00:39:46,589
+happening of course the way to do this
+properly is on a lathe and I've as I've
+
+1468
+00:39:46,589 --> 00:39:46,599
+properly is on a lathe and I've as I've
+ 
+
+1469
+00:39:46,599 --> 00:39:48,550
+properly is on a lathe and I've as I've
+mentioned I've moaned about in many
+
+1470
+00:39:48,550 --> 00:39:48,560
+mentioned I've moaned about in many
+ 
+
+1471
+00:39:48,560 --> 00:39:50,270
+mentioned I've moaned about in many
+other videos I haven't got a lathe I
+
+1472
+00:39:50,270 --> 00:39:50,280
+other videos I haven't got a lathe I
+ 
+
+1473
+00:39:50,280 --> 00:39:52,190
+other videos I haven't got a lathe I
+haven't got room for one if I had room
+
+1474
+00:39:52,190 --> 00:39:52,200
+haven't got room for one if I had room
+ 
+
+1475
+00:39:52,200 --> 00:39:53,510
+haven't got room for one if I had room
+for one I'd definitely have a lathe I'd
+
+1476
+00:39:53,510 --> 00:39:53,520
+for one I'd definitely have a lathe I'd
+ 
+
+1477
+00:39:53,520 --> 00:39:55,990
+for one I'd definitely have a lathe I'd
+be using it all the time so I've got the
+
+1478
+00:39:55,990 --> 00:39:56,000
+be using it all the time so I've got the
+ 
+
+1479
+00:39:56,000 --> 00:39:58,030
+be using it all the time so I've got the
+push rod in the
+
+1480
+00:39:58,030 --> 00:39:58,040
+push rod in the
+ 
+
+1481
+00:39:58,040 --> 00:40:01,750
+push rod in the
+nice um snug down so not too tight and
+
+1482
+00:40:01,750 --> 00:40:01,760
+nice um snug down so not too tight and
+ 
+
+1483
+00:40:01,760 --> 00:40:05,510
+nice um snug down so not too tight and
+I've looked at the feeling the outside
+
+1484
+00:40:05,510 --> 00:40:05,520
+I've looked at the feeling the outside
+ 
+
+1485
+00:40:05,520 --> 00:40:08,510
+I've looked at the feeling the outside
+edges there are actually no birds at all
+
+1486
+00:40:08,510 --> 00:40:08,520
+edges there are actually no birds at all
+ 
+
+1487
+00:40:08,520 --> 00:40:10,270
+edges there are actually no birds at all
+obviously
+
+1488
+00:40:10,270 --> 00:40:10,280
+obviously
+ 
+
+1489
+00:40:10,280 --> 00:40:12,829
+obviously
+the the pipe
+
+1490
+00:40:12,829 --> 00:40:12,839
+the the pipe
+ 
+
+1491
+00:40:12,839 --> 00:40:14,829
+the the pipe
+cutter I don't know there might be a
+
+1492
+00:40:14,829 --> 00:40:14,839
+cutter I don't know there might be a
+ 
+
+1493
+00:40:14,839 --> 00:40:16,030
+cutter I don't know there might be a
+little bit I'm actually I'm going to
+
+1494
+00:40:16,030 --> 00:40:16,040
+little bit I'm actually I'm going to
+ 
+
+1495
+00:40:16,040 --> 00:40:17,670
+little bit I'm actually I'm going to
+tickle the outside but we're going to do
+
+1496
+00:40:17,670 --> 00:40:17,680
+tickle the outside but we're going to do
+ 
+
+1497
+00:40:17,680 --> 00:40:20,109
+tickle the outside but we're going to do
+the inside first and what I've got is I
+
+1498
+00:40:20,109 --> 00:40:20,119
+the inside first and what I've got is I
+ 
+
+1499
+00:40:20,119 --> 00:40:21,190
+the inside first and what I've got is I
+have a
+
+1500
+00:40:21,190 --> 00:40:21,200
+have a
+ 
+
+1501
+00:40:21,200 --> 00:40:24,230
+have a
+stone
+
+1502
+00:40:24,230 --> 00:40:24,240
+
+ 
+
+1503
+00:40:24,240 --> 00:40:26,790
+
+um with a pointy I don't know what you
+
+1504
+00:40:26,790 --> 00:40:26,800
+um with a pointy I don't know what you
+ 
+
+1505
+00:40:26,800 --> 00:40:28,270
+um with a pointy I don't know what you
+call these
+
+1506
+00:40:28,270 --> 00:40:28,280
+call these
+ 
+
+1507
+00:40:28,280 --> 00:40:30,990
+call these
+um and on um a hand
+
+1508
+00:40:30,990 --> 00:40:31,000
+um and on um a hand
+ 
+
+1509
+00:40:31,000 --> 00:40:36,790
+um and on um a hand
+drill and
+
+1510
+00:40:36,790 --> 00:40:36,800
+
+ 
+
+1511
+00:40:36,800 --> 00:40:40,670
+
+just going to take those burs off the
+
+1512
+00:40:40,670 --> 00:40:40,680
+just going to take those burs off the
+ 
+
+1513
+00:40:40,680 --> 00:40:46,309
+just going to take those burs off the
+inside not too
+
+1514
+00:40:46,309 --> 00:40:46,319
+
+ 
+
+1515
+00:40:46,319 --> 00:40:49,349
+
+much you can see lots of particles of
+
+1516
+00:40:49,349 --> 00:40:49,359
+much you can see lots of particles of
+ 
+
+1517
+00:40:49,359 --> 00:40:51,390
+much you can see lots of particles of
+metal so these rods need a proper
+
+1518
+00:40:51,390 --> 00:40:51,400
+metal so these rods need a proper
+ 
+
+1519
+00:40:51,400 --> 00:40:53,790
+metal so these rods need a proper
+thorough clean you don't want all that
+
+1520
+00:40:53,790 --> 00:40:53,800
+thorough clean you don't want all that
+ 
+
+1521
+00:40:53,800 --> 00:40:57,390
+thorough clean you don't want all that
+crap getting in your engine do it
+
+1522
+00:40:57,390 --> 00:40:57,400
+crap getting in your engine do it
+ 
+
+1523
+00:40:57,400 --> 00:41:00,430
+crap getting in your engine do it
+and somewhere I've got an
+
+1524
+00:41:00,430 --> 00:41:00,440
+
+ 
+
+1525
+00:41:00,440 --> 00:41:02,710
+
+end there you go the end just starts
+
+1526
+00:41:02,710 --> 00:41:02,720
+end there you go the end just starts
+ 
+
+1527
+00:41:02,720 --> 00:41:03,990
+end there you go the end just starts
+nicely
+
+1528
+00:41:03,990 --> 00:41:04,000
+nicely
+ 
+
+1529
+00:41:04,000 --> 00:41:07,030
+nicely
+now so that's all you need to do just
+
+1530
+00:41:07,030 --> 00:41:07,040
+now so that's all you need to do just
+ 
+
+1531
+00:41:07,040 --> 00:41:08,470
+now so that's all you need to do just
+take off those
+
+1532
+00:41:08,470 --> 00:41:08,480
+take off those
+ 
+
+1533
+00:41:08,480 --> 00:41:09,990
+take off those
+burs
+
+1534
+00:41:09,990 --> 00:41:10,000
+burs
+ 
+
+1535
+00:41:10,000 --> 00:41:12,829
+burs
+nice I'll do the other seven so I put a
+
+1536
+00:41:12,829 --> 00:41:12,839
+nice I'll do the other seven so I put a
+ 
+
+1537
+00:41:12,839 --> 00:41:15,190
+nice I'll do the other seven so I put a
+flat file in the vice and I'm just going
+
+1538
+00:41:15,190 --> 00:41:15,200
+flat file in the vice and I'm just going
+ 
+
+1539
+00:41:15,200 --> 00:41:18,910
+flat file in the vice and I'm just going
+to take off this slight it's not a bur
+
+1540
+00:41:18,910 --> 00:41:18,920
+to take off this slight it's not a bur
+ 
+
+1541
+00:41:18,920 --> 00:41:20,349
+to take off this slight it's not a bur
+but it's just I guess it's where the
+
+1542
+00:41:20,349 --> 00:41:20,359
+but it's just I guess it's where the
+ 
+
+1543
+00:41:20,359 --> 00:41:23,550
+but it's just I guess it's where the
+tubing cutter has pushed material up and
+
+1544
+00:41:23,550 --> 00:41:23,560
+tubing cutter has pushed material up and
+ 
+
+1545
+00:41:23,560 --> 00:41:25,470
+tubing cutter has pushed material up and
+it's a slightly raised on edge you can
+
+1546
+00:41:25,470 --> 00:41:25,480
+it's a slightly raised on edge you can
+ 
+
+1547
+00:41:25,480 --> 00:41:27,710
+it's a slightly raised on edge you can
+just feel it with your fingernail
+
+1548
+00:41:27,710 --> 00:41:27,720
+just feel it with your fingernail
+ 
+
+1549
+00:41:27,720 --> 00:41:30,390
+just feel it with your fingernail
+very very very very faint and what I'm
+
+1550
+00:41:30,390 --> 00:41:30,400
+very very very very faint and what I'm
+ 
+
+1551
+00:41:30,400 --> 00:41:33,430
+very very very very faint and what I'm
+doing is when when I I sand stuff or
+
+1552
+00:41:33,430 --> 00:41:33,440
+doing is when when I I sand stuff or
+ 
+
+1553
+00:41:33,440 --> 00:41:35,829
+doing is when when I I sand stuff or
+file stuff like this which is
+
+1554
+00:41:35,829 --> 00:41:35,839
+file stuff like this which is
+ 
+
+1555
+00:41:35,839 --> 00:41:37,870
+file stuff like this which is
+circular um I always put like a
+
+1556
+00:41:37,870 --> 00:41:37,880
+circular um I always put like a
+ 
+
+1557
+00:41:37,880 --> 00:41:40,910
+circular um I always put like a
+reference Mark I put a little dot so as
+
+1558
+00:41:40,910 --> 00:41:40,920
+reference Mark I put a little dot so as
+ 
+
+1559
+00:41:40,920 --> 00:41:43,150
+reference Mark I put a little dot so as
+I'm I'm going to oops sorry not the
+
+1560
+00:41:43,150 --> 00:41:43,160
+I'm I'm going to oops sorry not the
+ 
+
+1561
+00:41:43,160 --> 00:41:44,990
+I'm I'm going to oops sorry not the
+camera so as I'm filing it I'm I'm going
+
+1562
+00:41:44,990 --> 00:41:45,000
+camera so as I'm filing it I'm I'm going
+ 
+
+1563
+00:41:45,000 --> 00:41:47,630
+camera so as I'm filing it I'm I'm going
+to turn it and I know when I've done a
+
+1564
+00:41:47,630 --> 00:41:47,640
+to turn it and I know when I've done a
+ 
+
+1565
+00:41:47,640 --> 00:41:49,670
+to turn it and I know when I've done a
+one full Revolution so just going to put
+
+1566
+00:41:49,670 --> 00:41:49,680
+one full Revolution so just going to put
+ 
+
+1567
+00:41:49,680 --> 00:42:05,270
+one full Revolution so just going to put
+it on a slight angle
+
+1568
+00:42:05,270 --> 00:42:05,280
+
+ 
+
+1569
+00:42:05,280 --> 00:42:06,230
+
+see without that Mark I would have
+
+1570
+00:42:06,230 --> 00:42:06,240
+see without that Mark I would have
+ 
+
+1571
+00:42:06,240 --> 00:42:07,309
+see without that Mark I would have
+thought I would have done a Revolution
+
+1572
+00:42:07,309 --> 00:42:07,319
+thought I would have done a Revolution
+ 
+
+1573
+00:42:07,319 --> 00:42:09,230
+thought I would have done a Revolution
+by now but I can't even see the dot
+
+1574
+00:42:09,230 --> 00:42:09,240
+by now but I can't even see the dot
+ 
+
+1575
+00:42:09,240 --> 00:42:10,349
+by now but I can't even see the dot
+coming
+
+1576
+00:42:10,349 --> 00:42:10,359
+coming
+ 
+
+1577
+00:42:10,359 --> 00:42:12,670
+coming
+around you just track of where you are
+
+1578
+00:42:12,670 --> 00:42:12,680
+around you just track of where you are
+ 
+
+1579
+00:42:12,680 --> 00:42:18,470
+around you just track of where you are
+there we go back to where we
+
+1580
+00:42:18,470 --> 00:42:18,480
+
+ 
+
+1581
+00:42:18,480 --> 00:42:20,710
+
+started yeah that's all it
+
+1582
+00:42:20,710 --> 00:42:20,720
+started yeah that's all it
+ 
+
+1583
+00:42:20,720 --> 00:42:24,190
+started yeah that's all it
+needed no Mark anymore so there's the
+
+1584
+00:42:24,190 --> 00:42:24,200
+needed no Mark anymore so there's the
+ 
+
+1585
+00:42:24,200 --> 00:42:29,470
+needed no Mark anymore so there's the
+cleaned up end the push tube needs
+
+1586
+00:42:29,470 --> 00:42:29,480
+
+ 
+
+1587
+00:42:29,480 --> 00:42:32,030
+
+clean I will do the other seven first
+
+1588
+00:42:32,030 --> 00:42:32,040
+clean I will do the other seven first
+ 
+
+1589
+00:42:32,040 --> 00:42:33,109
+clean I will do the other seven first
+thing we're going to do is we're just
+
+1590
+00:42:33,109 --> 00:42:33,119
+thing we're going to do is we're just
+ 
+
+1591
+00:42:33,119 --> 00:42:35,030
+thing we're going to do is we're just
+going to blow some air
+
+1592
+00:42:35,030 --> 00:42:35,040
+going to blow some air
+ 
+
+1593
+00:42:35,040 --> 00:42:39,549
+going to blow some air
+down so the end of my air gun over the
+
+1594
+00:42:39,549 --> 00:42:39,559
+down so the end of my air gun over the
+ 
+
+1595
+00:42:39,559 --> 00:42:41,309
+down so the end of my air gun over the
+hole in the end of the
+
+1596
+00:42:41,309 --> 00:42:41,319
+hole in the end of the
+ 
+
+1597
+00:42:41,319 --> 00:42:46,230
+hole in the end of the
+tube
+
+1598
+00:42:46,230 --> 00:42:46,240
+
+ 
+
+1599
+00:42:46,240 --> 00:42:48,870
+
+and next I'm going to blow some WD40
+
+1600
+00:42:48,870 --> 00:42:48,880
+and next I'm going to blow some WD40
+ 
+
+1601
+00:42:48,880 --> 00:42:52,470
+and next I'm going to blow some WD40
+through it now I'm I'm I'm not sponsored
+
+1602
+00:42:52,470 --> 00:42:52,480
+through it now I'm I'm I'm not sponsored
+ 
+
+1603
+00:42:52,480 --> 00:42:53,430
+through it now I'm I'm I'm not sponsored
+by
+
+1604
+00:42:53,430 --> 00:42:53,440
+by
+ 
+
+1605
+00:42:53,440 --> 00:42:58,069
+by
+WD40 I wish I was I use enough of it so
+
+1606
+00:42:58,069 --> 00:42:58,079
+WD40 I wish I was I use enough of it so
+ 
+
+1607
+00:42:58,079 --> 00:43:00,109
+WD40 I wish I was I use enough of it so
+just putting the nozzle in the endend
+
+1608
+00:43:00,109 --> 00:43:00,119
+just putting the nozzle in the endend
+ 
+
+1609
+00:43:00,119 --> 00:43:03,470
+just putting the nozzle in the endend
+and then I'm going to catch what comes
+
+1610
+00:43:03,470 --> 00:43:03,480
+and then I'm going to catch what comes
+ 
+
+1611
+00:43:03,480 --> 00:43:06,270
+and then I'm going to catch what comes
+out and I'm I'm actually turning it to
+
+1612
+00:43:06,270 --> 00:43:06,280
+out and I'm I'm actually turning it to
+ 
+
+1613
+00:43:06,280 --> 00:43:10,270
+out and I'm I'm actually turning it to
+make sure that the w40 runs all the way
+
+1614
+00:43:10,270 --> 00:43:10,280
+make sure that the w40 runs all the way
+ 
+
+1615
+00:43:10,280 --> 00:43:13,109
+make sure that the w40 runs all the way
+down the inside of the
+
+1616
+00:43:13,109 --> 00:43:13,119
+down the inside of the
+ 
+
+1617
+00:43:13,119 --> 00:43:16,069
+down the inside of the
+tube like
+
+1618
+00:43:16,069 --> 00:43:16,079
+tube like
+ 
+
+1619
+00:43:16,079 --> 00:43:20,150
+tube like
+that tip it all
+
+1620
+00:43:20,150 --> 00:43:20,160
+
+ 
+
+1621
+00:43:20,160 --> 00:43:22,990
+
+out and
+
+1622
+00:43:22,990 --> 00:43:23,000
+out and
+ 
+
+1623
+00:43:23,000 --> 00:43:32,069
+out and
+then on the WD40 I'll put it to one side
+
+1624
+00:43:32,069 --> 00:43:32,079
+
+ 
+
+1625
+00:43:32,079 --> 00:43:32,910
+
+have a
+
+1626
+00:43:32,910 --> 00:43:32,920
+have a
+ 
+
+1627
+00:43:32,920 --> 00:43:35,069
+have a
+look yeah and you can see there's tiny
+
+1628
+00:43:35,069 --> 00:43:35,079
+look yeah and you can see there's tiny
+ 
+
+1629
+00:43:35,079 --> 00:43:36,750
+look yeah and you can see there's tiny
+little bit of crap in there that have
+
+1630
+00:43:36,750 --> 00:43:36,760
+little bit of crap in there that have
+ 
+
+1631
+00:43:36,760 --> 00:43:39,190
+little bit of crap in there that have
+come out so job done I'll now blast it
+
+1632
+00:43:39,190 --> 00:43:39,200
+come out so job done I'll now blast it
+ 
+
+1633
+00:43:39,200 --> 00:43:53,990
+come out so job done I'll now blast it
+through there
+
+1634
+00:43:53,990 --> 00:43:54,000
+
+ 
+
+1635
+00:43:54,000 --> 00:43:57,510
+
+again have a look inside lovely clean
+
+1636
+00:43:57,510 --> 00:43:57,520
+again have a look inside lovely clean
+ 
+
+1637
+00:43:57,520 --> 00:44:01,190
+again have a look inside lovely clean
+let's get the outside a bit of a
+
+1638
+00:44:01,190 --> 00:44:01,200
+
+ 
+
+1639
+00:44:01,200 --> 00:44:03,910
+
+wipe and we'll do the other seven yeah
+
+1640
+00:44:03,910 --> 00:44:03,920
+wipe and we'll do the other seven yeah
+ 
+
+1641
+00:44:03,920 --> 00:44:05,790
+wipe and we'll do the other seven yeah
+so this is the bit I'm dreading is
+
+1642
+00:44:05,790 --> 00:44:05,800
+so this is the bit I'm dreading is
+ 
+
+1643
+00:44:05,800 --> 00:44:09,470
+so this is the bit I'm dreading is
+putting these ends in the idea is is you
+
+1644
+00:44:09,470 --> 00:44:09,480
+putting these ends in the idea is is you
+ 
+
+1645
+00:44:09,480 --> 00:44:13,910
+putting these ends in the idea is is you
+just Hammer them in um and I've read
+
+1646
+00:44:13,910 --> 00:44:13,920
+just Hammer them in um and I've read
+ 
+
+1647
+00:44:13,920 --> 00:44:15,990
+just Hammer them in um and I've read
+that some guys used a block of wood at
+
+1648
+00:44:15,990 --> 00:44:16,000
+that some guys used a block of wood at
+ 
+
+1649
+00:44:16,000 --> 00:44:17,990
+that some guys used a block of wood at
+each end to
+
+1650
+00:44:17,990 --> 00:44:18,000
+each end to
+ 
+
+1651
+00:44:18,000 --> 00:44:21,230
+each end to
+protect the the you know the the Bold
+
+1652
+00:44:21,230 --> 00:44:21,240
+protect the the you know the the Bold
+ 
+
+1653
+00:44:21,240 --> 00:44:22,470
+protect the the you know the the Bold
+ends of the I'm trying to get out the
+
+1654
+00:44:22,470 --> 00:44:22,480
+ends of the I'm trying to get out the
+ 
+
+1655
+00:44:22,480 --> 00:44:25,190
+ends of the I'm trying to get out the
+bag here so to protect the Bal ends but
+
+1656
+00:44:25,190 --> 00:44:25,200
+bag here so to protect the Bal ends but
+ 
+
+1657
+00:44:25,200 --> 00:44:26,549
+bag here so to protect the Bal ends but
+um what you're supposed to use is some
+
+1658
+00:44:26,549 --> 00:44:26,559
+um what you're supposed to use is some
+ 
+
+1659
+00:44:26,559 --> 00:44:28,150
+um what you're supposed to use is some
+old
+
+1660
+00:44:28,150 --> 00:44:28,160
+old
+ 
+
+1661
+00:44:28,160 --> 00:44:31,270
+old
+now I haven't got any old
+
+1662
+00:44:31,270 --> 00:44:31,280
+now I haven't got any old
+ 
+
+1663
+00:44:31,280 --> 00:44:32,950
+now I haven't got any old
+lifters
+
+1664
+00:44:32,950 --> 00:44:32,960
+lifters
+ 
+
+1665
+00:44:32,960 --> 00:44:36,309
+lifters
+um but I have got some Porsche 356
+
+1666
+00:44:36,309 --> 00:44:36,319
+um but I have got some Porsche 356
+ 
+
+1667
+00:44:36,319 --> 00:44:39,270
+um but I have got some Porsche 356
+lifters which have the same radius end
+
+1668
+00:44:39,270 --> 00:44:39,280
+lifters which have the same radius end
+ 
+
+1669
+00:44:39,280 --> 00:44:43,510
+lifters which have the same radius end
+for the uh for the push rods
+
+1670
+00:44:43,510 --> 00:44:43,520
+for the uh for the push rods
+ 
+
+1671
+00:44:43,520 --> 00:44:45,870
+for the uh for the push rods
+unfortunately they're not like the VW
+
+1672
+00:44:45,870 --> 00:44:45,880
+unfortunately they're not like the VW
+ 
+
+1673
+00:44:45,880 --> 00:44:48,990
+unfortunately they're not like the VW
+ones which have got a guide to help you
+
+1674
+00:44:48,990 --> 00:44:49,000
+ones which have got a guide to help you
+ 
+
+1675
+00:44:49,000 --> 00:44:51,549
+ones which have got a guide to help you
+so I've got a piece of copper uh piece
+
+1676
+00:44:51,549 --> 00:44:51,559
+so I've got a piece of copper uh piece
+ 
+
+1677
+00:44:51,559 --> 00:44:54,190
+so I've got a piece of copper uh piece
+of copper pipe
+
+1678
+00:44:54,190 --> 00:44:54,200
+of copper pipe
+ 
+
+1679
+00:44:54,200 --> 00:44:58,910
+of copper pipe
+and the end of the push rod we just sit
+
+1680
+00:44:58,910 --> 00:44:58,920
+and the end of the push rod we just sit
+ 
+
+1681
+00:44:58,920 --> 00:45:01,710
+and the end of the push rod we just sit
+inside um I have another lifter in the
+
+1682
+00:45:01,710 --> 00:45:01,720
+inside um I have another lifter in the
+ 
+
+1683
+00:45:01,720 --> 00:45:05,069
+inside um I have another lifter in the
+bottomed out in the vice here ready to
+
+1684
+00:45:05,069 --> 00:45:05,079
+bottomed out in the vice here ready to
+ 
+
+1685
+00:45:05,079 --> 00:45:09,109
+bottomed out in the vice here ready to
+go um so we'll put the
+
+1686
+00:45:09,109 --> 00:45:09,119
+go um so we'll put the
+ 
+
+1687
+00:45:09,119 --> 00:45:11,309
+go um so we'll put the
+end of the push roll which already has
+
+1688
+00:45:11,309 --> 00:45:11,319
+end of the push roll which already has
+ 
+
+1689
+00:45:11,319 --> 00:45:14,349
+end of the push roll which already has
+its tip and we put the new
+
+1690
+00:45:14,349 --> 00:45:14,359
+its tip and we put the new
+ 
+
+1691
+00:45:14,359 --> 00:45:16,589
+its tip and we put the new
+tip tell you what I might put a little
+
+1692
+00:45:16,589 --> 00:45:16,599
+tip tell you what I might put a little
+ 
+
+1693
+00:45:16,599 --> 00:45:19,430
+tip tell you what I might put a little
+bit of oil on just to help I'm not sure
+
+1694
+00:45:19,430 --> 00:45:19,440
+bit of oil on just to help I'm not sure
+ 
+
+1695
+00:45:19,440 --> 00:45:21,349
+bit of oil on just to help I'm not sure
+that will make any difference but who
+
+1696
+00:45:21,349 --> 00:45:21,359
+that will make any difference but who
+ 
+
+1697
+00:45:21,359 --> 00:45:25,069
+that will make any difference but who
+knows it might
+
+1698
+00:45:25,069 --> 00:45:25,079
+
+ 
+
+1699
+00:45:25,079 --> 00:45:34,589
+
+do bit of oil
+
+1700
+00:45:34,589 --> 00:45:34,599
+
+ 
+
+1701
+00:45:34,599 --> 00:45:37,349
+
+and
+
+1702
+00:45:37,349 --> 00:45:37,359
+
+ 
+
+1703
+00:45:37,359 --> 00:45:42,790
+
+then put my Lifter on hold the
+
+1704
+00:45:42,790 --> 00:45:42,800
+
+ 
+
+1705
+00:45:42,800 --> 00:45:45,950
+
+guide it's not a very Precision thing is
+
+1706
+00:45:45,950 --> 00:45:45,960
+guide it's not a very Precision thing is
+ 
+
+1707
+00:45:45,960 --> 00:45:54,030
+guide it's not a very Precision thing is
+it big hammer and then
+
+1708
+00:45:54,030 --> 00:45:54,040
+
+ 
+
+1709
+00:45:54,040 --> 00:46:01,870
+
+we'll feel it's not
+
+1710
+00:46:01,870 --> 00:46:01,880
+
+ 
+
+1711
+00:46:01,880 --> 00:46:04,829
+
+oh it's gone in quite a way
+
+1712
+00:46:04,829 --> 00:46:04,839
+oh it's gone in quite a way
+ 
+
+1713
+00:46:04,839 --> 00:46:07,150
+oh it's gone in quite a way
+already that's
+
+1714
+00:46:07,150 --> 00:46:07,160
+already that's
+ 
+
+1715
+00:46:07,160 --> 00:46:11,589
+already that's
+good we'll keep hammering
+
+1716
+00:46:11,589 --> 00:46:11,599
+
+ 
+
+1717
+00:46:11,599 --> 00:46:15,349
+
+away apparently you can hear and feel a
+
+1718
+00:46:15,349 --> 00:46:15,359
+away apparently you can hear and feel a
+ 
+
+1719
+00:46:15,359 --> 00:46:17,349
+away apparently you can hear and feel a
+difference when it hits the
+
+1720
+00:46:17,349 --> 00:46:17,359
+difference when it hits the
+ 
+
+1721
+00:46:17,359 --> 00:46:30,670
+difference when it hits the
+end that's true or not
+
+1722
+00:46:30,670 --> 00:46:30,680
+
+ 
+
+1723
+00:46:30,680 --> 00:46:50,870
+
+down a bit
+
+1724
+00:46:50,870 --> 00:46:50,880
+
+ 
+
+1725
+00:46:50,880 --> 00:46:52,390
+
+more
+
+1726
+00:46:52,390 --> 00:46:52,400
+more
+ 
+
+1727
+00:46:52,400 --> 00:46:54,990
+more
+yeah that's down give it another tap I
+
+1728
+00:46:54,990 --> 00:46:55,000
+yeah that's down give it another tap I
+ 
+
+1729
+00:46:55,000 --> 00:46:56,549
+yeah that's down give it another tap I
+didn't hear a difference or feel a
+
+1730
+00:46:56,549 --> 00:46:56,559
+didn't hear a difference or feel a
+ 
+
+1731
+00:46:56,559 --> 00:47:13,270
+didn't hear a difference or feel a
+difference
+
+1732
+00:47:13,270 --> 00:47:13,280
+
+ 
+
+1733
+00:47:13,280 --> 00:47:16,990
+
+that's
+
+1734
+00:47:16,990 --> 00:47:17,000
+
+ 
+
+1735
+00:47:17,000 --> 00:47:19,910
+
+down there we
+
+1736
+00:47:19,910 --> 00:47:19,920
+down there we
+ 
+
+1737
+00:47:19,920 --> 00:47:24,750
+down there we
+go push rod just got seven more to do
+
+1738
+00:47:24,750 --> 00:47:24,760
+go push rod just got seven more to do
+ 
+
+1739
+00:47:24,760 --> 00:47:27,270
+go push rod just got seven more to do
+there we go eight lifters and the tool
+
+1740
+00:47:27,270 --> 00:47:27,280
+there we go eight lifters and the tool
+ 
+
+1741
+00:47:27,280 --> 00:47:29,829
+there we go eight lifters and the tool
+as well just to show you they're all the
+
+1742
+00:47:29,829 --> 00:47:29,839
+as well just to show you they're all the
+ 
+
+1743
+00:47:29,839 --> 00:47:33,630
+as well just to show you they're all the
+same length is within a mill so maybe if
+
+1744
+00:47:33,630 --> 00:47:33,640
+same length is within a mill so maybe if
+ 
+
+1745
+00:47:33,640 --> 00:47:40,030
+same length is within a mill so maybe if
+I get this straight edge on
+
+1746
+00:47:40,030 --> 00:47:40,040
+
+ 
+
+1747
+00:47:40,040 --> 00:47:44,549
+
+them look over the top I
+
+1748
+00:47:44,549 --> 00:47:44,559
+them look over the top I
+ 
+
+1749
+00:47:44,559 --> 00:47:48,470
+them look over the top I
+mean all pretty good so that was uh
+
+1750
+00:47:48,470 --> 00:47:48,480
+mean all pretty good so that was uh
+ 
+
+1751
+00:47:48,480 --> 00:47:51,790
+mean all pretty good so that was uh
+pretty painless yeah so that was uh a
+
+1752
+00:47:51,790 --> 00:47:51,800
+pretty painless yeah so that was uh a
+ 
+
+1753
+00:47:51,800 --> 00:47:54,589
+pretty painless yeah so that was uh a
+lot less painless making these things
+
+1754
+00:47:54,589 --> 00:47:54,599
+lot less painless making these things
+ 
+
+1755
+00:47:54,599 --> 00:47:56,109
+lot less painless making these things
+than I thought it was going to be I was
+
+1756
+00:47:56,109 --> 00:47:56,119
+than I thought it was going to be I was
+ 
+
+1757
+00:47:56,119 --> 00:47:58,349
+than I thought it was going to be I was
+dreading hammering the ends on and in
+
+1758
+00:47:58,349 --> 00:47:58,359
+dreading hammering the ends on and in
+ 
+
+1759
+00:47:58,359 --> 00:48:01,950
+dreading hammering the ends on and in
+the end um they did go on there's got to
+
+1760
+00:48:01,950 --> 00:48:01,960
+the end um they did go on there's got to
+ 
+
+1761
+00:48:01,960 --> 00:48:04,790
+the end um they did go on there's got to
+be a more elegant way of doing it than
+
+1762
+00:48:04,790 --> 00:48:04,800
+be a more elegant way of doing it than
+ 
+
+1763
+00:48:04,800 --> 00:48:07,349
+be a more elegant way of doing it than
+just smashing it with a hammer um maybe
+
+1764
+00:48:07,349 --> 00:48:07,359
+just smashing it with a hammer um maybe
+ 
+
+1765
+00:48:07,359 --> 00:48:08,470
+just smashing it with a hammer um maybe
+some sort of
+
+1766
+00:48:08,470 --> 00:48:08,480
+some sort of
+ 
+
+1767
+00:48:08,480 --> 00:48:10,630
+some sort of
+press uh maybe you can make some sort of
+
+1768
+00:48:10,630 --> 00:48:10,640
+press uh maybe you can make some sort of
+ 
+
+1769
+00:48:10,640 --> 00:48:14,510
+press uh maybe you can make some sort of
+tool where the sleeve the rod goes into
+
+1770
+00:48:14,510 --> 00:48:14,520
+tool where the sleeve the rod goes into
+ 
+
+1771
+00:48:14,520 --> 00:48:17,910
+tool where the sleeve the rod goes into
+with a radius end and a cap and you just
+
+1772
+00:48:17,910 --> 00:48:17,920
+with a radius end and a cap and you just
+ 
+
+1773
+00:48:17,920 --> 00:48:19,510
+with a radius end and a cap and you just
+press them down then but then I guess
+
+1774
+00:48:19,510 --> 00:48:19,520
+press them down then but then I guess
+ 
+
+1775
+00:48:19,520 --> 00:48:21,990
+press them down then but then I guess
+there's there's a danger of once you've
+
+1776
+00:48:21,990 --> 00:48:22,000
+there's there's a danger of once you've
+ 
+
+1777
+00:48:22,000 --> 00:48:24,230
+there's there's a danger of once you've
+pressed it to the end the pressure could
+
+1778
+00:48:24,230 --> 00:48:24,240
+pressed it to the end the pressure could
+ 
+
+1779
+00:48:24,240 --> 00:48:27,470
+pressed it to the end the pressure could
+could continue and bend your Your Rod
+
+1780
+00:48:27,470 --> 00:48:27,480
+could continue and bend your Your Rod
+ 
+
+1781
+00:48:27,480 --> 00:48:31,510
+could continue and bend your Your Rod
+and you don't want bent rods
+
+1782
+00:48:31,510 --> 00:48:31,520
+and you don't want bent rods
+ 
+
+1783
+00:48:31,520 --> 00:48:35,750
+and you don't want bent rods
+so that is rocker geometry
+
+1784
+00:48:35,750 --> 00:48:35,760
+so that is rocker geometry
+ 
+
+1785
+00:48:35,760 --> 00:48:39,870
+so that is rocker geometry
+complete I waiting for the under
+
+1786
+00:48:39,870 --> 00:48:39,880
+complete I waiting for the under
+ 
+
+1787
+00:48:39,880 --> 00:48:43,150
+complete I waiting for the under
+cylinder baffle tins to turn up before I
+
+1788
+00:48:43,150 --> 00:48:43,160
+cylinder baffle tins to turn up before I
+ 
+
+1789
+00:48:43,160 --> 00:48:44,470
+cylinder baffle tins to turn up before I
+can bolt down the heads and once I've
+
+1790
+00:48:44,470 --> 00:48:44,480
+can bolt down the heads and once I've
+ 
+
+1791
+00:48:44,480 --> 00:48:47,069
+can bolt down the heads and once I've
+got those I can bolt down the heads and
+
+1792
+00:48:47,069 --> 00:48:47,079
+got those I can bolt down the heads and
+ 
+
+1793
+00:48:47,079 --> 00:48:48,270
+got those I can bolt down the heads and
+continue with the
+
+1794
+00:48:48,270 --> 00:48:48,280
+continue with the
+ 
+
+1795
+00:48:48,280 --> 00:48:52,200
+continue with the
+build thanks for watching
+

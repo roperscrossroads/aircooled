@@ -1,0 +1,6775 @@
+1
+00:00:00,020 --> 00:00:05,749
+
+[Music]
+
+2
+00:00:05,749 --> 00:00:05,759
+
+ 
+
+3
+00:00:05,759 --> 00:00:06,150
+
+hi
+
+4
+00:00:06,150 --> 00:00:06,160
+hi
+ 
+
+5
+00:00:06,160 --> 00:00:08,230
+hi
+welcome to air cooled anything today i'm
+
+6
+00:00:08,230 --> 00:00:08,240
+welcome to air cooled anything today i'm
+ 
+
+7
+00:00:08,240 --> 00:00:09,430
+welcome to air cooled anything today i'm
+going to work in again
+
+8
+00:00:09,430 --> 00:00:09,440
+going to work in again
+ 
+
+9
+00:00:09,440 --> 00:00:12,910
+going to work in again
+on my cb performance builders choice kit
+
+10
+00:00:12,910 --> 00:00:12,920
+on my cb performance builders choice kit
+ 
+
+11
+00:00:12,920 --> 00:00:15,749
+on my cb performance builders choice kit
+2017 cc motor
+
+12
+00:00:15,749 --> 00:00:15,759
+2017 cc motor
+ 
+
+13
+00:00:15,759 --> 00:00:17,510
+2017 cc motor
+i'm going to be installing the crank
+
+14
+00:00:17,510 --> 00:00:17,520
+i'm going to be installing the crank
+ 
+
+15
+00:00:17,520 --> 00:00:19,189
+i'm going to be installing the crank
+gears onto the crank
+
+16
+00:00:19,189 --> 00:00:19,199
+gears onto the crank
+ 
+
+17
+00:00:19,199 --> 00:00:21,349
+gears onto the crank
+but before i do that i have to clean it
+
+18
+00:00:21,349 --> 00:00:21,359
+but before i do that i have to clean it
+ 
+
+19
+00:00:21,359 --> 00:00:22,390
+but before i do that i have to clean it
+up because it's a
+
+20
+00:00:22,390 --> 00:00:22,400
+up because it's a
+ 
+
+21
+00:00:22,400 --> 00:00:24,230
+up because it's a
+cb performance crank it's got soft plugs
+
+22
+00:00:24,230 --> 00:00:24,240
+cb performance crank it's got soft plugs
+ 
+
+23
+00:00:24,240 --> 00:00:26,310
+cb performance crank it's got soft plugs
+which you take out an allen key
+
+24
+00:00:26,310 --> 00:00:26,320
+which you take out an allen key
+ 
+
+25
+00:00:26,320 --> 00:00:27,990
+which you take out an allen key
+blast it out clean it make sure there's
+
+26
+00:00:27,990 --> 00:00:28,000
+blast it out clean it make sure there's
+ 
+
+27
+00:00:28,000 --> 00:00:29,990
+blast it out clean it make sure there's
+no manufacturing
+
+28
+00:00:29,990 --> 00:00:30,000
+no manufacturing
+ 
+
+29
+00:00:30,000 --> 00:00:32,229
+no manufacturing
+gunge in there and then we put these
+
+30
+00:00:32,229 --> 00:00:32,239
+gunge in there and then we put these
+ 
+
+31
+00:00:32,239 --> 00:00:33,910
+gunge in there and then we put these
+back in using loctite
+
+32
+00:00:33,910 --> 00:00:33,920
+back in using loctite
+ 
+
+33
+00:00:33,920 --> 00:00:35,590
+back in using loctite
+and that's the crank then it's a
+
+34
+00:00:35,590 --> 00:00:35,600
+and that's the crank then it's a
+ 
+
+35
+00:00:35,600 --> 00:00:38,229
+and that's the crank then it's a
+question of building up the
+
+36
+00:00:38,229 --> 00:00:38,239
+question of building up the
+ 
+
+37
+00:00:38,239 --> 00:00:40,310
+question of building up the
+all the crank gears i can't do that
+
+38
+00:00:40,310 --> 00:00:40,320
+all the crank gears i can't do that
+ 
+
+39
+00:00:40,320 --> 00:00:41,910
+all the crank gears i can't do that
+today though because
+
+40
+00:00:41,910 --> 00:00:41,920
+today though because
+ 
+
+41
+00:00:41,920 --> 00:00:43,590
+today though because
+one of the bits i didn't order from them
+
+42
+00:00:43,590 --> 00:00:43,600
+one of the bits i didn't order from them
+ 
+
+43
+00:00:43,600 --> 00:00:45,029
+one of the bits i didn't order from them
+and weren't on the list of parts i
+
+44
+00:00:45,029 --> 00:00:45,039
+and weren't on the list of parts i
+ 
+
+45
+00:00:45,039 --> 00:00:45,830
+and weren't on the list of parts i
+bought
+
+46
+00:00:45,830 --> 00:00:45,840
+bought
+ 
+
+47
+00:00:45,840 --> 00:00:49,029
+bought
+was the distributed drive gear
+
+48
+00:00:49,029 --> 00:00:49,039
+was the distributed drive gear
+ 
+
+49
+00:00:49,039 --> 00:00:51,110
+was the distributed drive gear
+that goes on the crank so i've had to
+
+50
+00:00:51,110 --> 00:00:51,120
+that goes on the crank so i've had to
+ 
+
+51
+00:00:51,120 --> 00:00:52,310
+that goes on the crank so i've had to
+order one of those i don't have to wait
+
+52
+00:00:52,310 --> 00:00:52,320
+order one of those i don't have to wait
+ 
+
+53
+00:00:52,320 --> 00:00:54,069
+order one of those i don't have to wait
+a day or two for them to come
+
+54
+00:00:54,069 --> 00:00:54,079
+a day or two for them to come
+ 
+
+55
+00:00:54,079 --> 00:00:56,630
+a day or two for them to come
+the soft plugs located on these lobes
+
+56
+00:00:56,630 --> 00:00:56,640
+the soft plugs located on these lobes
+ 
+
+57
+00:00:56,640 --> 00:00:57,990
+the soft plugs located on these lobes
+there's four of them
+
+58
+00:00:57,990 --> 00:00:58,000
+there's four of them
+ 
+
+59
+00:00:58,000 --> 00:01:01,110
+there's four of them
+i'll just show you one just pump comes
+
+60
+00:01:01,110 --> 00:01:01,120
+i'll just show you one just pump comes
+ 
+
+61
+00:01:01,120 --> 00:01:06,070
+i'll just show you one just pump comes
+out easily like this
+
+62
+00:01:06,070 --> 00:01:06,080
+
+ 
+
+63
+00:01:06,080 --> 00:01:08,550
+
+that's it like a little grub screw so
+
+64
+00:01:08,550 --> 00:01:08,560
+that's it like a little grub screw so
+ 
+
+65
+00:01:08,560 --> 00:01:09,990
+that's it like a little grub screw so
+now all i'm going to do
+
+66
+00:01:09,990 --> 00:01:10,000
+now all i'm going to do
+ 
+
+67
+00:01:10,000 --> 00:01:12,710
+now all i'm going to do
+is use wd-40 in all little holes and
+
+68
+00:01:12,710 --> 00:01:12,720
+is use wd-40 in all little holes and
+ 
+
+69
+00:01:12,720 --> 00:01:13,510
+is use wd-40 in all little holes and
+blast it all
+
+70
+00:01:13,510 --> 00:01:13,520
+blast it all
+ 
+
+71
+00:01:13,520 --> 00:01:15,109
+blast it all
+out i'll start at the top and work my
+
+72
+00:01:15,109 --> 00:01:15,119
+out i'll start at the top and work my
+ 
+
+73
+00:01:15,119 --> 00:01:32,149
+out i'll start at the top and work my
+way down
+
+74
+00:01:32,149 --> 00:01:32,159
+
+ 
+
+75
+00:01:32,159 --> 00:01:35,429
+
+it says on the box to use 242
+
+76
+00:01:35,429 --> 00:01:35,439
+it says on the box to use 242
+ 
+
+77
+00:01:35,439 --> 00:01:38,950
+it says on the box to use 242
+blue loctite or similar
+
+78
+00:01:38,950 --> 00:01:38,960
+blue loctite or similar
+ 
+
+79
+00:01:38,960 --> 00:01:40,550
+blue loctite or similar
+well i've got two four three blue
+
+80
+00:01:40,550 --> 00:01:40,560
+well i've got two four three blue
+ 
+
+81
+00:01:40,560 --> 00:01:44,149
+well i've got two four three blue
+loctite
+
+82
+00:01:44,149 --> 00:01:44,159
+
+ 
+
+83
+00:01:44,159 --> 00:01:51,910
+
+plop it in
+
+84
+00:01:51,910 --> 00:01:51,920
+
+ 
+
+85
+00:01:51,920 --> 00:01:54,389
+
+so crank's all cleaned up soft plugs
+
+86
+00:01:54,389 --> 00:01:54,399
+so crank's all cleaned up soft plugs
+ 
+
+87
+00:01:54,399 --> 00:01:56,870
+so crank's all cleaned up soft plugs
+back in lock tight
+
+88
+00:01:56,870 --> 00:01:56,880
+back in lock tight
+ 
+
+89
+00:01:56,880 --> 00:01:59,670
+back in lock tight
+good i can't believe how dirty the crank
+
+90
+00:01:59,670 --> 00:01:59,680
+good i can't believe how dirty the crank
+ 
+
+91
+00:01:59,680 --> 00:02:00,069
+good i can't believe how dirty the crank
+was
+
+92
+00:02:00,069 --> 00:02:00,079
+was
+ 
+
+93
+00:02:00,079 --> 00:02:03,510
+was
+it took a whole can of wd-40 and two
+
+94
+00:02:03,510 --> 00:02:03,520
+it took a whole can of wd-40 and two
+ 
+
+95
+00:02:03,520 --> 00:02:04,310
+it took a whole can of wd-40 and two
+rolls
+
+96
+00:02:04,310 --> 00:02:04,320
+rolls
+ 
+
+97
+00:02:04,320 --> 00:02:06,830
+rolls
+of kitchen towel to get it clean i was
+
+98
+00:02:06,830 --> 00:02:06,840
+of kitchen towel to get it clean i was
+ 
+
+99
+00:02:06,840 --> 00:02:08,869
+of kitchen towel to get it clean i was
+expecting
+
+100
+00:02:08,869 --> 00:02:08,879
+expecting
+ 
+
+101
+00:02:08,879 --> 00:02:11,510
+expecting
+the engine case to be that dirty and
+
+102
+00:02:11,510 --> 00:02:11,520
+the engine case to be that dirty and
+ 
+
+103
+00:02:11,520 --> 00:02:13,190
+the engine case to be that dirty and
+this to be a bit cleaner
+
+104
+00:02:13,190 --> 00:02:13,200
+this to be a bit cleaner
+ 
+
+105
+00:02:13,200 --> 00:02:16,150
+this to be a bit cleaner
+but i guess it's just what dirt from
+
+106
+00:02:16,150 --> 00:02:16,160
+but i guess it's just what dirt from
+ 
+
+107
+00:02:16,160 --> 00:02:17,910
+but i guess it's just what dirt from
+when it's been manufactured
+
+108
+00:02:17,910 --> 00:02:17,920
+when it's been manufactured
+ 
+
+109
+00:02:17,920 --> 00:02:21,990
+when it's been manufactured
+this is a cb performance
+
+110
+00:02:21,990 --> 00:02:22,000
+this is a cb performance
+ 
+
+111
+00:02:22,000 --> 00:02:28,550
+this is a cb performance
+78.4 millimeter crank count balanced
+
+112
+00:02:28,550 --> 00:02:28,560
+
+ 
+
+113
+00:02:28,560 --> 00:02:32,390
+
+uh forged um
+
+114
+00:02:32,390 --> 00:02:32,400
+
+ 
+
+115
+00:02:32,400 --> 00:02:34,070
+
+chromalight i think actually isn't it
+
+116
+00:02:34,070 --> 00:02:34,080
+chromalight i think actually isn't it
+ 
+
+117
+00:02:34,080 --> 00:02:36,070
+chromalight i think actually isn't it
+yeah it's chrome light
+
+118
+00:02:36,070 --> 00:02:36,080
+yeah it's chrome light
+ 
+
+119
+00:02:36,080 --> 00:02:39,910
+yeah it's chrome light
+forged grandma brand new
+
+120
+00:02:39,910 --> 00:02:39,920
+forged grandma brand new
+ 
+
+121
+00:02:39,920 --> 00:02:42,710
+forged grandma brand new
+um never had a new crank before all the
+
+122
+00:02:42,710 --> 00:02:42,720
+um never had a new crank before all the
+ 
+
+123
+00:02:42,720 --> 00:02:43,589
+um never had a new crank before all the
+cranks i've ever
+
+124
+00:02:43,589 --> 00:02:43,599
+cranks i've ever
+ 
+
+125
+00:02:43,599 --> 00:02:44,550
+cranks i've ever
+fitted two engines have been
+
+126
+00:02:44,550 --> 00:02:44,560
+fitted two engines have been
+ 
+
+127
+00:02:44,560 --> 00:02:46,550
+fitted two engines have been
+reconditioned so this is a new
+
+128
+00:02:46,550 --> 00:02:46,560
+reconditioned so this is a new
+ 
+
+129
+00:02:46,560 --> 00:02:47,750
+reconditioned so this is a new
+experience
+
+130
+00:02:47,750 --> 00:02:47,760
+experience
+ 
+
+131
+00:02:47,760 --> 00:02:50,150
+experience
+so i'm just test fitting the bearings
+
+132
+00:02:50,150 --> 00:02:50,160
+so i'm just test fitting the bearings
+ 
+
+133
+00:02:50,160 --> 00:02:52,229
+so i'm just test fitting the bearings
+and you can see i've already marked up
+
+134
+00:02:52,229 --> 00:02:52,239
+and you can see i've already marked up
+ 
+
+135
+00:02:52,239 --> 00:02:53,589
+and you can see i've already marked up
+where they go so once they're on the
+
+136
+00:02:53,589 --> 00:02:53,599
+where they go so once they're on the
+ 
+
+137
+00:02:53,599 --> 00:02:54,229
+where they go so once they're on the
+crank
+
+138
+00:02:54,229 --> 00:02:54,239
+crank
+ 
+
+139
+00:02:54,239 --> 00:02:55,670
+crank
+and you're putting the seat in the crank
+
+140
+00:02:55,670 --> 00:02:55,680
+and you're putting the seat in the crank
+ 
+
+141
+00:02:55,680 --> 00:02:57,270
+and you're putting the seat in the crank
+into the case
+
+142
+00:02:57,270 --> 00:02:57,280
+into the case
+ 
+
+143
+00:02:57,280 --> 00:03:00,309
+into the case
+you know where they're going to go so
+
+144
+00:03:00,309 --> 00:03:00,319
+you know where they're going to go so
+ 
+
+145
+00:03:00,319 --> 00:03:02,710
+you know where they're going to go so
+let's just pop that in
+
+146
+00:03:02,710 --> 00:03:02,720
+let's just pop that in
+ 
+
+147
+00:03:02,720 --> 00:03:04,790
+let's just pop that in
+there you go that's seated and then you
+
+148
+00:03:04,790 --> 00:03:04,800
+there you go that's seated and then you
+ 
+
+149
+00:03:04,800 --> 00:03:05,910
+there you go that's seated and then you
+can see
+
+150
+00:03:05,910 --> 00:03:05,920
+can see
+ 
+
+151
+00:03:05,920 --> 00:03:09,270
+can see
+where i've just used a sharpie
+
+152
+00:03:09,270 --> 00:03:09,280
+where i've just used a sharpie
+ 
+
+153
+00:03:09,280 --> 00:03:11,990
+where i've just used a sharpie
+and marked a line so when the crank goes
+
+154
+00:03:11,990 --> 00:03:12,000
+and marked a line so when the crank goes
+ 
+
+155
+00:03:12,000 --> 00:03:13,750
+and marked a line so when the crank goes
+in i can just rotate that round
+
+156
+00:03:13,750 --> 00:03:13,760
+in i can just rotate that round
+ 
+
+157
+00:03:13,760 --> 00:03:15,509
+in i can just rotate that round
+i've done it i've done all of them
+
+158
+00:03:15,509 --> 00:03:15,519
+i've done it i've done all of them
+ 
+
+159
+00:03:15,519 --> 00:03:17,270
+i've done it i've done all of them
+although you don't really need it
+
+160
+00:03:17,270 --> 00:03:17,280
+although you don't really need it
+ 
+
+161
+00:03:17,280 --> 00:03:20,550
+although you don't really need it
+on this back one this uh drain hole here
+
+162
+00:03:20,550 --> 00:03:20,560
+on this back one this uh drain hole here
+ 
+
+163
+00:03:20,560 --> 00:03:23,270
+on this back one this uh drain hole here
+and that always goes on the bottom the
+
+164
+00:03:23,270 --> 00:03:23,280
+and that always goes on the bottom the
+ 
+
+165
+00:03:23,280 --> 00:03:24,229
+and that always goes on the bottom the
+front
+
+166
+00:03:24,229 --> 00:03:24,239
+front
+ 
+
+167
+00:03:24,239 --> 00:03:27,750
+front
+flywheel bearing and again
+
+168
+00:03:27,750 --> 00:03:27,760
+flywheel bearing and again
+ 
+
+169
+00:03:27,760 --> 00:03:30,229
+flywheel bearing and again
+marked it popped it in marked it so when
+
+170
+00:03:30,229 --> 00:03:30,239
+marked it popped it in marked it so when
+ 
+
+171
+00:03:30,239 --> 00:03:31,589
+marked it popped it in marked it so when
+we're putting the crank in it's nice and
+
+172
+00:03:31,589 --> 00:03:31,599
+we're putting the crank in it's nice and
+ 
+
+173
+00:03:31,599 --> 00:03:33,190
+we're putting the crank in it's nice and
+easy to locate it
+
+174
+00:03:33,190 --> 00:03:33,200
+easy to locate it
+ 
+
+175
+00:03:33,200 --> 00:03:36,229
+easy to locate it
+these are the bearings that came with
+
+176
+00:03:36,229 --> 00:03:36,239
+these are the bearings that came with
+ 
+
+177
+00:03:36,239 --> 00:03:37,750
+these are the bearings that came with
+the kit silver line
+
+178
+00:03:37,750 --> 00:03:37,760
+the kit silver line
+ 
+
+179
+00:03:37,760 --> 00:03:40,470
+the kit silver line
+they call them race bearings i don't see
+
+180
+00:03:40,470 --> 00:03:40,480
+they call them race bearings i don't see
+ 
+
+181
+00:03:40,480 --> 00:03:42,710
+they call them race bearings i don't see
+why they're race bearings they're just
+
+182
+00:03:42,710 --> 00:03:42,720
+why they're race bearings they're just
+ 
+
+183
+00:03:42,720 --> 00:03:45,030
+why they're race bearings they're just
+silver line bearings i've installed this
+
+184
+00:03:45,030 --> 00:03:45,040
+silver line bearings i've installed this
+ 
+
+185
+00:03:45,040 --> 00:03:46,789
+silver line bearings i've installed this
+one
+
+186
+00:03:46,789 --> 00:03:46,799
+one
+ 
+
+187
+00:03:46,799 --> 00:03:48,229
+one
+i'm not going to install this one on the
+
+188
+00:03:48,229 --> 00:03:48,239
+i'm not going to install this one on the
+ 
+
+189
+00:03:48,239 --> 00:03:49,670
+i'm not going to install this one on the
+other side because once you put the
+
+190
+00:03:49,670 --> 00:03:49,680
+other side because once you put the
+ 
+
+191
+00:03:49,680 --> 00:03:51,350
+other side because once you put the
+crank in you can see how it's bedding
+
+192
+00:03:51,350 --> 00:03:51,360
+crank in you can see how it's bedding
+ 
+
+193
+00:03:51,360 --> 00:03:52,949
+crank in you can see how it's bedding
+down and sitting by putting that on top
+
+194
+00:03:52,949 --> 00:03:52,959
+down and sitting by putting that on top
+ 
+
+195
+00:03:52,959 --> 00:03:54,229
+down and sitting by putting that on top
+of the crank and seeing
+
+196
+00:03:54,229 --> 00:03:54,239
+of the crank and seeing
+ 
+
+197
+00:03:54,239 --> 00:03:57,030
+of the crank and seeing
+if it rocks just received my distributed
+
+198
+00:03:57,030 --> 00:03:57,040
+if it rocks just received my distributed
+ 
+
+199
+00:03:57,040 --> 00:03:57,910
+if it rocks just received my distributed
+drive gear
+
+200
+00:03:57,910 --> 00:03:57,920
+drive gear
+ 
+
+201
+00:03:57,920 --> 00:03:59,990
+drive gear
+in the post i'm going to install the
+
+202
+00:03:59,990 --> 00:04:00,000
+in the post i'm going to install the
+ 
+
+203
+00:04:00,000 --> 00:04:01,030
+in the post i'm going to install the
+gears
+
+204
+00:04:01,030 --> 00:04:01,040
+gears
+ 
+
+205
+00:04:01,040 --> 00:04:03,750
+gears
+onto the crank shaft but before i do
+
+206
+00:04:03,750 --> 00:04:03,760
+onto the crank shaft but before i do
+ 
+
+207
+00:04:03,760 --> 00:04:05,830
+onto the crank shaft but before i do
+that i noticed that some of the edges
+
+208
+00:04:05,830 --> 00:04:05,840
+that i noticed that some of the edges
+ 
+
+209
+00:04:05,840 --> 00:04:06,550
+that i noticed that some of the edges
+here
+
+210
+00:04:06,550 --> 00:04:06,560
+here
+ 
+
+211
+00:04:06,560 --> 00:04:09,110
+here
+this is a brand new distributed drive
+
+212
+00:04:09,110 --> 00:04:09,120
+this is a brand new distributed drive
+ 
+
+213
+00:04:09,120 --> 00:04:10,070
+this is a brand new distributed drive
+gear
+
+214
+00:04:10,070 --> 00:04:10,080
+gear
+ 
+
+215
+00:04:10,080 --> 00:04:12,830
+gear
+made in brazil and some of the edges
+
+216
+00:04:12,830 --> 00:04:12,840
+made in brazil and some of the edges
+ 
+
+217
+00:04:12,840 --> 00:04:14,229
+made in brazil and some of the edges
+here
+
+218
+00:04:14,229 --> 00:04:14,239
+here
+ 
+
+219
+00:04:14,239 --> 00:04:17,590
+here
+where the threads of the gears
+
+220
+00:04:17,590 --> 00:04:17,600
+
+ 
+
+221
+00:04:17,600 --> 00:04:20,310
+
+come off for a little bit rough and just
+
+222
+00:04:20,310 --> 00:04:20,320
+come off for a little bit rough and just
+ 
+
+223
+00:04:20,320 --> 00:04:22,230
+come off for a little bit rough and just
+knurled over like it's been dropped and
+
+224
+00:04:22,230 --> 00:04:22,240
+knurled over like it's been dropped and
+ 
+
+225
+00:04:22,240 --> 00:04:23,670
+knurled over like it's been dropped and
+you can just see like
+
+226
+00:04:23,670 --> 00:04:23,680
+you can just see like
+ 
+
+227
+00:04:23,680 --> 00:04:25,909
+you can just see like
+a little bit of damage so i'm just going
+
+228
+00:04:25,909 --> 00:04:25,919
+a little bit of damage so i'm just going
+ 
+
+229
+00:04:25,919 --> 00:04:27,749
+a little bit of damage so i'm just going
+to get a file out
+
+230
+00:04:27,749 --> 00:04:27,759
+to get a file out
+ 
+
+231
+00:04:27,759 --> 00:04:30,790
+to get a file out
+small file and i'm just going to smooth
+
+232
+00:04:30,790 --> 00:04:30,800
+small file and i'm just going to smooth
+ 
+
+233
+00:04:30,800 --> 00:04:32,070
+small file and i'm just going to smooth
+those out
+
+234
+00:04:32,070 --> 00:04:32,080
+those out
+ 
+
+235
+00:04:32,080 --> 00:04:33,510
+those out
+all the edges cleaned up on this it's
+
+236
+00:04:33,510 --> 00:04:33,520
+all the edges cleaned up on this it's
+ 
+
+237
+00:04:33,520 --> 00:04:35,909
+all the edges cleaned up on this it's
+all nice and smooth so the distributor
+
+238
+00:04:35,909 --> 00:04:35,919
+all nice and smooth so the distributor
+ 
+
+239
+00:04:35,919 --> 00:04:37,189
+all nice and smooth so the distributor
+drive itself should
+
+240
+00:04:37,189 --> 00:04:37,199
+drive itself should
+ 
+
+241
+00:04:37,199 --> 00:04:40,390
+drive itself should
+interact with this beautifully now i got
+
+242
+00:04:40,390 --> 00:04:40,400
+interact with this beautifully now i got
+ 
+
+243
+00:04:40,400 --> 00:04:42,710
+interact with this beautifully now i got
+the woodruff key out just to test
+
+244
+00:04:42,710 --> 00:04:42,720
+the woodruff key out just to test
+ 
+
+245
+00:04:42,720 --> 00:04:44,790
+the woodruff key out just to test
+fit before we try and assemble it on the
+
+246
+00:04:44,790 --> 00:04:44,800
+fit before we try and assemble it on the
+ 
+
+247
+00:04:44,800 --> 00:04:46,150
+fit before we try and assemble it on the
+gear because this will drop key goes in
+
+248
+00:04:46,150 --> 00:04:46,160
+gear because this will drop key goes in
+ 
+
+249
+00:04:46,160 --> 00:04:47,749
+gear because this will drop key goes in
+the crank as you know
+
+250
+00:04:47,749 --> 00:04:47,759
+the crank as you know
+ 
+
+251
+00:04:47,759 --> 00:04:50,310
+the crank as you know
+and it is a super tight fit actually i
+
+252
+00:04:50,310 --> 00:04:50,320
+and it is a super tight fit actually i
+ 
+
+253
+00:04:50,320 --> 00:04:51,430
+and it is a super tight fit actually i
+can't even get it in there without
+
+254
+00:04:51,430 --> 00:04:51,440
+can't even get it in there without
+ 
+
+255
+00:04:51,440 --> 00:04:53,270
+can't even get it in there without
+really really forcing it
+
+256
+00:04:53,270 --> 00:04:53,280
+really really forcing it
+ 
+
+257
+00:04:53,280 --> 00:04:57,670
+really really forcing it
+so i am just going to get some
+
+258
+00:04:57,670 --> 00:04:57,680
+so i am just going to get some
+ 
+
+259
+00:04:57,680 --> 00:04:59,990
+so i am just going to get some
+file and i'm just going to open up this
+
+260
+00:04:59,990 --> 00:05:00,000
+file and i'm just going to open up this
+ 
+
+261
+00:05:00,000 --> 00:05:01,590
+file and i'm just going to open up this
+uh aperture for the woodruff key to
+
+262
+00:05:01,590 --> 00:05:01,600
+uh aperture for the woodruff key to
+ 
+
+263
+00:05:01,600 --> 00:05:02,310
+uh aperture for the woodruff key to
+slide in
+
+264
+00:05:02,310 --> 00:05:02,320
+slide in
+ 
+
+265
+00:05:02,320 --> 00:05:05,029
+slide in
+i've tested the cam gear fits perfectly
+
+266
+00:05:05,029 --> 00:05:05,039
+i've tested the cam gear fits perfectly
+ 
+
+267
+00:05:05,039 --> 00:05:06,390
+i've tested the cam gear fits perfectly
+obviously heating it up
+
+268
+00:05:06,390 --> 00:05:06,400
+obviously heating it up
+ 
+
+269
+00:05:06,400 --> 00:05:08,310
+obviously heating it up
+will probably make it clearance this a
+
+270
+00:05:08,310 --> 00:05:08,320
+will probably make it clearance this a
+ 
+
+271
+00:05:08,320 --> 00:05:10,150
+will probably make it clearance this a
+little bit a little bit better just want
+
+272
+00:05:10,150 --> 00:05:10,160
+little bit a little bit better just want
+ 
+
+273
+00:05:10,160 --> 00:05:12,230
+little bit a little bit better just want
+to make sure it just glides on nice and
+
+274
+00:05:12,230 --> 00:05:12,240
+to make sure it just glides on nice and
+ 
+
+275
+00:05:12,240 --> 00:05:13,430
+to make sure it just glides on nice and
+nice and easily
+
+276
+00:05:13,430 --> 00:05:13,440
+nice and easily
+ 
+
+277
+00:05:13,440 --> 00:05:14,950
+nice and easily
+there you go that really didn't take
+
+278
+00:05:14,950 --> 00:05:14,960
+there you go that really didn't take
+ 
+
+279
+00:05:14,960 --> 00:05:17,430
+there you go that really didn't take
+much at all just a couple of wipes
+
+280
+00:05:17,430 --> 00:05:17,440
+much at all just a couple of wipes
+ 
+
+281
+00:05:17,440 --> 00:05:21,110
+much at all just a couple of wipes
+with a small file
+
+282
+00:05:21,110 --> 00:05:21,120
+
+ 
+
+283
+00:05:21,120 --> 00:05:24,629
+
+you can just see here where i've just
+
+284
+00:05:24,629 --> 00:05:24,639
+you can just see here where i've just
+ 
+
+285
+00:05:24,639 --> 00:05:27,029
+you can just see here where i've just
+taken a look of some birds off there
+
+286
+00:05:27,029 --> 00:05:27,039
+taken a look of some birds off there
+ 
+
+287
+00:05:27,039 --> 00:05:29,270
+taken a look of some birds off there
+and some of the other sections of it as
+
+288
+00:05:29,270 --> 00:05:29,280
+and some of the other sections of it as
+ 
+
+289
+00:05:29,280 --> 00:05:31,189
+and some of the other sections of it as
+well so these two have got to be heated
+
+290
+00:05:31,189 --> 00:05:31,199
+well so these two have got to be heated
+ 
+
+291
+00:05:31,199 --> 00:05:33,029
+well so these two have got to be heated
+up to get on the crank as you know so
+
+292
+00:05:33,029 --> 00:05:33,039
+up to get on the crank as you know so
+ 
+
+293
+00:05:33,039 --> 00:05:35,029
+up to get on the crank as you know so
+that the way i do it is i put them in
+
+294
+00:05:35,029 --> 00:05:35,039
+that the way i do it is i put them in
+ 
+
+295
+00:05:35,039 --> 00:05:36,070
+that the way i do it is i put them in
+the oven and i
+
+296
+00:05:36,070 --> 00:05:36,080
+the oven and i
+ 
+
+297
+00:05:36,080 --> 00:05:37,270
+the oven and i
+i say i've only done a handful of
+
+298
+00:05:37,270 --> 00:05:37,280
+i say i've only done a handful of
+ 
+
+299
+00:05:37,280 --> 00:05:39,430
+i say i've only done a handful of
+engines and i can never remember
+
+300
+00:05:39,430 --> 00:05:39,440
+engines and i can never remember
+ 
+
+301
+00:05:39,440 --> 00:05:42,310
+engines and i can never remember
+what temperature i do it at so i've done
+
+302
+00:05:42,310 --> 00:05:42,320
+what temperature i do it at so i've done
+ 
+
+303
+00:05:42,320 --> 00:05:42,790
+what temperature i do it at so i've done
+it at
+
+304
+00:05:42,790 --> 00:05:42,800
+it at
+ 
+
+305
+00:05:42,800 --> 00:05:45,990
+it at
+uh 150 degrees c it's really heated the
+
+306
+00:05:45,990 --> 00:05:46,000
+uh 150 degrees c it's really heated the
+ 
+
+307
+00:05:46,000 --> 00:05:46,950
+uh 150 degrees c it's really heated the
+oven
+
+308
+00:05:46,950 --> 00:05:46,960
+oven
+ 
+
+309
+00:05:46,960 --> 00:05:50,310
+oven
+that's 300 degrees fahrenheit and then i
+
+310
+00:05:50,310 --> 00:05:50,320
+that's 300 degrees fahrenheit and then i
+ 
+
+311
+00:05:50,320 --> 00:05:51,350
+that's 300 degrees fahrenheit and then i
+put them on a
+
+312
+00:05:51,350 --> 00:05:51,360
+put them on a
+ 
+
+313
+00:05:51,360 --> 00:05:54,550
+put them on a
+baking tray with a sheet of baking paper
+
+314
+00:05:54,550 --> 00:05:54,560
+baking tray with a sheet of baking paper
+ 
+
+315
+00:05:54,560 --> 00:05:56,230
+baking tray with a sheet of baking paper
+and i always put them the right way up
+
+316
+00:05:56,230 --> 00:05:56,240
+and i always put them the right way up
+ 
+
+317
+00:05:56,240 --> 00:05:57,990
+and i always put them the right way up
+so i can take them off with my welding
+
+318
+00:05:57,990 --> 00:05:58,000
+so i can take them off with my welding
+ 
+
+319
+00:05:58,000 --> 00:05:59,510
+so i can take them off with my welding
+glove and then just drop them straight
+
+320
+00:05:59,510 --> 00:05:59,520
+glove and then just drop them straight
+ 
+
+321
+00:05:59,520 --> 00:06:00,070
+glove and then just drop them straight
+on
+
+322
+00:06:00,070 --> 00:06:00,080
+on
+ 
+
+323
+00:06:00,080 --> 00:06:03,270
+on
+so the way the way you put the the can
+
+324
+00:06:03,270 --> 00:06:03,280
+so the way the way you put the the can
+ 
+
+325
+00:06:03,280 --> 00:06:04,390
+so the way the way you put the the can
+gear on
+
+326
+00:06:04,390 --> 00:06:04,400
+gear on
+ 
+
+327
+00:06:04,400 --> 00:06:07,430
+gear on
+the dots on the teeth go up
+
+328
+00:06:07,430 --> 00:06:07,440
+the dots on the teeth go up
+ 
+
+329
+00:06:07,440 --> 00:06:09,430
+the dots on the teeth go up
+and inside there's a shoulder and the
+
+330
+00:06:09,430 --> 00:06:09,440
+and inside there's a shoulder and the
+ 
+
+331
+00:06:09,440 --> 00:06:10,870
+and inside there's a shoulder and the
+shoulder marries
+
+332
+00:06:10,870 --> 00:06:10,880
+shoulder marries
+ 
+
+333
+00:06:10,880 --> 00:06:14,469
+shoulder marries
+with the crankcase and distributed drive
+
+334
+00:06:14,469 --> 00:06:14,479
+with the crankcase and distributed drive
+ 
+
+335
+00:06:14,479 --> 00:06:16,070
+with the crankcase and distributed drive
+gear can go any way up so that doesn't
+
+336
+00:06:16,070 --> 00:06:16,080
+gear can go any way up so that doesn't
+ 
+
+337
+00:06:16,080 --> 00:06:17,350
+gear can go any way up so that doesn't
+matter so i put them the right way up so
+
+338
+00:06:17,350 --> 00:06:17,360
+matter so i put them the right way up so
+ 
+
+339
+00:06:17,360 --> 00:06:17,990
+matter so i put them the right way up so
+i can just
+
+340
+00:06:17,990 --> 00:06:18,000
+i can just
+ 
+
+341
+00:06:18,000 --> 00:06:25,670
+i can just
+pop them up and put them in
+
+342
+00:06:25,670 --> 00:06:25,680
+
+ 
+
+343
+00:06:25,680 --> 00:06:27,350
+
+and then i'm going to time it for i'm
+
+344
+00:06:27,350 --> 00:06:27,360
+and then i'm going to time it for i'm
+ 
+
+345
+00:06:27,360 --> 00:06:28,870
+and then i'm going to time it for i'm
+going to give it half an hour for them
+
+346
+00:06:28,870 --> 00:06:28,880
+going to give it half an hour for them
+ 
+
+347
+00:06:28,880 --> 00:06:30,230
+going to give it half an hour for them
+to get up
+
+348
+00:06:30,230 --> 00:06:30,240
+to get up
+ 
+
+349
+00:06:30,240 --> 00:06:33,830
+to get up
+to temperature whilst they gear
+
+350
+00:06:33,830 --> 00:06:33,840
+to temperature whilst they gear
+ 
+
+351
+00:06:33,840 --> 00:06:35,990
+to temperature whilst they gear
+and the super drive gear are cooking in
+
+352
+00:06:35,990 --> 00:06:36,000
+and the super drive gear are cooking in
+ 
+
+353
+00:06:36,000 --> 00:06:37,510
+and the super drive gear are cooking in
+the oven and actually i've turned it
+
+354
+00:06:37,510 --> 00:06:37,520
+the oven and actually i've turned it
+ 
+
+355
+00:06:37,520 --> 00:06:40,950
+the oven and actually i've turned it
+down from 150 to 120
+
+356
+00:06:40,950 --> 00:06:40,960
+down from 150 to 120
+ 
+
+357
+00:06:40,960 --> 00:06:42,230
+down from 150 to 120
+because i've double checked and i looked
+
+358
+00:06:42,230 --> 00:06:42,240
+because i've double checked and i looked
+ 
+
+359
+00:06:42,240 --> 00:06:44,550
+because i've double checked and i looked
+at my harry potter dvds and when he does
+
+360
+00:06:44,550 --> 00:06:44,560
+at my harry potter dvds and when he does
+ 
+
+361
+00:06:44,560 --> 00:06:46,710
+at my harry potter dvds and when he does
+his 356 cranks which is the same
+
+362
+00:06:46,710 --> 00:06:46,720
+his 356 cranks which is the same
+ 
+
+363
+00:06:46,720 --> 00:06:49,749
+his 356 cranks which is the same
+exactly the same thing basically he
+
+364
+00:06:49,749 --> 00:06:49,759
+exactly the same thing basically he
+ 
+
+365
+00:06:49,759 --> 00:06:51,589
+exactly the same thing basically he
+suggested 120 degrees
+
+366
+00:06:51,589 --> 00:06:51,599
+suggested 120 degrees
+ 
+
+367
+00:06:51,599 --> 00:06:54,550
+suggested 120 degrees
+uh centigrade in the oven so i've turned
+
+368
+00:06:54,550 --> 00:06:54,560
+uh centigrade in the oven so i've turned
+ 
+
+369
+00:06:54,560 --> 00:06:55,830
+uh centigrade in the oven so i've turned
+it down to that because i don't want to
+
+370
+00:06:55,830 --> 00:06:55,840
+it down to that because i don't want to
+ 
+
+371
+00:06:55,840 --> 00:06:57,029
+it down to that because i don't want to
+overheat them
+
+372
+00:06:57,029 --> 00:06:57,039
+overheat them
+ 
+
+373
+00:06:57,039 --> 00:06:58,950
+overheat them
+and cause any undue stress so hopefully
+
+374
+00:06:58,950 --> 00:06:58,960
+and cause any undue stress so hopefully
+ 
+
+375
+00:06:58,960 --> 00:07:00,870
+and cause any undue stress so hopefully
+they'll just slip on when i've done 356
+
+376
+00:07:00,870 --> 00:07:00,880
+they'll just slip on when i've done 356
+ 
+
+377
+00:07:00,880 --> 00:07:01,670
+they'll just slip on when i've done 356
+motors before
+
+378
+00:07:01,670 --> 00:07:01,680
+motors before
+ 
+
+379
+00:07:01,680 --> 00:07:03,909
+motors before
+following his videos they've always gone
+
+380
+00:07:03,909 --> 00:07:03,919
+following his videos they've always gone
+ 
+
+381
+00:07:03,919 --> 00:07:05,350
+following his videos they've always gone
+on no problem
+
+382
+00:07:05,350 --> 00:07:05,360
+on no problem
+ 
+
+383
+00:07:05,360 --> 00:07:08,390
+on no problem
+so we need to before we put the
+
+384
+00:07:08,390 --> 00:07:08,400
+so we need to before we put the
+ 
+
+385
+00:07:08,400 --> 00:07:11,830
+so we need to before we put the
+cam gear on we need to put bearing on
+
+386
+00:07:11,830 --> 00:07:11,840
+cam gear on we need to put bearing on
+ 
+
+387
+00:07:11,840 --> 00:07:14,150
+cam gear on we need to put bearing on
+the bearing goes on one way can go well
+
+388
+00:07:14,150 --> 00:07:14,160
+the bearing goes on one way can go well
+ 
+
+389
+00:07:14,160 --> 00:07:16,550
+the bearing goes on one way can go well
+it can go on two ways you will put it
+
+390
+00:07:16,550 --> 00:07:16,560
+it can go on two ways you will put it
+ 
+
+391
+00:07:16,560 --> 00:07:17,430
+it can go on two ways you will put it
+with the
+
+392
+00:07:17,430 --> 00:07:17,440
+with the
+ 
+
+393
+00:07:17,440 --> 00:07:20,790
+with the
+dalpin hole facing down towards the
+
+394
+00:07:20,790 --> 00:07:20,800
+dalpin hole facing down towards the
+ 
+
+395
+00:07:20,800 --> 00:07:21,510
+dalpin hole facing down towards the
+flywheel
+
+396
+00:07:21,510 --> 00:07:21,520
+flywheel
+ 
+
+397
+00:07:21,520 --> 00:07:23,510
+flywheel
+so before we put that on just gonna put
+
+398
+00:07:23,510 --> 00:07:23,520
+so before we put that on just gonna put
+ 
+
+399
+00:07:23,520 --> 00:07:25,430
+so before we put that on just gonna put
+some assembly
+
+400
+00:07:25,430 --> 00:07:25,440
+some assembly
+ 
+
+401
+00:07:25,440 --> 00:07:28,790
+some assembly
+molly lube on
+
+402
+00:07:28,790 --> 00:07:28,800
+
+ 
+
+403
+00:07:28,800 --> 00:07:35,909
+
+just to aid the start
+
+404
+00:07:35,909 --> 00:07:35,919
+
+ 
+
+405
+00:07:35,919 --> 00:07:39,990
+
+and i'm avoiding getting any in the oil
+
+406
+00:07:39,990 --> 00:07:40,000
+and i'm avoiding getting any in the oil
+ 
+
+407
+00:07:40,000 --> 00:07:41,430
+and i'm avoiding getting any in the oil
+holes
+
+408
+00:07:41,430 --> 00:07:41,440
+holes
+ 
+
+409
+00:07:41,440 --> 00:07:45,430
+holes
+and i just got a bit in there
+
+410
+00:07:45,430 --> 00:07:45,440
+and i just got a bit in there
+ 
+
+411
+00:07:45,440 --> 00:07:49,270
+and i just got a bit in there
+let's take it out with my finger
+
+412
+00:07:49,270 --> 00:07:49,280
+
+ 
+
+413
+00:07:49,280 --> 00:07:52,869
+
+just to wipe around and then we put on
+
+414
+00:07:52,869 --> 00:07:52,879
+just to wipe around and then we put on
+ 
+
+415
+00:07:52,879 --> 00:07:55,430
+just to wipe around and then we put on
+some of the secret sauce secret sauce
+
+416
+00:07:55,430 --> 00:07:55,440
+some of the secret sauce secret sauce
+ 
+
+417
+00:07:55,440 --> 00:07:56,150
+some of the secret sauce secret sauce
+mop top
+
+418
+00:07:56,150 --> 00:07:56,160
+mop top
+ 
+
+419
+00:07:56,160 --> 00:07:59,670
+mop top
+it's just one part engine oil
+
+420
+00:07:59,670 --> 00:07:59,680
+it's just one part engine oil
+ 
+
+421
+00:07:59,680 --> 00:08:02,710
+it's just one part engine oil
+to one part stp i think most people use
+
+422
+00:08:02,710 --> 00:08:02,720
+to one part stp i think most people use
+ 
+
+423
+00:08:02,720 --> 00:08:07,830
+to one part stp i think most people use
+this
+
+424
+00:08:07,830 --> 00:08:07,840
+
+ 
+
+425
+00:08:07,840 --> 00:08:11,670
+
+put that on generously
+
+426
+00:08:11,670 --> 00:08:11,680
+
+ 
+
+427
+00:08:11,680 --> 00:08:13,270
+
+around the place and we'll be doing this
+
+428
+00:08:13,270 --> 00:08:13,280
+around the place and we'll be doing this
+ 
+
+429
+00:08:13,280 --> 00:08:18,869
+around the place and we'll be doing this
+on all the bearings
+
+430
+00:08:18,869 --> 00:08:18,879
+
+ 
+
+431
+00:08:18,879 --> 00:08:22,309
+
+rod bearings as well as the crank
+
+432
+00:08:22,309 --> 00:08:22,319
+rod bearings as well as the crank
+ 
+
+433
+00:08:22,319 --> 00:08:34,709
+rod bearings as well as the crank
+and the cam
+
+434
+00:08:34,709 --> 00:08:34,719
+
+ 
+
+435
+00:08:34,719 --> 00:08:36,949
+
+only on final assembly not when we're
+
+436
+00:08:36,949 --> 00:08:36,959
+only on final assembly not when we're
+ 
+
+437
+00:08:36,959 --> 00:08:38,230
+only on final assembly not when we're
+doing uh some test fits
+
+438
+00:08:38,230 --> 00:08:38,240
+doing uh some test fits
+ 
+
+439
+00:08:38,240 --> 00:08:39,589
+doing uh some test fits
+so just double checking the dalkins in
+
+440
+00:08:39,589 --> 00:08:39,599
+so just double checking the dalkins in
+ 
+
+441
+00:08:39,599 --> 00:08:41,909
+so just double checking the dalkins in
+the right place and that just
+
+442
+00:08:41,909 --> 00:08:41,919
+the right place and that just
+ 
+
+443
+00:08:41,919 --> 00:08:45,269
+the right place and that just
+pops over and we'll just turn it round
+
+444
+00:08:45,269 --> 00:08:45,279
+pops over and we'll just turn it round
+ 
+
+445
+00:08:45,279 --> 00:08:47,269
+pops over and we'll just turn it round
+you see i've still got the mark where
+
+446
+00:08:47,269 --> 00:08:47,279
+you see i've still got the mark where
+ 
+
+447
+00:08:47,279 --> 00:08:48,310
+you see i've still got the mark where
+i've lined up the
+
+448
+00:08:48,310 --> 00:08:48,320
+i've lined up the
+ 
+
+449
+00:08:48,320 --> 00:08:53,030
+i've lined up the
+bearings in the case on either side
+
+450
+00:08:53,030 --> 00:08:53,040
+bearings in the case on either side
+ 
+
+451
+00:08:53,040 --> 00:08:54,790
+bearings in the case on either side
+just to help me align it out and when i
+
+452
+00:08:54,790 --> 00:08:54,800
+just to help me align it out and when i
+ 
+
+453
+00:08:54,800 --> 00:08:56,070
+just to help me align it out and when i
+put it on
+
+454
+00:08:56,070 --> 00:08:56,080
+put it on
+ 
+
+455
+00:08:56,080 --> 00:08:58,389
+put it on
+so another thing we can be doing before
+
+456
+00:08:58,389 --> 00:08:58,399
+so another thing we can be doing before
+ 
+
+457
+00:08:58,399 --> 00:08:59,430
+so another thing we can be doing before
+the gears come out obviously the
+
+458
+00:08:59,430 --> 00:08:59,440
+the gears come out obviously the
+ 
+
+459
+00:08:59,440 --> 00:09:01,350
+the gears come out obviously the
+woodruff key has got to go in
+
+460
+00:09:01,350 --> 00:09:01,360
+woodruff key has got to go in
+ 
+
+461
+00:09:01,360 --> 00:09:04,790
+woodruff key has got to go in
+to the crank that's should be a nice
+
+462
+00:09:04,790 --> 00:09:04,800
+to the crank that's should be a nice
+ 
+
+463
+00:09:04,800 --> 00:09:05,750
+to the crank that's should be a nice
+tight fit
+
+464
+00:09:05,750 --> 00:09:05,760
+tight fit
+ 
+
+465
+00:09:05,760 --> 00:09:07,030
+tight fit
+and you just want to tap it in with a
+
+466
+00:09:07,030 --> 00:09:07,040
+and you just want to tap it in with a
+ 
+
+467
+00:09:07,040 --> 00:09:09,670
+and you just want to tap it in with a
+hammer but you want to be
+
+468
+00:09:09,670 --> 00:09:09,680
+hammer but you want to be
+ 
+
+469
+00:09:09,680 --> 00:09:14,630
+hammer but you want to be
+very gentle with it
+
+470
+00:09:14,630 --> 00:09:14,640
+
+ 
+
+471
+00:09:14,640 --> 00:09:16,150
+
+you don't want to distort the woodruff
+
+472
+00:09:16,150 --> 00:09:16,160
+you don't want to distort the woodruff
+ 
+
+473
+00:09:16,160 --> 00:09:19,110
+you don't want to distort the woodruff
+key so it puts the cam gear under any
+
+474
+00:09:19,110 --> 00:09:19,120
+key so it puts the cam gear under any
+ 
+
+475
+00:09:19,120 --> 00:09:23,990
+key so it puts the cam gear under any
+undue stress
+
+476
+00:09:23,990 --> 00:09:24,000
+
+ 
+
+477
+00:09:24,000 --> 00:09:26,630
+
+i say be gentle with it this doesn't
+
+478
+00:09:26,630 --> 00:09:26,640
+i say be gentle with it this doesn't
+ 
+
+479
+00:09:26,640 --> 00:09:29,430
+i say be gentle with it this doesn't
+want to go in
+
+480
+00:09:29,430 --> 00:09:29,440
+
+ 
+
+481
+00:09:29,440 --> 00:09:35,430
+
+oh there it goes
+
+482
+00:09:35,430 --> 00:09:35,440
+
+ 
+
+483
+00:09:35,440 --> 00:09:37,509
+
+i don't want to be pounding on it
+
+484
+00:09:37,509 --> 00:09:37,519
+i don't want to be pounding on it
+ 
+
+485
+00:09:37,519 --> 00:09:51,590
+i don't want to be pounding on it
+blurring over these edges
+
+486
+00:09:51,590 --> 00:09:51,600
+blurring over these edges
+ 
+
+487
+00:09:51,600 --> 00:09:56,550
+blurring over these edges
+let's try the spacer as a guide
+
+488
+00:09:56,550 --> 00:09:56,560
+let's try the spacer as a guide
+ 
+
+489
+00:09:56,560 --> 00:10:05,110
+let's try the spacer as a guide
+to see
+
+490
+00:10:05,110 --> 00:10:05,120
+to see
+ 
+
+491
+00:10:05,120 --> 00:10:08,790
+to see
+spacer doesn't want to go on either
+
+492
+00:10:08,790 --> 00:10:08,800
+spacer doesn't want to go on either
+ 
+
+493
+00:10:08,800 --> 00:10:10,310
+spacer doesn't want to go on either
+maybe we should be heating the spacer up
+
+494
+00:10:10,310 --> 00:10:10,320
+maybe we should be heating the spacer up
+ 
+
+495
+00:10:10,320 --> 00:10:12,630
+maybe we should be heating the spacer up
+too because you have the can gear
+
+496
+00:10:12,630 --> 00:10:12,640
+too because you have the can gear
+ 
+
+497
+00:10:12,640 --> 00:10:15,590
+too because you have the can gear
+goes on then the spacer then the
+
+498
+00:10:15,590 --> 00:10:15,600
+goes on then the spacer then the
+ 
+
+499
+00:10:15,600 --> 00:10:17,590
+goes on then the spacer then the
+distributor drive gear
+
+500
+00:10:17,590 --> 00:10:17,600
+distributor drive gear
+ 
+
+501
+00:10:17,600 --> 00:10:19,430
+distributor drive gear
+so if that's not going to go on that
+
+502
+00:10:19,430 --> 00:10:19,440
+so if that's not going to go on that
+ 
+
+503
+00:10:19,440 --> 00:10:20,790
+so if that's not going to go on that
+needs to be heated up as well so we'll
+
+504
+00:10:20,790 --> 00:10:20,800
+needs to be heated up as well so we'll
+ 
+
+505
+00:10:20,800 --> 00:10:24,560
+needs to be heated up as well so we'll
+put that in the oven now too
+
+506
+00:10:24,560 --> 00:10:24,570
+
+ 
+
+507
+00:10:24,570 --> 00:10:26,710
+
+[Music]
+
+508
+00:10:26,710 --> 00:10:26,720
+[Music]
+ 
+
+509
+00:10:26,720 --> 00:10:28,150
+[Music]
+first two gears have been in the oven
+
+510
+00:10:28,150 --> 00:10:28,160
+first two gears have been in the oven
+ 
+
+511
+00:10:28,160 --> 00:10:29,750
+first two gears have been in the oven
+now for 20
+
+512
+00:10:29,750 --> 00:10:29,760
+now for 20
+ 
+
+513
+00:10:29,760 --> 00:10:33,110
+now for 20
+minutes so should be
+
+514
+00:10:33,110 --> 00:10:33,120
+minutes so should be
+ 
+
+515
+00:10:33,120 --> 00:10:34,630
+minutes so should be
+nice and hot so i'm going to take out
+
+516
+00:10:34,630 --> 00:10:34,640
+nice and hot so i'm going to take out
+ 
+
+517
+00:10:34,640 --> 00:10:36,310
+nice and hot so i'm going to take out
+the cam gear and we're going to try
+
+518
+00:10:36,310 --> 00:10:36,320
+the cam gear and we're going to try
+ 
+
+519
+00:10:36,320 --> 00:10:37,990
+the cam gear and we're going to try
+putting that one on i'll leave the other
+
+520
+00:10:37,990 --> 00:10:38,000
+putting that one on i'll leave the other
+ 
+
+521
+00:10:38,000 --> 00:10:41,110
+putting that one on i'll leave the other
+bits in there i'll leave the spacer
+
+522
+00:10:41,110 --> 00:10:41,120
+bits in there i'll leave the spacer
+ 
+
+523
+00:10:41,120 --> 00:10:45,269
+bits in there i'll leave the spacer
+and the dizzy gear in there so
+
+524
+00:10:45,269 --> 00:10:45,279
+and the dizzy gear in there so
+ 
+
+525
+00:10:45,279 --> 00:10:56,790
+and the dizzy gear in there so
+we'll do another one
+
+526
+00:10:56,790 --> 00:10:56,800
+
+ 
+
+527
+00:10:56,800 --> 00:10:59,110
+
+to say it's the right way up so put it
+
+528
+00:10:59,110 --> 00:10:59,120
+to say it's the right way up so put it
+ 
+
+529
+00:10:59,120 --> 00:11:03,590
+to say it's the right way up so put it
+on
+
+530
+00:11:03,590 --> 00:11:03,600
+
+ 
+
+531
+00:11:03,600 --> 00:11:06,870
+
+and that's just gone straight down
+
+532
+00:11:06,870 --> 00:11:06,880
+and that's just gone straight down
+ 
+
+533
+00:11:06,880 --> 00:11:08,870
+and that's just gone straight down
+don't even need to tap it i mean you can
+
+534
+00:11:08,870 --> 00:11:08,880
+don't even need to tap it i mean you can
+ 
+
+535
+00:11:08,880 --> 00:11:10,310
+don't even need to tap it i mean you can
+if it's feeling a bit tight you can just
+
+536
+00:11:10,310 --> 00:11:10,320
+if it's feeling a bit tight you can just
+ 
+
+537
+00:11:10,320 --> 00:11:11,350
+if it's feeling a bit tight you can just
+go around and
+
+538
+00:11:11,350 --> 00:11:11,360
+go around and
+ 
+
+539
+00:11:11,360 --> 00:11:15,030
+go around and
+gently tap it with a screwdriver
+
+540
+00:11:15,030 --> 00:11:15,040
+gently tap it with a screwdriver
+ 
+
+541
+00:11:15,040 --> 00:11:16,790
+gently tap it with a screwdriver
+but i don't want to put any undue stress
+
+542
+00:11:16,790 --> 00:11:16,800
+but i don't want to put any undue stress
+ 
+
+543
+00:11:16,800 --> 00:11:19,110
+but i don't want to put any undue stress
+on the camera and it won't plop straight
+
+544
+00:11:19,110 --> 00:11:19,120
+on the camera and it won't plop straight
+ 
+
+545
+00:11:19,120 --> 00:11:19,670
+on the camera and it won't plop straight
+down
+
+546
+00:11:19,670 --> 00:11:19,680
+down
+ 
+
+547
+00:11:19,680 --> 00:11:23,269
+down
+easy peasy
+
+548
+00:11:23,269 --> 00:11:23,279
+
+ 
+
+549
+00:11:23,279 --> 00:11:26,310
+
+bearing turn still great
+
+550
+00:11:26,310 --> 00:11:26,320
+bearing turn still great
+ 
+
+551
+00:11:26,320 --> 00:11:28,949
+bearing turn still great
+we can try the spacer it might be warm
+
+552
+00:11:28,949 --> 00:11:28,959
+we can try the spacer it might be warm
+ 
+
+553
+00:11:28,959 --> 00:11:30,790
+we can try the spacer it might be warm
+enough by now
+
+554
+00:11:30,790 --> 00:11:30,800
+enough by now
+ 
+
+555
+00:11:30,800 --> 00:11:33,990
+enough by now
+but i think i'll just give it another
+
+556
+00:11:33,990 --> 00:11:34,000
+but i think i'll just give it another
+ 
+
+557
+00:11:34,000 --> 00:11:35,269
+but i think i'll just give it another
+oh let's try it come on let's give it a
+
+558
+00:11:35,269 --> 00:11:35,279
+oh let's try it come on let's give it a
+ 
+
+559
+00:11:35,279 --> 00:11:38,470
+oh let's try it come on let's give it a
+go
+
+560
+00:11:38,470 --> 00:11:38,480
+
+ 
+
+561
+00:11:38,480 --> 00:11:49,220
+
+it's only been in there 10 minutes
+
+562
+00:11:49,220 --> 00:11:49,230
+
+ 
+
+563
+00:11:49,230 --> 00:11:54,230
+
+[Music]
+
+564
+00:11:54,230 --> 00:11:54,240
+
+ 
+
+565
+00:11:54,240 --> 00:11:56,230
+
+no that still doesn't want to go on so i
+
+566
+00:11:56,230 --> 00:11:56,240
+no that still doesn't want to go on so i
+ 
+
+567
+00:11:56,240 --> 00:11:58,069
+no that still doesn't want to go on so i
+might have to heat this one up
+
+568
+00:11:58,069 --> 00:11:58,079
+might have to heat this one up
+ 
+
+569
+00:11:58,079 --> 00:12:01,269
+might have to heat this one up
+a wee bit more so we'll heat that up a
+
+570
+00:12:01,269 --> 00:12:01,279
+a wee bit more so we'll heat that up a
+ 
+
+571
+00:12:01,279 --> 00:12:02,949
+a wee bit more so we'll heat that up a
+bit more
+
+572
+00:12:02,949 --> 00:12:02,959
+bit more
+ 
+
+573
+00:12:02,959 --> 00:12:04,470
+bit more
+right so that's been in there 20 minutes
+
+574
+00:12:04,470 --> 00:12:04,480
+right so that's been in there 20 minutes
+ 
+
+575
+00:12:04,480 --> 00:12:06,870
+right so that's been in there 20 minutes
+that's supposed to
+
+576
+00:12:06,870 --> 00:12:06,880
+that's supposed to
+ 
+
+577
+00:12:06,880 --> 00:12:10,069
+that's supposed to
+so let's get out and try it again when
+
+578
+00:12:10,069 --> 00:12:10,079
+so let's get out and try it again when
+ 
+
+579
+00:12:10,079 --> 00:12:11,990
+so let's get out and try it again when
+we tried it last time it's only been in
+
+580
+00:12:11,990 --> 00:12:12,000
+we tried it last time it's only been in
+ 
+
+581
+00:12:12,000 --> 00:12:12,629
+we tried it last time it's only been in
+for
+
+582
+00:12:12,629 --> 00:12:12,639
+for
+ 
+
+583
+00:12:12,639 --> 00:12:17,400
+for
+10 minutes so we'll try it again
+
+584
+00:12:17,400 --> 00:12:17,410
+10 minutes so we'll try it again
+ 
+
+585
+00:12:17,410 --> 00:12:20,710
+10 minutes so we'll try it again
+[Music]
+
+586
+00:12:20,710 --> 00:12:20,720
+
+ 
+
+587
+00:12:20,720 --> 00:12:24,949
+
+no oh now it's gonna get stuck on isn't
+
+588
+00:12:24,949 --> 00:12:24,959
+no oh now it's gonna get stuck on isn't
+ 
+
+589
+00:12:24,959 --> 00:12:25,750
+no oh now it's gonna get stuck on isn't
+it
+
+590
+00:12:25,750 --> 00:12:25,760
+it
+ 
+
+591
+00:12:25,760 --> 00:12:30,069
+it
+no no
+
+592
+00:12:30,069 --> 00:12:30,079
+no no
+ 
+
+593
+00:12:30,079 --> 00:12:36,829
+no no
+no no no no
+
+594
+00:12:36,829 --> 00:12:36,839
+
+ 
+
+595
+00:12:36,839 --> 00:12:41,250
+
+oh
+
+596
+00:12:41,250 --> 00:12:41,260
+
+ 
+
+597
+00:12:41,260 --> 00:12:47,829
+
+[Music]
+
+598
+00:12:47,829 --> 00:12:47,839
+
+ 
+
+599
+00:12:47,839 --> 00:12:49,350
+
+careful tapping this off because i don't
+
+600
+00:12:49,350 --> 00:12:49,360
+careful tapping this off because i don't
+ 
+
+601
+00:12:49,360 --> 00:12:51,430
+careful tapping this off because i don't
+want to damage the bearing surface
+
+602
+00:12:51,430 --> 00:12:51,440
+want to damage the bearing surface
+ 
+
+603
+00:12:51,440 --> 00:12:54,790
+want to damage the bearing surface
+so this light taps you see it is moving
+
+604
+00:12:54,790 --> 00:12:54,800
+so this light taps you see it is moving
+ 
+
+605
+00:12:54,800 --> 00:12:57,110
+so this light taps you see it is moving
+it's coming off who would have thought
+
+606
+00:12:57,110 --> 00:12:57,120
+it's coming off who would have thought
+ 
+
+607
+00:12:57,120 --> 00:12:58,389
+it's coming off who would have thought
+this part would
+
+608
+00:12:58,389 --> 00:12:58,399
+this part would
+ 
+
+609
+00:12:58,399 --> 00:13:01,110
+this part would
+be so hard to get on oh this just like
+
+610
+00:13:01,110 --> 00:13:01,120
+be so hard to get on oh this just like
+ 
+
+611
+00:13:01,120 --> 00:13:03,670
+be so hard to get on oh this just like
+slides on without heating
+
+612
+00:13:03,670 --> 00:13:03,680
+slides on without heating
+ 
+
+613
+00:13:03,680 --> 00:13:09,910
+slides on without heating
+there you go so what i'm going to do is
+
+614
+00:13:09,910 --> 00:13:09,920
+
+ 
+
+615
+00:13:09,920 --> 00:13:11,110
+
+is i'm going to hit it with some matte
+
+616
+00:13:11,110 --> 00:13:11,120
+is i'm going to hit it with some matte
+ 
+
+617
+00:13:11,120 --> 00:13:12,270
+is i'm going to hit it with some matte
+gas
+
+618
+00:13:12,270 --> 00:13:12,280
+gas
+ 
+
+619
+00:13:12,280 --> 00:13:16,710
+gas
+[Music]
+
+620
+00:13:16,710 --> 00:13:16,720
+
+ 
+
+621
+00:13:16,720 --> 00:13:25,509
+
+changed color
+
+622
+00:13:25,509 --> 00:13:25,519
+
+ 
+
+623
+00:13:25,519 --> 00:13:34,310
+
+no he still doesn't want to go on
+
+624
+00:13:34,310 --> 00:13:34,320
+no he still doesn't want to go on
+ 
+
+625
+00:13:34,320 --> 00:13:55,320
+no he still doesn't want to go on
+right we're gonna have to heat it up
+
+626
+00:13:55,320 --> 00:13:55,330
+
+ 
+
+627
+00:13:55,330 --> 00:13:58,069
+
+[Music]
+
+628
+00:13:58,069 --> 00:13:58,079
+[Music]
+ 
+
+629
+00:13:58,079 --> 00:14:03,030
+[Music]
+oh god
+
+630
+00:14:03,030 --> 00:14:03,040
+oh god
+ 
+
+631
+00:14:03,040 --> 00:14:12,470
+oh god
+try to bring it down
+
+632
+00:14:12,470 --> 00:14:12,480
+
+ 
+
+633
+00:14:12,480 --> 00:14:14,829
+
+don't go too much i guess it's not gonna
+
+634
+00:14:14,829 --> 00:14:14,839
+don't go too much i guess it's not gonna
+ 
+
+635
+00:14:14,839 --> 00:14:29,110
+don't go too much i guess it's not gonna
+go
+
+636
+00:14:29,110 --> 00:14:29,120
+
+ 
+
+637
+00:14:29,120 --> 00:14:33,350
+
+that got so hot it scorched my
+
+638
+00:14:33,350 --> 00:14:33,360
+
+ 
+
+639
+00:14:33,360 --> 00:14:43,990
+
+welding dolls
+
+640
+00:14:43,990 --> 00:14:44,000
+welding dolls
+ 
+
+641
+00:14:44,000 --> 00:14:45,829
+welding dolls
+yeah that's not coming off by banging it
+
+642
+00:14:45,829 --> 00:14:45,839
+yeah that's not coming off by banging it
+ 
+
+643
+00:14:45,839 --> 00:14:46,790
+yeah that's not coming off by banging it
+and i don't want to bang it any more
+
+644
+00:14:46,790 --> 00:14:46,800
+and i don't want to bang it any more
+ 
+
+645
+00:14:46,800 --> 00:14:47,350
+and i don't want to bang it any more
+than that
+
+646
+00:14:47,350 --> 00:14:47,360
+than that
+ 
+
+647
+00:14:47,360 --> 00:14:51,750
+than that
+so i have to get my gear puller out
+
+648
+00:14:51,750 --> 00:14:51,760
+so i have to get my gear puller out
+ 
+
+649
+00:14:51,760 --> 00:14:54,389
+so i have to get my gear puller out
+and we will take it off with a gear
+
+650
+00:14:54,389 --> 00:14:54,399
+and we will take it off with a gear
+ 
+
+651
+00:14:54,399 --> 00:14:55,990
+and we will take it off with a gear
+puller so i've got my gear puller which
+
+652
+00:14:55,990 --> 00:14:56,000
+puller so i've got my gear puller which
+ 
+
+653
+00:14:56,000 --> 00:14:57,350
+puller so i've got my gear puller which
+is really a bearing puller
+
+654
+00:14:57,350 --> 00:14:57,360
+is really a bearing puller
+ 
+
+655
+00:14:57,360 --> 00:14:58,790
+is really a bearing puller
+which i used to do this sort of thing
+
+656
+00:14:58,790 --> 00:14:58,800
+which i used to do this sort of thing
+ 
+
+657
+00:14:58,800 --> 00:15:01,910
+which i used to do this sort of thing
+and i put a piece of scrap
+
+658
+00:15:01,910 --> 00:15:01,920
+and i put a piece of scrap
+ 
+
+659
+00:15:01,920 --> 00:15:03,910
+and i put a piece of scrap
+steel plate to protect the end of the
+
+660
+00:15:03,910 --> 00:15:03,920
+steel plate to protect the end of the
+ 
+
+661
+00:15:03,920 --> 00:15:05,269
+steel plate to protect the end of the
+crank there
+
+662
+00:15:05,269 --> 00:15:05,279
+crank there
+ 
+
+663
+00:15:05,279 --> 00:15:07,590
+crank there
+and we'll just tighten it down hopefully
+
+664
+00:15:07,590 --> 00:15:07,600
+and we'll just tighten it down hopefully
+ 
+
+665
+00:15:07,600 --> 00:15:16,550
+and we'll just tighten it down hopefully
+it's going to come off here it's coming
+
+666
+00:15:16,550 --> 00:15:16,560
+
+ 
+
+667
+00:15:16,560 --> 00:15:18,629
+
+right i'm going to take this off i'm
+
+668
+00:15:18,629 --> 00:15:18,639
+right i'm going to take this off i'm
+ 
+
+669
+00:15:18,639 --> 00:15:19,750
+right i'm going to take this off i'm
+going to try tapping it again with the
+
+670
+00:15:19,750 --> 00:15:19,760
+going to try tapping it again with the
+ 
+
+671
+00:15:19,760 --> 00:15:22,710
+going to try tapping it again with the
+screwdriver
+
+672
+00:15:22,710 --> 00:15:22,720
+
+ 
+
+673
+00:15:22,720 --> 00:15:34,389
+
+might be kinder on the crank
+
+674
+00:15:34,389 --> 00:15:34,399
+
+ 
+
+675
+00:15:34,399 --> 00:15:35,829
+
+well it shows how good that bearing for
+
+676
+00:15:35,829 --> 00:15:35,839
+well it shows how good that bearing for
+ 
+
+677
+00:15:35,839 --> 00:15:37,590
+well it shows how good that bearing for
+the resin isn't it
+
+678
+00:15:37,590 --> 00:15:37,600
+the resin isn't it
+ 
+
+679
+00:15:37,600 --> 00:15:42,870
+the resin isn't it
+let's trim straight off
+
+680
+00:15:42,870 --> 00:15:42,880
+
+ 
+
+681
+00:15:42,880 --> 00:15:49,590
+
+that's a lot of heat
+
+682
+00:15:49,590 --> 00:15:49,600
+
+ 
+
+683
+00:15:49,600 --> 00:16:05,189
+
+working quickly
+
+684
+00:16:05,189 --> 00:16:05,199
+
+ 
+
+685
+00:16:05,199 --> 00:16:09,670
+
+all right
+
+686
+00:16:09,670 --> 00:16:09,680
+all right
+ 
+
+687
+00:16:09,680 --> 00:16:11,110
+all right
+i can't really give it much more heat
+
+688
+00:16:11,110 --> 00:16:11,120
+i can't really give it much more heat
+ 
+
+689
+00:16:11,120 --> 00:16:13,350
+i can't really give it much more heat
+than that i don't think
+
+690
+00:16:13,350 --> 00:16:13,360
+than that i don't think
+ 
+
+691
+00:16:13,360 --> 00:16:19,509
+than that i don't think
+there's a lot of heat
+
+692
+00:16:19,509 --> 00:16:19,519
+
+ 
+
+693
+00:16:19,519 --> 00:16:21,910
+
+so this is a part that's come with cb
+
+694
+00:16:21,910 --> 00:16:21,920
+so this is a part that's come with cb
+ 
+
+695
+00:16:21,920 --> 00:16:23,430
+so this is a part that's come with cb
+comes in their
+
+696
+00:16:23,430 --> 00:16:23,440
+comes in their
+ 
+
+697
+00:16:23,440 --> 00:16:29,670
+comes in their
+crank assembly kit
+
+698
+00:16:29,670 --> 00:16:29,680
+
+ 
+
+699
+00:16:29,680 --> 00:16:37,430
+
+there we go off it's a new day
+
+700
+00:16:37,430 --> 00:16:37,440
+there we go off it's a new day
+ 
+
+701
+00:16:37,440 --> 00:16:40,230
+there we go off it's a new day
+after failing to fit this spacer ring to
+
+702
+00:16:40,230 --> 00:16:40,240
+after failing to fit this spacer ring to
+ 
+
+703
+00:16:40,240 --> 00:16:41,670
+after failing to fit this spacer ring to
+the crank
+
+704
+00:16:41,670 --> 00:16:41,680
+the crank
+ 
+
+705
+00:16:41,680 --> 00:16:45,829
+the crank
+i went off to buy go online and buy
+
+706
+00:16:45,829 --> 00:16:45,839
+i went off to buy go online and buy
+ 
+
+707
+00:16:45,839 --> 00:16:48,710
+i went off to buy go online and buy
+a new spacer and then looking at the
+
+708
+00:16:48,710 --> 00:16:48,720
+a new spacer and then looking at the
+ 
+
+709
+00:16:48,720 --> 00:16:50,710
+a new spacer and then looking at the
+spacer i was like of course
+
+710
+00:16:50,710 --> 00:16:50,720
+spacer i was like of course
+ 
+
+711
+00:16:50,720 --> 00:16:52,870
+spacer i was like of course
+how come i didn't realize that before
+
+712
+00:16:52,870 --> 00:16:52,880
+how come i didn't realize that before
+ 
+
+713
+00:16:52,880 --> 00:16:53,829
+how come i didn't realize that before
+the stock
+
+714
+00:16:53,829 --> 00:16:53,839
+the stock
+ 
+
+715
+00:16:53,839 --> 00:16:57,350
+the stock
+vw spacer has
+
+716
+00:16:57,350 --> 00:16:57,360
+vw spacer has
+ 
+
+717
+00:16:57,360 --> 00:17:00,629
+vw spacer has
+uh it's like a c with a
+
+718
+00:17:00,629 --> 00:17:00,639
+uh it's like a c with a
+ 
+
+719
+00:17:00,639 --> 00:17:04,230
+uh it's like a c with a
+a space so it's you just open it up
+
+720
+00:17:04,230 --> 00:17:04,240
+a space so it's you just open it up
+ 
+
+721
+00:17:04,240 --> 00:17:05,669
+a space so it's you just open it up
+and it just drops on and it's kind of
+
+722
+00:17:05,669 --> 00:17:05,679
+and it just drops on and it's kind of
+ 
+
+723
+00:17:05,679 --> 00:17:07,990
+and it just drops on and it's kind of
+fits loose and that's why this isn't
+
+724
+00:17:07,990 --> 00:17:08,000
+fits loose and that's why this isn't
+ 
+
+725
+00:17:08,000 --> 00:17:09,590
+fits loose and that's why this isn't
+fitting on because it's a completely
+
+726
+00:17:09,590 --> 00:17:09,600
+fitting on because it's a completely
+ 
+
+727
+00:17:09,600 --> 00:17:10,789
+fitting on because it's a completely
+closed
+
+728
+00:17:10,789 --> 00:17:10,799
+closed
+ 
+
+729
+00:17:10,799 --> 00:17:13,350
+closed
+ring with a notch for the woodruff key
+
+730
+00:17:13,350 --> 00:17:13,360
+ring with a notch for the woodruff key
+ 
+
+731
+00:17:13,360 --> 00:17:15,510
+ring with a notch for the woodruff key
+and these are called
+
+732
+00:17:15,510 --> 00:17:15,520
+and these are called
+ 
+
+733
+00:17:15,520 --> 00:17:18,549
+and these are called
+race spacers because
+
+734
+00:17:18,549 --> 00:17:18,559
+race spacers because
+ 
+
+735
+00:17:18,559 --> 00:17:20,230
+race spacers because
+if you're going to race a car and you're
+
+736
+00:17:20,230 --> 00:17:20,240
+if you're going to race a car and you're
+ 
+
+737
+00:17:20,240 --> 00:17:21,909
+if you're going to race a car and you're
+going to rev it to
+
+738
+00:17:21,909 --> 00:17:21,919
+going to rev it to
+ 
+
+739
+00:17:21,919 --> 00:17:25,510
+going to rev it to
+high revs there's a danger of because
+
+740
+00:17:25,510 --> 00:17:25,520
+high revs there's a danger of because
+ 
+
+741
+00:17:25,520 --> 00:17:28,630
+high revs there's a danger of because
+the stock spacer is not joined together
+
+742
+00:17:28,630 --> 00:17:28,640
+the stock spacer is not joined together
+ 
+
+743
+00:17:28,640 --> 00:17:31,110
+the stock spacer is not joined together
+it could just come apart and explode
+
+744
+00:17:31,110 --> 00:17:31,120
+it could just come apart and explode
+ 
+
+745
+00:17:31,120 --> 00:17:32,630
+it could just come apart and explode
+inside your engine
+
+746
+00:17:32,630 --> 00:17:32,640
+inside your engine
+ 
+
+747
+00:17:32,640 --> 00:17:36,070
+inside your engine
+and destroy everything so
+
+748
+00:17:36,070 --> 00:17:36,080
+and destroy everything so
+ 
+
+749
+00:17:36,080 --> 00:17:37,909
+and destroy everything so
+that's why i'm having problems so i went
+
+750
+00:17:37,909 --> 00:17:37,919
+that's why i'm having problems so i went
+ 
+
+751
+00:17:37,919 --> 00:17:39,270
+that's why i'm having problems so i went
+online i looked up
+
+752
+00:17:39,270 --> 00:17:39,280
+online i looked up
+ 
+
+753
+00:17:39,280 --> 00:17:41,350
+online i looked up
+and a lot of guys have problems fitting
+
+754
+00:17:41,350 --> 00:17:41,360
+and a lot of guys have problems fitting
+ 
+
+755
+00:17:41,360 --> 00:17:42,789
+and a lot of guys have problems fitting
+these and they
+
+756
+00:17:42,789 --> 00:17:42,799
+these and they
+ 
+
+757
+00:17:42,799 --> 00:17:44,150
+these and they
+say you just heat it up and put it on
+
+758
+00:17:44,150 --> 00:17:44,160
+say you just heat it up and put it on
+ 
+
+759
+00:17:44,160 --> 00:17:45,909
+say you just heat it up and put it on
+like gear which is what i was doing
+
+760
+00:17:45,909 --> 00:17:45,919
+like gear which is what i was doing
+ 
+
+761
+00:17:45,919 --> 00:17:46,870
+like gear which is what i was doing
+yesterday
+
+762
+00:17:46,870 --> 00:17:46,880
+yesterday
+ 
+
+763
+00:17:46,880 --> 00:17:50,310
+yesterday
+without much success so i've cleaned it
+
+764
+00:17:50,310 --> 00:17:50,320
+without much success so i've cleaned it
+ 
+
+765
+00:17:50,320 --> 00:17:50,710
+without much success so i've cleaned it
+up
+
+766
+00:17:50,710 --> 00:17:50,720
+up
+ 
+
+767
+00:17:50,720 --> 00:17:54,470
+up
+i've just sanded down this face here
+
+768
+00:17:54,470 --> 00:17:54,480
+i've just sanded down this face here
+ 
+
+769
+00:17:54,480 --> 00:17:56,150
+i've just sanded down this face here
+and laid it on a piece of glass and
+
+770
+00:17:56,150 --> 00:17:56,160
+and laid it on a piece of glass and
+ 
+
+771
+00:17:56,160 --> 00:17:58,630
+and laid it on a piece of glass and
+sanded off some of the marks
+
+772
+00:17:58,630 --> 00:17:58,640
+sanded off some of the marks
+ 
+
+773
+00:17:58,640 --> 00:18:00,470
+sanded off some of the marks
+i made with the screwdriver when i was
+
+774
+00:18:00,470 --> 00:18:00,480
+i made with the screwdriver when i was
+ 
+
+775
+00:18:00,480 --> 00:18:02,789
+i made with the screwdriver when i was
+bashing the hell out of it to get it off
+
+776
+00:18:02,789 --> 00:18:02,799
+bashing the hell out of it to get it off
+ 
+
+777
+00:18:02,799 --> 00:18:06,390
+bashing the hell out of it to get it off
+and then i used
+
+778
+00:18:06,390 --> 00:18:06,400
+and then i used
+ 
+
+779
+00:18:06,400 --> 00:18:09,510
+and then i used
+a barrel file i suppose you call it
+
+780
+00:18:09,510 --> 00:18:09,520
+a barrel file i suppose you call it
+ 
+
+781
+00:18:09,520 --> 00:18:13,510
+a barrel file i suppose you call it
+and it's kind of a loose
+
+782
+00:18:13,510 --> 00:18:13,520
+and it's kind of a loose
+ 
+
+783
+00:18:13,520 --> 00:18:16,470
+and it's kind of a loose
+loose fit and i just turned it on and
+
+784
+00:18:16,470 --> 00:18:16,480
+loose fit and i just turned it on and
+ 
+
+785
+00:18:16,480 --> 00:18:19,830
+loose fit and i just turned it on and
+then turned it round
+
+786
+00:18:19,830 --> 00:18:19,840
+
+ 
+
+787
+00:18:19,840 --> 00:18:24,789
+
+like this
+
+788
+00:18:24,789 --> 00:18:24,799
+
+ 
+
+789
+00:18:24,799 --> 00:18:29,510
+
+making sure
+
+790
+00:18:29,510 --> 00:18:29,520
+making sure
+ 
+
+791
+00:18:29,520 --> 00:18:31,750
+making sure
+i'll do a full revolution each time and
+
+792
+00:18:31,750 --> 00:18:31,760
+i'll do a full revolution each time and
+ 
+
+793
+00:18:31,760 --> 00:18:33,430
+i'll do a full revolution each time and
+i've honed out
+
+794
+00:18:33,430 --> 00:18:33,440
+i've honed out
+ 
+
+795
+00:18:33,440 --> 00:18:36,789
+i've honed out
+inside of this just to open it up a bit
+
+796
+00:18:36,789 --> 00:18:36,799
+inside of this just to open it up a bit
+ 
+
+797
+00:18:36,799 --> 00:18:39,350
+inside of this just to open it up a bit
+now it's still you can't see but it
+
+798
+00:18:39,350 --> 00:18:39,360
+now it's still you can't see but it
+ 
+
+799
+00:18:39,360 --> 00:18:41,590
+now it's still you can't see but it
+still doesn't fit
+
+800
+00:18:41,590 --> 00:18:41,600
+still doesn't fit
+ 
+
+801
+00:18:41,600 --> 00:18:45,270
+still doesn't fit
+on by hand it still needs to be heated
+
+802
+00:18:45,270 --> 00:18:45,280
+on by hand it still needs to be heated
+ 
+
+803
+00:18:45,280 --> 00:18:46,630
+on by hand it still needs to be heated
+up so i'm going to try heating up again
+
+804
+00:18:46,630 --> 00:18:46,640
+up so i'm going to try heating up again
+ 
+
+805
+00:18:46,640 --> 00:18:48,230
+up so i'm going to try heating up again
+i'm going to heat this up
+
+806
+00:18:48,230 --> 00:18:48,240
+i'm going to heat this up
+ 
+
+807
+00:18:48,240 --> 00:18:52,230
+i'm going to heat this up
+i've set my oven inside to preheat
+
+808
+00:18:52,230 --> 00:18:52,240
+i've set my oven inside to preheat
+ 
+
+809
+00:18:52,240 --> 00:18:57,430
+i've set my oven inside to preheat
+at 240 degrees c so that's super hot
+
+810
+00:18:57,430 --> 00:18:57,440
+at 240 degrees c so that's super hot
+ 
+
+811
+00:18:57,440 --> 00:18:59,510
+at 240 degrees c so that's super hot
+i mean obviously i'm not worried about
+
+812
+00:18:59,510 --> 00:18:59,520
+i mean obviously i'm not worried about
+ 
+
+813
+00:18:59,520 --> 00:19:00,630
+i mean obviously i'm not worried about
+the structure too much about the
+
+814
+00:19:00,630 --> 00:19:00,640
+the structure too much about the
+ 
+
+815
+00:19:00,640 --> 00:19:02,710
+the structure too much about the
+structural integrity of this because
+
+816
+00:19:02,710 --> 00:19:02,720
+structural integrity of this because
+ 
+
+817
+00:19:02,720 --> 00:19:05,990
+structural integrity of this because
+apart from acting um having
+
+818
+00:19:05,990 --> 00:19:06,000
+apart from acting um having
+ 
+
+819
+00:19:06,000 --> 00:19:07,510
+apart from acting um having
+forces thrusting on it this way and
+
+820
+00:19:07,510 --> 00:19:07,520
+forces thrusting on it this way and
+ 
+
+821
+00:19:07,520 --> 00:19:09,510
+forces thrusting on it this way and
+possibly this way
+
+822
+00:19:09,510 --> 00:19:09,520
+possibly this way
+ 
+
+823
+00:19:09,520 --> 00:19:11,990
+possibly this way
+as it just needs to hold together and
+
+824
+00:19:11,990 --> 00:19:12,000
+as it just needs to hold together and
+ 
+
+825
+00:19:12,000 --> 00:19:13,350
+as it just needs to hold together and
+not blow up
+
+826
+00:19:13,350 --> 00:19:13,360
+not blow up
+ 
+
+827
+00:19:13,360 --> 00:19:16,549
+not blow up
+so changing the heat dynamics and this
+
+828
+00:19:16,549 --> 00:19:16,559
+so changing the heat dynamics and this
+ 
+
+829
+00:19:16,559 --> 00:19:18,230
+so changing the heat dynamics and this
+should be okay
+
+830
+00:19:18,230 --> 00:19:18,240
+should be okay
+ 
+
+831
+00:19:18,240 --> 00:19:19,669
+should be okay
+so we're going to give it another go
+
+832
+00:19:19,669 --> 00:19:19,679
+so we're going to give it another go
+ 
+
+833
+00:19:19,679 --> 00:19:22,310
+so we're going to give it another go
+with this one
+
+834
+00:19:22,310 --> 00:19:22,320
+
+ 
+
+835
+00:19:22,320 --> 00:19:24,470
+
+and i'm just hoping that the dimensions
+
+836
+00:19:24,470 --> 00:19:24,480
+and i'm just hoping that the dimensions
+ 
+
+837
+00:19:24,480 --> 00:19:26,070
+and i'm just hoping that the dimensions
+this way are the same as a stock one and
+
+838
+00:19:26,070 --> 00:19:26,080
+this way are the same as a stock one and
+ 
+
+839
+00:19:26,080 --> 00:19:27,029
+this way are the same as a stock one and
+once it's all on
+
+840
+00:19:27,029 --> 00:19:27,039
+once it's all on
+ 
+
+841
+00:19:27,039 --> 00:19:30,710
+once it's all on
+i can get the circlip on the crank
+
+842
+00:19:30,710 --> 00:19:30,720
+i can get the circlip on the crank
+ 
+
+843
+00:19:30,720 --> 00:19:33,430
+i can get the circlip on the crank
+but that's kind of the point of this um
+
+844
+00:19:33,430 --> 00:19:33,440
+but that's kind of the point of this um
+ 
+
+845
+00:19:33,440 --> 00:19:34,310
+but that's kind of the point of this um
+really is
+
+846
+00:19:34,310 --> 00:19:34,320
+really is
+ 
+
+847
+00:19:34,320 --> 00:19:36,710
+really is
+you know me making stupid mistakes and
+
+848
+00:19:36,710 --> 00:19:36,720
+you know me making stupid mistakes and
+ 
+
+849
+00:19:36,720 --> 00:19:38,710
+you know me making stupid mistakes and
+learning so you don't have to
+
+850
+00:19:38,710 --> 00:19:38,720
+learning so you don't have to
+ 
+
+851
+00:19:38,720 --> 00:19:40,710
+learning so you don't have to
+um as well as being a great record for
+
+852
+00:19:40,710 --> 00:19:40,720
+um as well as being a great record for
+ 
+
+853
+00:19:40,720 --> 00:19:41,909
+um as well as being a great record for
+me to go back because i've got a
+
+854
+00:19:41,909 --> 00:19:41,919
+me to go back because i've got a
+ 
+
+855
+00:19:41,919 --> 00:19:43,110
+me to go back because i've got a
+terrible memory and i can look back and
+
+856
+00:19:43,110 --> 00:19:43,120
+terrible memory and i can look back and
+ 
+
+857
+00:19:43,120 --> 00:19:45,590
+terrible memory and i can look back and
+say oh yeah i remember what i did there
+
+858
+00:19:45,590 --> 00:19:45,600
+say oh yeah i remember what i did there
+ 
+
+859
+00:19:45,600 --> 00:19:47,110
+say oh yeah i remember what i did there
+so let's get into putting trying to put
+
+860
+00:19:47,110 --> 00:19:47,120
+so let's get into putting trying to put
+ 
+
+861
+00:19:47,120 --> 00:19:50,870
+so let's get into putting trying to put
+this on part two
+
+862
+00:19:50,870 --> 00:19:50,880
+
+ 
+
+863
+00:19:50,880 --> 00:19:58,070
+
+there you go it's ready
+
+864
+00:19:58,070 --> 00:19:58,080
+
+ 
+
+865
+00:19:58,080 --> 00:20:07,590
+
+still doesn't want to go on
+
+866
+00:20:07,590 --> 00:20:07,600
+still doesn't want to go on
+ 
+
+867
+00:20:07,600 --> 00:20:12,549
+still doesn't want to go on
+that is heated up to 220 degrees c
+
+868
+00:20:12,549 --> 00:20:12,559
+that is heated up to 220 degrees c
+ 
+
+869
+00:20:12,559 --> 00:20:16,070
+that is heated up to 220 degrees c
+in an oven for 40 minutes
+
+870
+00:20:16,070 --> 00:20:16,080
+in an oven for 40 minutes
+ 
+
+871
+00:20:16,080 --> 00:20:18,310
+in an oven for 40 minutes
+still not going on right so i honed it
+
+872
+00:20:18,310 --> 00:20:18,320
+still not going on right so i honed it
+ 
+
+873
+00:20:18,320 --> 00:20:20,390
+still not going on right so i honed it
+out some more
+
+874
+00:20:20,390 --> 00:20:20,400
+out some more
+ 
+
+875
+00:20:20,400 --> 00:20:24,149
+out some more
+and it's beautiful and
+
+876
+00:20:24,149 --> 00:20:24,159
+and it's beautiful and
+ 
+
+877
+00:20:24,159 --> 00:20:25,590
+and it's beautiful and
+nicely finished inside the finishing
+
+878
+00:20:25,590 --> 00:20:25,600
+nicely finished inside the finishing
+ 
+
+879
+00:20:25,600 --> 00:20:27,270
+nicely finished inside the finishing
+side is really nice
+
+880
+00:20:27,270 --> 00:20:27,280
+side is really nice
+ 
+
+881
+00:20:27,280 --> 00:20:29,110
+side is really nice
+try to pop it on and i noticed it was
+
+882
+00:20:29,110 --> 00:20:29,120
+try to pop it on and i noticed it was
+ 
+
+883
+00:20:29,120 --> 00:20:34,149
+try to pop it on and i noticed it was
+getting caught on the woodruff key
+
+884
+00:20:34,149 --> 00:20:34,159
+getting caught on the woodruff key
+ 
+
+885
+00:20:34,159 --> 00:20:37,590
+getting caught on the woodruff key
+which i thought's a bit weird because
+
+886
+00:20:37,590 --> 00:20:37,600
+which i thought's a bit weird because
+ 
+
+887
+00:20:37,600 --> 00:20:39,590
+which i thought's a bit weird because
+i had test fitted the woodruff key in
+
+888
+00:20:39,590 --> 00:20:39,600
+i had test fitted the woodruff key in
+ 
+
+889
+00:20:39,600 --> 00:20:41,750
+i had test fitted the woodruff key in
+this before
+
+890
+00:20:41,750 --> 00:20:41,760
+this before
+ 
+
+891
+00:20:41,760 --> 00:20:44,710
+this before
+i went through this whole process so i
+
+892
+00:20:44,710 --> 00:20:44,720
+i went through this whole process so i
+ 
+
+893
+00:20:44,720 --> 00:20:46,230
+i went through this whole process so i
+took it back into the shop
+
+894
+00:20:46,230 --> 00:20:46,240
+took it back into the shop
+ 
+
+895
+00:20:46,240 --> 00:20:48,310
+took it back into the shop
+and i just ran a file along these edges
+
+896
+00:20:48,310 --> 00:20:48,320
+and i just ran a file along these edges
+ 
+
+897
+00:20:48,320 --> 00:20:49,990
+and i just ran a file along these edges
+very lightly just took a little bit
+
+898
+00:20:49,990 --> 00:20:50,000
+very lightly just took a little bit
+ 
+
+899
+00:20:50,000 --> 00:20:51,990
+very lightly just took a little bit
+of material off and the inside of the
+
+900
+00:20:51,990 --> 00:20:52,000
+of material off and the inside of the
+ 
+
+901
+00:20:52,000 --> 00:20:53,350
+of material off and the inside of the
+woodruff key
+
+902
+00:20:53,350 --> 00:20:53,360
+woodruff key
+ 
+
+903
+00:20:53,360 --> 00:20:56,630
+woodruff key
+and now it just slides on
+
+904
+00:20:56,630 --> 00:20:56,640
+and now it just slides on
+ 
+
+905
+00:20:56,640 --> 00:20:59,110
+and now it just slides on
+but it is i've obviously taken out so
+
+906
+00:20:59,110 --> 00:20:59,120
+but it is i've obviously taken out so
+ 
+
+907
+00:20:59,120 --> 00:21:01,270
+but it is i've obviously taken out so
+much material from honing it
+
+908
+00:21:01,270 --> 00:21:01,280
+much material from honing it
+ 
+
+909
+00:21:01,280 --> 00:21:03,830
+much material from honing it
+but it's loose and i don't really want
+
+910
+00:21:03,830 --> 00:21:03,840
+but it's loose and i don't really want
+ 
+
+911
+00:21:03,840 --> 00:21:04,390
+but it's loose and i don't really want
+it
+
+912
+00:21:04,390 --> 00:21:04,400
+it
+ 
+
+913
+00:21:04,400 --> 00:21:07,510
+it
+on the crank loose like that because
+
+914
+00:21:07,510 --> 00:21:07,520
+on the crank loose like that because
+ 
+
+915
+00:21:07,520 --> 00:21:10,710
+on the crank loose like that because
+obviously it's gonna
+
+916
+00:21:10,710 --> 00:21:10,720
+obviously it's gonna
+ 
+
+917
+00:21:10,720 --> 00:21:13,909
+obviously it's gonna
+make a noise and create harmonics
+
+918
+00:21:13,909 --> 00:21:13,919
+make a noise and create harmonics
+ 
+
+919
+00:21:13,919 --> 00:21:17,110
+make a noise and create harmonics
+and so i'm going to jump this off and i
+
+920
+00:21:17,110 --> 00:21:17,120
+and so i'm going to jump this off and i
+ 
+
+921
+00:21:17,120 --> 00:21:18,470
+and so i'm going to jump this off and i
+am going to have to get
+
+922
+00:21:18,470 --> 00:21:18,480
+am going to have to get
+ 
+
+923
+00:21:18,480 --> 00:21:22,070
+am going to have to get
+a new spacer and i need to now decide
+
+924
+00:21:22,070 --> 00:21:22,080
+a new spacer and i need to now decide
+ 
+
+925
+00:21:22,080 --> 00:21:23,590
+a new spacer and i need to now decide
+i'm going to write persevere and get
+
+926
+00:21:23,590 --> 00:21:23,600
+i'm going to write persevere and get
+ 
+
+927
+00:21:23,600 --> 00:21:25,750
+i'm going to write persevere and get
+another race
+
+928
+00:21:25,750 --> 00:21:25,760
+another race
+ 
+
+929
+00:21:25,760 --> 00:21:29,029
+another race
+spacer which are like 15 quid whether i
+
+930
+00:21:29,029 --> 00:21:29,039
+spacer which are like 15 quid whether i
+ 
+
+931
+00:21:29,039 --> 00:21:30,630
+spacer which are like 15 quid whether i
+just get
+
+932
+00:21:30,630 --> 00:21:30,640
+just get
+ 
+
+933
+00:21:30,640 --> 00:21:34,310
+just get
+go to the local pw garage
+
+934
+00:21:34,310 --> 00:21:34,320
+go to the local pw garage
+ 
+
+935
+00:21:34,320 --> 00:21:36,549
+go to the local pw garage
+which is a few miles from here and just
+
+936
+00:21:36,549 --> 00:21:36,559
+which is a few miles from here and just
+ 
+
+937
+00:21:36,559 --> 00:21:37,990
+which is a few miles from here and just
+get a genuine
+
+938
+00:21:37,990 --> 00:21:38,000
+get a genuine
+ 
+
+939
+00:21:38,000 --> 00:21:44,630
+get a genuine
+german original spacer
+
+940
+00:21:44,630 --> 00:21:44,640
+german original spacer
+ 
+
+941
+00:21:44,640 --> 00:21:46,630
+german original spacer
+i mean i like the idea of the extra
+
+942
+00:21:46,630 --> 00:21:46,640
+i mean i like the idea of the extra
+ 
+
+943
+00:21:46,640 --> 00:21:48,870
+i mean i like the idea of the extra
+insurance but i mean in all reality
+
+944
+00:21:48,870 --> 00:21:48,880
+insurance but i mean in all reality
+ 
+
+945
+00:21:48,880 --> 00:21:50,310
+insurance but i mean in all reality
+this engine is not going to be revving
+
+946
+00:21:50,310 --> 00:21:50,320
+this engine is not going to be revving
+ 
+
+947
+00:21:50,320 --> 00:21:52,470
+this engine is not going to be revving
+beyond 5000 rpm i'm not
+
+948
+00:21:52,470 --> 00:21:52,480
+beyond 5000 rpm i'm not
+ 
+
+949
+00:21:52,480 --> 00:21:54,870
+beyond 5000 rpm i'm not
+i'm not racing it's a it's a bus for
+
+950
+00:21:54,870 --> 00:21:54,880
+i'm not racing it's a it's a bus for
+ 
+
+951
+00:21:54,880 --> 00:21:56,710
+i'm not racing it's a it's a bus for
+going camping in and driving around
+
+952
+00:21:56,710 --> 00:21:56,720
+going camping in and driving around
+ 
+
+953
+00:21:56,720 --> 00:21:58,710
+going camping in and driving around
+just want a little bit more power and a
+
+954
+00:21:58,710 --> 00:21:58,720
+just want a little bit more power and a
+ 
+
+955
+00:21:58,720 --> 00:22:02,549
+just want a little bit more power and a
+little bit more torque
+
+956
+00:22:02,549 --> 00:22:02,559
+
+ 
+
+957
+00:22:02,559 --> 00:22:05,190
+
+but as it's a performance crank i'm
+
+958
+00:22:05,190 --> 00:22:05,200
+but as it's a performance crank i'm
+ 
+
+959
+00:22:05,200 --> 00:22:08,149
+but as it's a performance crank i'm
+probably going to go with
+
+960
+00:22:08,149 --> 00:22:08,159
+probably going to go with
+ 
+
+961
+00:22:08,159 --> 00:22:12,390
+probably going to go with
+one of these and try the process again
+
+962
+00:22:12,390 --> 00:22:12,400
+one of these and try the process again
+ 
+
+963
+00:22:12,400 --> 00:22:13,990
+one of these and try the process again
+not going to be a test fit the new one
+
+964
+00:22:13,990 --> 00:22:14,000
+not going to be a test fit the new one
+ 
+
+965
+00:22:14,000 --> 00:22:15,350
+not going to be a test fit the new one
+i'm not going to test fit the wood drive
+
+966
+00:22:15,350 --> 00:22:15,360
+i'm not going to test fit the wood drive
+ 
+
+967
+00:22:15,360 --> 00:22:16,549
+i'm not going to test fit the wood drive
+key because all drive key
+
+968
+00:22:16,549 --> 00:22:16,559
+key because all drive key
+ 
+
+969
+00:22:16,559 --> 00:22:18,789
+key because all drive key
+is most certainly not going anywhere now
+
+970
+00:22:18,789 --> 00:22:18,799
+is most certainly not going anywhere now
+ 
+
+971
+00:22:18,799 --> 00:22:20,149
+is most certainly not going anywhere now
+we've got the cam gear on i'm not
+
+972
+00:22:20,149 --> 00:22:20,159
+we've got the cam gear on i'm not
+ 
+
+973
+00:22:20,159 --> 00:22:22,870
+we've got the cam gear on i'm not
+pulling that off
+
+974
+00:22:22,870 --> 00:22:22,880
+pulling that off
+ 
+
+975
+00:22:22,880 --> 00:22:25,350
+pulling that off
+just to get a water off key out so
+
+976
+00:22:25,350 --> 00:22:25,360
+just to get a water off key out so
+ 
+
+977
+00:22:25,360 --> 00:22:30,149
+just to get a water off key out so
+learning by my mistakes
+
+978
+00:22:30,149 --> 00:22:30,159
+
+ 
+
+979
+00:22:30,159 --> 00:22:32,070
+
+it's on but it's not good enough new
+
+980
+00:22:32,070 --> 00:22:32,080
+it's on but it's not good enough new
+ 
+
+981
+00:22:32,080 --> 00:22:34,870
+it's on but it's not good enough new
+space washer turned up in the post
+
+982
+00:22:34,870 --> 00:22:34,880
+space washer turned up in the post
+ 
+
+983
+00:22:34,880 --> 00:22:37,669
+space washer turned up in the post
+looks very similar to the one we had
+
+984
+00:22:37,669 --> 00:22:37,679
+looks very similar to the one we had
+ 
+
+985
+00:22:37,679 --> 00:22:39,190
+looks very similar to the one we had
+before
+
+986
+00:22:39,190 --> 00:22:39,200
+before
+ 
+
+987
+00:22:39,200 --> 00:22:43,750
+before
+but if you note on the cb one
+
+988
+00:22:43,750 --> 00:22:43,760
+but if you note on the cb one
+ 
+
+989
+00:22:43,760 --> 00:22:45,750
+but if you note on the cb one
+this piece of material here above the
+
+990
+00:22:45,750 --> 00:22:45,760
+this piece of material here above the
+ 
+
+991
+00:22:45,760 --> 00:22:48,310
+this piece of material here above the
+notch where woodruff goes is a lot
+
+992
+00:22:48,310 --> 00:22:48,320
+notch where woodruff goes is a lot
+ 
+
+993
+00:22:48,320 --> 00:22:50,549
+notch where woodruff goes is a lot
+thicker than this i mean i think that'll
+
+994
+00:22:50,549 --> 00:22:50,559
+thicker than this i mean i think that'll
+ 
+
+995
+00:22:50,559 --> 00:22:52,149
+thicker than this i mean i think that'll
+be enough to hold it together to stop it
+
+996
+00:22:52,149 --> 00:22:52,159
+be enough to hold it together to stop it
+ 
+
+997
+00:22:52,159 --> 00:22:54,149
+be enough to hold it together to stop it
+splitting apart but it's probably like
+
+998
+00:22:54,149 --> 00:22:54,159
+splitting apart but it's probably like
+ 
+
+999
+00:22:54,159 --> 00:22:55,190
+splitting apart but it's probably like
+two mil
+
+1000
+00:22:55,190 --> 00:22:55,200
+two mil
+ 
+
+1001
+00:22:55,200 --> 00:22:56,950
+two mil
+it's to this point which isn't you know
+
+1002
+00:22:56,950 --> 00:22:56,960
+it's to this point which isn't you know
+ 
+
+1003
+00:22:56,960 --> 00:22:58,390
+it's to this point which isn't you know
+gonna make it the strongest thing where
+
+1004
+00:22:58,390 --> 00:22:58,400
+gonna make it the strongest thing where
+ 
+
+1005
+00:22:58,400 --> 00:22:59,830
+gonna make it the strongest thing where
+this one is probably like three or four
+
+1006
+00:22:59,830 --> 00:22:59,840
+this one is probably like three or four
+ 
+
+1007
+00:22:59,840 --> 00:23:01,029
+this one is probably like three or four
+mil
+
+1008
+00:23:01,029 --> 00:23:01,039
+mil
+ 
+
+1009
+00:23:01,039 --> 00:23:04,390
+mil
+um anyway so i put it out the
+
+1010
+00:23:04,390 --> 00:23:04,400
+um anyway so i put it out the
+ 
+
+1011
+00:23:04,400 --> 00:23:09,110
+um anyway so i put it out the
+plastic bag and i went to put it on and
+
+1012
+00:23:09,110 --> 00:23:09,120
+plastic bag and i went to put it on and
+ 
+
+1013
+00:23:09,120 --> 00:23:12,710
+plastic bag and i went to put it on and
+it just slides on it is
+
+1014
+00:23:12,710 --> 00:23:12,720
+it just slides on it is
+ 
+
+1015
+00:23:12,720 --> 00:23:16,630
+it just slides on it is
+a tiny bit loose
+
+1016
+00:23:16,630 --> 00:23:16,640
+
+ 
+
+1017
+00:23:16,640 --> 00:23:18,310
+
+but nowhere near as loose as the one
+
+1018
+00:23:18,310 --> 00:23:18,320
+but nowhere near as loose as the one
+ 
+
+1019
+00:23:18,320 --> 00:23:24,630
+but nowhere near as loose as the one
+that i uh honed out too much
+
+1020
+00:23:24,630 --> 00:23:24,640
+
+ 
+
+1021
+00:23:24,640 --> 00:23:28,390
+
+which was super loose
+
+1022
+00:23:28,390 --> 00:23:28,400
+which was super loose
+ 
+
+1023
+00:23:28,400 --> 00:23:32,230
+which was super loose
+so i must say i'm not i mean this cost
+
+1024
+00:23:32,230 --> 00:23:32,240
+so i must say i'm not i mean this cost
+ 
+
+1025
+00:23:32,240 --> 00:23:34,950
+so i must say i'm not i mean this cost
+i think this costs with postage i think
+
+1026
+00:23:34,950 --> 00:23:34,960
+i think this costs with postage i think
+ 
+
+1027
+00:23:34,960 --> 00:23:35,909
+i think this costs with postage i think
+it cost
+
+1028
+00:23:35,909 --> 00:23:35,919
+it cost
+ 
+
+1029
+00:23:35,919 --> 00:23:39,029
+it cost
+like 19 20 pounds there's a lot of money
+
+1030
+00:23:39,029 --> 00:23:39,039
+like 19 20 pounds there's a lot of money
+ 
+
+1031
+00:23:39,039 --> 00:23:40,710
+like 19 20 pounds there's a lot of money
+for just a piece of steel
+
+1032
+00:23:40,710 --> 00:23:40,720
+for just a piece of steel
+ 
+
+1033
+00:23:40,720 --> 00:23:43,269
+for just a piece of steel
+that's been laid if you had a lady you
+
+1034
+00:23:43,269 --> 00:23:43,279
+that's been laid if you had a lady you
+ 
+
+1035
+00:23:43,279 --> 00:23:44,789
+that's been laid if you had a lady you
+could make one yourself and file out the
+
+1036
+00:23:44,789 --> 00:23:44,799
+could make one yourself and file out the
+ 
+
+1037
+00:23:44,799 --> 00:23:45,909
+could make one yourself and file out the
+notch
+
+1038
+00:23:45,909 --> 00:23:45,919
+notch
+ 
+
+1039
+00:23:45,919 --> 00:23:49,830
+notch
+um so with that being loose
+
+1040
+00:23:49,830 --> 00:23:49,840
+um so with that being loose
+ 
+
+1041
+00:23:49,840 --> 00:23:52,789
+um so with that being loose
+unbalance the crank i guess well the
+
+1042
+00:23:52,789 --> 00:23:52,799
+unbalance the crank i guess well the
+ 
+
+1043
+00:23:52,799 --> 00:23:54,549
+unbalance the crank i guess well the
+answer would be yes it would
+
+1044
+00:23:54,549 --> 00:23:54,559
+answer would be yes it would
+ 
+
+1045
+00:23:54,559 --> 00:23:56,230
+answer would be yes it would
+because it's going to go to one side or
+
+1046
+00:23:56,230 --> 00:23:56,240
+because it's going to go to one side or
+ 
+
+1047
+00:23:56,240 --> 00:23:59,830
+because it's going to go to one side or
+the other probably going to go to
+
+1048
+00:23:59,830 --> 00:23:59,840
+the other probably going to go to
+ 
+
+1049
+00:23:59,840 --> 00:24:03,269
+the other probably going to go to
+the side further away so from the
+
+1050
+00:24:03,269 --> 00:24:03,279
+the side further away so from the
+ 
+
+1051
+00:24:03,279 --> 00:24:04,390
+the side further away so from the
+woodruff key because there's less
+
+1052
+00:24:04,390 --> 00:24:04,400
+woodruff key because there's less
+ 
+
+1053
+00:24:04,400 --> 00:24:05,750
+woodruff key because there's less
+material so there's more weight this
+
+1054
+00:24:05,750 --> 00:24:05,760
+material so there's more weight this
+ 
+
+1055
+00:24:05,760 --> 00:24:08,549
+material so there's more weight this
+side so it's going to constantly be out
+
+1056
+00:24:08,549 --> 00:24:08,559
+side so it's going to constantly be out
+ 
+
+1057
+00:24:08,559 --> 00:24:11,830
+side so it's going to constantly be out
+that way
+
+1058
+00:24:11,830 --> 00:24:11,840
+
+ 
+
+1059
+00:24:11,840 --> 00:24:14,470
+
+but as it's so close to the point of
+
+1060
+00:24:14,470 --> 00:24:14,480
+but as it's so close to the point of
+ 
+
+1061
+00:24:14,480 --> 00:24:15,590
+but as it's so close to the point of
+axis
+
+1062
+00:24:15,590 --> 00:24:15,600
+axis
+ 
+
+1063
+00:24:15,600 --> 00:24:17,269
+axis
+the centrifugal forces won't be that
+
+1064
+00:24:17,269 --> 00:24:17,279
+the centrifugal forces won't be that
+ 
+
+1065
+00:24:17,279 --> 00:24:18,630
+the centrifugal forces won't be that
+much i don't think unless you're really
+
+1066
+00:24:18,630 --> 00:24:18,640
+much i don't think unless you're really
+ 
+
+1067
+00:24:18,640 --> 00:24:20,789
+much i don't think unless you're really
+revving super high
+
+1068
+00:24:20,789 --> 00:24:20,799
+revving super high
+ 
+
+1069
+00:24:20,799 --> 00:24:22,149
+revving super high
+i'm just gonna i'm gonna go with it
+
+1070
+00:24:22,149 --> 00:24:22,159
+i'm just gonna i'm gonna go with it
+ 
+
+1071
+00:24:22,159 --> 00:24:24,070
+i'm just gonna i'm gonna go with it
+because i cannot be bothered to
+
+1072
+00:24:24,070 --> 00:24:24,080
+because i cannot be bothered to
+ 
+
+1073
+00:24:24,080 --> 00:24:27,510
+because i cannot be bothered to
+send off for another spacer
+
+1074
+00:24:27,510 --> 00:24:27,520
+send off for another spacer
+ 
+
+1075
+00:24:27,520 --> 00:24:29,190
+send off for another spacer
+and the only other option would be an
+
+1076
+00:24:29,190 --> 00:24:29,200
+and the only other option would be an
+ 
+
+1077
+00:24:29,200 --> 00:24:31,029
+and the only other option would be an
+original one which has a danger of
+
+1078
+00:24:31,029 --> 00:24:31,039
+original one which has a danger of
+ 
+
+1079
+00:24:31,039 --> 00:24:32,630
+original one which has a danger of
+breaking apart so
+
+1080
+00:24:32,630 --> 00:24:32,640
+breaking apart so
+ 
+
+1081
+00:24:32,640 --> 00:24:34,789
+breaking apart so
+it's the best option or i could send off
+
+1082
+00:24:34,789 --> 00:24:34,799
+it's the best option or i could send off
+ 
+
+1083
+00:24:34,799 --> 00:24:36,789
+it's the best option or i could send off
+for another cb set
+
+1084
+00:24:36,789 --> 00:24:36,799
+for another cb set
+ 
+
+1085
+00:24:36,799 --> 00:24:40,070
+for another cb set
+wait three months and then not remat out
+
+1086
+00:24:40,070 --> 00:24:40,080
+wait three months and then not remat out
+ 
+
+1087
+00:24:40,080 --> 00:24:40,950
+wait three months and then not remat out
+so much
+
+1088
+00:24:40,950 --> 00:24:40,960
+so much
+ 
+
+1089
+00:24:40,960 --> 00:24:44,390
+so much
+i ain't doing that so in short the cb
+
+1090
+00:24:44,390 --> 00:24:44,400
+i ain't doing that so in short the cb
+ 
+
+1091
+00:24:44,400 --> 00:24:45,510
+i ain't doing that so in short the cb
+performance one
+
+1092
+00:24:45,510 --> 00:24:45,520
+performance one
+ 
+
+1093
+00:24:45,520 --> 00:24:48,149
+performance one
+is good you might need to take some
+
+1094
+00:24:48,149 --> 00:24:48,159
+is good you might need to take some
+ 
+
+1095
+00:24:48,159 --> 00:24:50,149
+is good you might need to take some
+material off the inside
+
+1096
+00:24:50,149 --> 00:24:50,159
+material off the inside
+ 
+
+1097
+00:24:50,159 --> 00:24:53,269
+material off the inside
+but definitely have a go at firing out
+
+1098
+00:24:53,269 --> 00:24:53,279
+but definitely have a go at firing out
+ 
+
+1099
+00:24:53,279 --> 00:24:55,029
+but definitely have a go at firing out
+the woodruff key notch
+
+1100
+00:24:55,029 --> 00:24:55,039
+the woodruff key notch
+ 
+
+1101
+00:24:55,039 --> 00:24:59,430
+the woodruff key notch
+first which is what i should have done
+
+1102
+00:24:59,430 --> 00:24:59,440
+
+ 
+
+1103
+00:24:59,440 --> 00:25:01,669
+
+next job is to put the distributed drive
+
+1104
+00:25:01,669 --> 00:25:01,679
+next job is to put the distributed drive
+ 
+
+1105
+00:25:01,679 --> 00:25:03,830
+next job is to put the distributed drive
+gear on
+
+1106
+00:25:03,830 --> 00:25:03,840
+gear on
+ 
+
+1107
+00:25:03,840 --> 00:25:05,350
+gear on
+and to do that we need to heat it up and
+
+1108
+00:25:05,350 --> 00:25:05,360
+and to do that we need to heat it up and
+ 
+
+1109
+00:25:05,360 --> 00:25:06,870
+and to do that we need to heat it up and
+it's in the oven and we'll put it on
+
+1110
+00:25:06,870 --> 00:25:06,880
+it's in the oven and we'll put it on
+ 
+
+1111
+00:25:06,880 --> 00:25:09,830
+it's in the oven and we'll put it on
+insect
+
+1112
+00:25:09,830 --> 00:25:09,840
+
+ 
+
+1113
+00:25:09,840 --> 00:25:22,310
+
+please go on
+
+1114
+00:25:22,310 --> 00:25:22,320
+
+ 
+
+1115
+00:25:22,320 --> 00:25:27,510
+
+all right not hot enough i had that on
+
+1116
+00:25:27,510 --> 00:25:27,520
+
+ 
+
+1117
+00:25:27,520 --> 00:25:34,070
+
+let's 150 quickly
+
+1118
+00:25:34,070 --> 00:25:34,080
+
+ 
+
+1119
+00:25:34,080 --> 00:25:37,880
+
+now i just put that on to
+
+1120
+00:25:37,880 --> 00:25:37,890
+now i just put that on to
+ 
+
+1121
+00:25:37,890 --> 00:25:39,350
+now i just put that on to
+[Music]
+
+1122
+00:25:39,350 --> 00:25:39,360
+[Music]
+ 
+
+1123
+00:25:39,360 --> 00:25:43,510
+[Music]
+200 so i will have to
+
+1124
+00:25:43,510 --> 00:25:43,520
+200 so i will have to
+ 
+
+1125
+00:25:43,520 --> 00:25:45,110
+200 so i will have to
+call it a day now because we need the
+
+1126
+00:25:45,110 --> 00:25:45,120
+call it a day now because we need the
+ 
+
+1127
+00:25:45,120 --> 00:25:46,710
+call it a day now because we need the
+kitchen to cook
+
+1128
+00:25:46,710 --> 00:25:46,720
+kitchen to cook
+ 
+
+1129
+00:25:46,720 --> 00:25:49,750
+kitchen to cook
+some guys put their crank i've read in
+
+1130
+00:25:49,750 --> 00:25:49,760
+some guys put their crank i've read in
+ 
+
+1131
+00:25:49,760 --> 00:25:52,789
+some guys put their crank i've read in
+the freezer
+
+1132
+00:25:52,789 --> 00:25:52,799
+
+ 
+
+1133
+00:25:52,799 --> 00:25:58,230
+
+so that the crank gets smaller
+
+1134
+00:25:58,230 --> 00:25:58,240
+
+ 
+
+1135
+00:25:58,240 --> 00:26:00,149
+
+and then they heat the gear up i don't
+
+1136
+00:26:00,149 --> 00:26:00,159
+and then they heat the gear up i don't
+ 
+
+1137
+00:26:00,159 --> 00:26:04,630
+and then they heat the gear up i don't
+fancy that
+
+1138
+00:26:04,630 --> 00:26:04,640
+
+ 
+
+1139
+00:26:04,640 --> 00:26:07,830
+
+don't fancy getting my crank cold
+
+1140
+00:26:07,830 --> 00:26:07,840
+don't fancy getting my crank cold
+ 
+
+1141
+00:26:07,840 --> 00:26:09,669
+don't fancy getting my crank cold
+you want to get cold deer no so i'm
+
+1142
+00:26:09,669 --> 00:26:09,679
+you want to get cold deer no so i'm
+ 
+
+1143
+00:26:09,679 --> 00:26:10,789
+you want to get cold deer no so i'm
+being really impatient i don't want to
+
+1144
+00:26:10,789 --> 00:26:10,799
+being really impatient i don't want to
+ 
+
+1145
+00:26:10,799 --> 00:26:12,310
+being really impatient i don't want to
+wait till tomorrow and i'm going to heat
+
+1146
+00:26:12,310 --> 00:26:12,320
+wait till tomorrow and i'm going to heat
+ 
+
+1147
+00:26:12,320 --> 00:26:13,590
+wait till tomorrow and i'm going to heat
+it up with some mac gas
+
+1148
+00:26:13,590 --> 00:26:13,600
+it up with some mac gas
+ 
+
+1149
+00:26:13,600 --> 00:26:14,789
+it up with some mac gas
+and see if i can get it hot enough to
+
+1150
+00:26:14,789 --> 00:26:14,799
+and see if i can get it hot enough to
+ 
+
+1151
+00:26:14,799 --> 00:26:17,269
+and see if i can get it hot enough to
+get on there it's all very annoying
+
+1152
+00:26:17,269 --> 00:26:17,279
+get on there it's all very annoying
+ 
+
+1153
+00:26:17,279 --> 00:26:18,789
+get on there it's all very annoying
+normally these just go together so easy
+
+1154
+00:26:18,789 --> 00:26:18,799
+normally these just go together so easy
+ 
+
+1155
+00:26:18,799 --> 00:26:21,029
+normally these just go together so easy
+i've never had so many problems
+
+1156
+00:26:21,029 --> 00:26:21,039
+i've never had so many problems
+ 
+
+1157
+00:26:21,039 --> 00:26:22,549
+i've never had so many problems
+but i've only made a handful of them
+
+1158
+00:26:22,549 --> 00:26:22,559
+but i've only made a handful of them
+ 
+
+1159
+00:26:22,559 --> 00:26:45,990
+but i've only made a handful of them
+i've never had too many problems
+
+1160
+00:26:45,990 --> 00:26:46,000
+
+ 
+
+1161
+00:26:46,000 --> 00:26:48,870
+
+i'm gonna hit it too hard i'm just gonna
+
+1162
+00:26:48,870 --> 00:26:48,880
+i'm gonna hit it too hard i'm just gonna
+ 
+
+1163
+00:26:48,880 --> 00:26:52,870
+i'm gonna hit it too hard i'm just gonna
+seat it in all the way around make sure
+
+1164
+00:26:52,870 --> 00:26:52,880
+seat it in all the way around make sure
+ 
+
+1165
+00:26:52,880 --> 00:27:05,430
+seat it in all the way around make sure
+it's all the way down
+
+1166
+00:27:05,430 --> 00:27:05,440
+
+ 
+
+1167
+00:27:05,440 --> 00:27:09,830
+
+there we go it's on at last
+
+1168
+00:27:09,830 --> 00:27:09,840
+
+ 
+
+1169
+00:27:09,840 --> 00:27:13,510
+
+next job is to put on
+
+1170
+00:27:13,510 --> 00:27:13,520
+next job is to put on
+ 
+
+1171
+00:27:13,520 --> 00:27:16,549
+next job is to put on
+c-clip this is always a bit of a laugh
+
+1172
+00:27:16,549 --> 00:27:16,559
+c-clip this is always a bit of a laugh
+ 
+
+1173
+00:27:16,559 --> 00:27:18,549
+c-clip this is always a bit of a laugh
+as well because uh
+
+1174
+00:27:18,549 --> 00:27:18,559
+as well because uh
+ 
+
+1175
+00:27:18,559 --> 00:27:21,590
+as well because uh
+i'm such a clumsy oaf when i do this the
+
+1176
+00:27:21,590 --> 00:27:21,600
+i'm such a clumsy oaf when i do this the
+ 
+
+1177
+00:27:21,600 --> 00:27:23,269
+i'm such a clumsy oaf when i do this the
+thing pings off across the garage
+
+1178
+00:27:23,269 --> 00:27:23,279
+thing pings off across the garage
+ 
+
+1179
+00:27:23,279 --> 00:27:25,830
+thing pings off across the garage
+normally
+
+1180
+00:27:25,830 --> 00:27:25,840
+
+ 
+
+1181
+00:27:25,840 --> 00:27:27,029
+
+the trick with this is when you're
+
+1182
+00:27:27,029 --> 00:27:27,039
+the trick with this is when you're
+ 
+
+1183
+00:27:27,039 --> 00:27:29,269
+the trick with this is when you're
+putting it on is you don't want
+
+1184
+00:27:29,269 --> 00:27:29,279
+putting it on is you don't want
+ 
+
+1185
+00:27:29,279 --> 00:27:32,470
+putting it on is you don't want
+to scratch
+
+1186
+00:27:32,470 --> 00:27:32,480
+
+ 
+
+1187
+00:27:32,480 --> 00:27:35,510
+
+this bearing surface you want to not
+
+1188
+00:27:35,510 --> 00:27:35,520
+this bearing surface you want to not
+ 
+
+1189
+00:27:35,520 --> 00:27:43,590
+this bearing surface you want to not
+scratch it
+
+1190
+00:27:43,590 --> 00:27:43,600
+
+ 
+
+1191
+00:27:43,600 --> 00:27:46,789
+
+there you go that's going to go in
+
+1192
+00:27:46,789 --> 00:27:46,799
+there you go that's going to go in
+ 
+
+1193
+00:27:46,799 --> 00:27:51,750
+there you go that's going to go in
+i hope
+
+1194
+00:27:51,750 --> 00:27:51,760
+
+ 
+
+1195
+00:27:51,760 --> 00:27:54,389
+
+there we go that's in so what you do
+
+1196
+00:27:54,389 --> 00:27:54,399
+there we go that's in so what you do
+ 
+
+1197
+00:27:54,399 --> 00:27:56,630
+there we go that's in so what you do
+apparently is you just
+
+1198
+00:27:56,630 --> 00:27:56,640
+apparently is you just
+ 
+
+1199
+00:27:56,640 --> 00:28:13,110
+apparently is you just
+go around give it a few love taps
+
+1200
+00:28:13,110 --> 00:28:13,120
+
+ 
+
+1201
+00:28:13,120 --> 00:28:17,909
+
+yeah that's that's in
+
+1202
+00:28:17,909 --> 00:28:17,919
+
+ 
+
+1203
+00:28:17,919 --> 00:28:22,710
+
+and what harry potter says to do is just
+
+1204
+00:28:22,710 --> 00:28:22,720
+and what harry potter says to do is just
+ 
+
+1205
+00:28:22,720 --> 00:28:25,350
+and what harry potter says to do is just
+tap it in the gap just to see if it
+
+1206
+00:28:25,350 --> 00:28:25,360
+tap it in the gap just to see if it
+ 
+
+1207
+00:28:25,360 --> 00:28:27,029
+tap it in the gap just to see if it
+rotates and if it rotates it's in
+
+1208
+00:28:27,029 --> 00:28:27,039
+rotates and if it rotates it's in
+ 
+
+1209
+00:28:27,039 --> 00:28:31,669
+rotates and if it rotates it's in
+that's in nicely seated
+
+1210
+00:28:31,669 --> 00:28:31,679
+that's in nicely seated
+ 
+
+1211
+00:28:31,679 --> 00:28:35,430
+that's in nicely seated
+praise the lord
+
+1212
+00:28:35,430 --> 00:28:35,440
+
+ 
+
+1213
+00:28:35,440 --> 00:28:39,350
+
+next thing
+
+1214
+00:28:39,350 --> 00:28:39,360
+
+ 
+
+1215
+00:28:39,360 --> 00:28:43,510
+
+bearing
+
+1216
+00:28:43,510 --> 00:28:43,520
+
+ 
+
+1217
+00:28:43,520 --> 00:28:45,190
+
+the bearing goes on with the dowel pin
+
+1218
+00:28:45,190 --> 00:28:45,200
+the bearing goes on with the dowel pin
+ 
+
+1219
+00:28:45,200 --> 00:28:46,870
+the bearing goes on with the dowel pin
+facing down also
+
+1220
+00:28:46,870 --> 00:28:46,880
+facing down also
+ 
+
+1221
+00:28:46,880 --> 00:28:49,190
+facing down also
+the oil drain area faces down towards
+
+1222
+00:28:49,190 --> 00:28:49,200
+the oil drain area faces down towards
+ 
+
+1223
+00:28:49,200 --> 00:28:50,950
+the oil drain area faces down towards
+the flywheel so it goes on like this but
+
+1224
+00:28:50,950 --> 00:28:50,960
+the flywheel so it goes on like this but
+ 
+
+1225
+00:28:50,960 --> 00:28:52,950
+the flywheel so it goes on like this but
+before we do that
+
+1226
+00:28:52,950 --> 00:28:52,960
+before we do that
+ 
+
+1227
+00:28:52,960 --> 00:28:59,510
+before we do that
+put some moly lube on secret sauce
+
+1228
+00:28:59,510 --> 00:28:59,520
+put some moly lube on secret sauce
+ 
+
+1229
+00:28:59,520 --> 00:29:00,870
+put some moly lube on secret sauce
+i'll put a little bit on the inside of
+
+1230
+00:29:00,870 --> 00:29:00,880
+i'll put a little bit on the inside of
+ 
+
+1231
+00:29:00,880 --> 00:29:13,190
+i'll put a little bit on the inside of
+the bearing because why not
+
+1232
+00:29:13,190 --> 00:29:13,200
+the bearing because why not
+ 
+
+1233
+00:29:13,200 --> 00:29:21,909
+the bearing because why not
+final thing for the crank gear area
+
+1234
+00:29:21,909 --> 00:29:21,919
+
+ 
+
+1235
+00:29:21,919 --> 00:29:24,230
+
+is your oil chucker already pre-cleaned
+
+1236
+00:29:24,230 --> 00:29:24,240
+is your oil chucker already pre-cleaned
+ 
+
+1237
+00:29:24,240 --> 00:29:26,710
+is your oil chucker already pre-cleaned
+cup goes up
+
+1238
+00:29:26,710 --> 00:29:26,720
+cup goes up
+ 
+
+1239
+00:29:26,720 --> 00:29:30,149
+cup goes up
+and then the wood drop key goes in
+
+1240
+00:29:30,149 --> 00:29:30,159
+and then the wood drop key goes in
+ 
+
+1241
+00:29:30,159 --> 00:29:32,149
+and then the wood drop key goes in
+and probably is going to be a tight fit
+
+1242
+00:29:32,149 --> 00:29:32,159
+and probably is going to be a tight fit
+ 
+
+1243
+00:29:32,159 --> 00:29:34,310
+and probably is going to be a tight fit
+for something like the other one
+
+1244
+00:29:34,310 --> 00:29:34,320
+for something like the other one
+ 
+
+1245
+00:29:34,320 --> 00:29:38,789
+for something like the other one
+yeah it is going to be a tight fit
+
+1246
+00:29:38,789 --> 00:29:38,799
+
+ 
+
+1247
+00:29:38,799 --> 00:29:40,630
+
+yeah that's as tight a fit as the other
+
+1248
+00:29:40,630 --> 00:29:40,640
+yeah that's as tight a fit as the other
+ 
+
+1249
+00:29:40,640 --> 00:29:44,630
+yeah that's as tight a fit as the other
+woodruff key
+
+1250
+00:29:44,630 --> 00:29:44,640
+
+ 
+
+1251
+00:29:44,640 --> 00:29:47,190
+
+so i want to put this in without
+
+1252
+00:29:47,190 --> 00:29:47,200
+so i want to put this in without
+ 
+
+1253
+00:29:47,200 --> 00:29:49,510
+so i want to put this in without
+deforming the woodruff key or denting
+
+1254
+00:29:49,510 --> 00:29:49,520
+deforming the woodruff key or denting
+ 
+
+1255
+00:29:49,520 --> 00:29:50,149
+deforming the woodruff key or denting
+the
+
+1256
+00:29:50,149 --> 00:29:50,159
+the
+ 
+
+1257
+00:29:50,159 --> 00:29:55,029
+the
+oil chucker
+
+1258
+00:29:55,029 --> 00:29:55,039
+oil chucker
+ 
+
+1259
+00:29:55,039 --> 00:30:03,430
+oil chucker
+that really does not want to go in there
+
+1260
+00:30:03,430 --> 00:30:03,440
+
+ 
+
+1261
+00:30:03,440 --> 00:30:07,590
+
+look at that yeah
+
+1262
+00:30:07,590 --> 00:30:07,600
+
+ 
+
+1263
+00:30:07,600 --> 00:30:09,190
+
+that's now all bird up on the edges
+
+1264
+00:30:09,190 --> 00:30:09,200
+that's now all bird up on the edges
+ 
+
+1265
+00:30:09,200 --> 00:30:11,269
+that's now all bird up on the edges
+where it's trying to go in and it's not
+
+1266
+00:30:11,269 --> 00:30:11,279
+where it's trying to go in and it's not
+ 
+
+1267
+00:30:11,279 --> 00:30:13,669
+where it's trying to go in and it's not
+so yep you guessed it i'm going to have
+
+1268
+00:30:13,669 --> 00:30:13,679
+so yep you guessed it i'm going to have
+ 
+
+1269
+00:30:13,679 --> 00:30:14,789
+so yep you guessed it i'm going to have
+to sand this
+
+1270
+00:30:14,789 --> 00:30:14,799
+to sand this
+ 
+
+1271
+00:30:14,799 --> 00:30:16,870
+to sand this
+so i'll do that and then i'll come back
+
+1272
+00:30:16,870 --> 00:30:16,880
+so i'll do that and then i'll come back
+ 
+
+1273
+00:30:16,880 --> 00:30:18,630
+so i'll do that and then i'll come back
+i've given it a little tickle with some
+
+1274
+00:30:18,630 --> 00:30:18,640
+i've given it a little tickle with some
+ 
+
+1275
+00:30:18,640 --> 00:30:20,310
+i've given it a little tickle with some
+sandpaper
+
+1276
+00:30:20,310 --> 00:30:20,320
+sandpaper
+ 
+
+1277
+00:30:20,320 --> 00:30:23,269
+sandpaper
+i've cleaned it up still a nice tight
+
+1278
+00:30:23,269 --> 00:30:23,279
+i've cleaned it up still a nice tight
+ 
+
+1279
+00:30:23,279 --> 00:30:25,110
+i've cleaned it up still a nice tight
+fit
+
+1280
+00:30:25,110 --> 00:30:25,120
+fit
+ 
+
+1281
+00:30:25,120 --> 00:30:31,760
+fit
+is it going to go in get the persuader
+
+1282
+00:30:31,760 --> 00:30:31,770
+
+ 
+
+1283
+00:30:31,770 --> 00:30:34,830
+
+[Music]
+
+1284
+00:30:34,830 --> 00:30:34,840
+[Music]
+ 
+
+1285
+00:30:34,840 --> 00:30:36,230
+[Music]
+out
+
+1286
+00:30:36,230 --> 00:30:36,240
+out
+ 
+
+1287
+00:30:36,240 --> 00:30:39,430
+out
+yeah that's gonna go in now
+
+1288
+00:30:39,430 --> 00:30:39,440
+yeah that's gonna go in now
+ 
+
+1289
+00:30:39,440 --> 00:30:41,750
+yeah that's gonna go in now
+right i'm gonna use a fat punch to
+
+1290
+00:30:41,750 --> 00:30:41,760
+right i'm gonna use a fat punch to
+ 
+
+1291
+00:30:41,760 --> 00:30:43,350
+right i'm gonna use a fat punch to
+finish it off i don't really like using
+
+1292
+00:30:43,350 --> 00:30:43,360
+finish it off i don't really like using
+ 
+
+1293
+00:30:43,360 --> 00:30:45,909
+finish it off i don't really like using
+a punch because it does make a mark
+
+1294
+00:30:45,909 --> 00:30:45,919
+a punch because it does make a mark
+ 
+
+1295
+00:30:45,919 --> 00:30:51,350
+a punch because it does make a mark
+or it can leave a mark
+
+1296
+00:30:51,350 --> 00:30:51,360
+or it can leave a mark
+ 
+
+1297
+00:30:51,360 --> 00:30:54,549
+or it can leave a mark
+i'll just do it from side to side top
+
+1298
+00:30:54,549 --> 00:30:54,559
+i'll just do it from side to side top
+ 
+
+1299
+00:30:54,559 --> 00:31:04,070
+i'll just do it from side to side top
+then bottom
+
+1300
+00:31:04,070 --> 00:31:04,080
+then bottom
+ 
+
+1301
+00:31:04,080 --> 00:31:09,029
+then bottom
+yes it is leaving little marks not nice
+
+1302
+00:31:09,029 --> 00:31:09,039
+yes it is leaving little marks not nice
+ 
+
+1303
+00:31:09,039 --> 00:31:13,990
+yes it is leaving little marks not nice
+but i don't want to damage the chucker
+
+1304
+00:31:13,990 --> 00:31:14,000
+but i don't want to damage the chucker
+ 
+
+1305
+00:31:14,000 --> 00:31:16,830
+but i don't want to damage the chucker
+let us have a mark and having to start
+
+1306
+00:31:16,830 --> 00:31:16,840
+let us have a mark and having to start
+ 
+
+1307
+00:31:16,840 --> 00:31:27,990
+let us have a mark and having to start
+again
+
+1308
+00:31:27,990 --> 00:31:28,000
+
+ 
+
+1309
+00:31:28,000 --> 00:31:31,029
+
+there we go whoops
+
+1310
+00:31:31,029 --> 00:31:31,039
+there we go whoops
+ 
+
+1311
+00:31:31,039 --> 00:31:35,190
+there we go whoops
+crash bang
+
+1312
+00:31:35,190 --> 00:31:35,200
+
+ 
+
+1313
+00:31:35,200 --> 00:31:39,190
+
+give it a blast off
+
+1314
+00:31:39,190 --> 00:31:39,200
+
+ 
+
+1315
+00:31:39,200 --> 00:31:42,870
+
+make sure there's no bits of
+
+1316
+00:31:42,870 --> 00:31:42,880
+make sure there's no bits of
+ 
+
+1317
+00:31:42,880 --> 00:31:48,549
+make sure there's no bits of
+steel flaked off
+
+1318
+00:31:48,549 --> 00:31:48,559
+
+ 
+
+1319
+00:31:48,559 --> 00:31:52,230
+
+and that's it that is
+
+1320
+00:31:52,230 --> 00:31:52,240
+and that's it that is
+ 
+
+1321
+00:31:52,240 --> 00:31:55,190
+and that's it that is
+the crank gear built up wow that was a
+
+1322
+00:31:55,190 --> 00:31:55,200
+the crank gear built up wow that was a
+ 
+
+1323
+00:31:55,200 --> 00:31:56,630
+the crank gear built up wow that was a
+little bit more complicated
+
+1324
+00:31:56,630 --> 00:31:56,640
+little bit more complicated
+ 
+
+1325
+00:31:56,640 --> 00:31:58,310
+little bit more complicated
+and a little bit more drawn out than it
+
+1326
+00:31:58,310 --> 00:31:58,320
+and a little bit more drawn out than it
+ 
+
+1327
+00:31:58,320 --> 00:31:59,509
+and a little bit more drawn out than it
+normally is normally it just goes
+
+1328
+00:31:59,509 --> 00:31:59,519
+normally is normally it just goes
+ 
+
+1329
+00:31:59,519 --> 00:32:00,230
+normally is normally it just goes
+together in like
+
+1330
+00:32:00,230 --> 00:32:00,240
+together in like
+ 
+
+1331
+00:32:00,240 --> 00:32:01,509
+together in like
+five minutes when i'm working with stock
+
+1332
+00:32:01,509 --> 00:32:01,519
+five minutes when i'm working with stock
+ 
+
+1333
+00:32:01,519 --> 00:32:03,269
+five minutes when i'm working with stock
+stuff goes to show when you're working
+
+1334
+00:32:03,269 --> 00:32:03,279
+stuff goes to show when you're working
+ 
+
+1335
+00:32:03,279 --> 00:32:04,710
+stuff goes to show when you're working
+on a performance
+
+1336
+00:32:04,710 --> 00:32:04,720
+on a performance
+ 
+
+1337
+00:32:04,720 --> 00:32:06,950
+on a performance
+motor like this when all these fancy
+
+1338
+00:32:06,950 --> 00:32:06,960
+motor like this when all these fancy
+ 
+
+1339
+00:32:06,960 --> 00:32:08,789
+motor like this when all these fancy
+pants racing parts
+
+1340
+00:32:08,789 --> 00:32:08,799
+pants racing parts
+ 
+
+1341
+00:32:08,799 --> 00:32:11,029
+pants racing parts
+it's a lot more complicated and there's
+
+1342
+00:32:11,029 --> 00:32:11,039
+it's a lot more complicated and there's
+ 
+
+1343
+00:32:11,039 --> 00:32:12,230
+it's a lot more complicated and there's
+a lot more to consider
+
+1344
+00:32:12,230 --> 00:32:12,240
+a lot more to consider
+ 
+
+1345
+00:32:12,240 --> 00:32:14,950
+a lot more to consider
+and to work out anyway so the next job
+
+1346
+00:32:14,950 --> 00:32:14,960
+and to work out anyway so the next job
+ 
+
+1347
+00:32:14,960 --> 00:32:16,070
+and to work out anyway so the next job
+will be
+
+1348
+00:32:16,070 --> 00:32:16,080
+will be
+ 
+
+1349
+00:32:16,080 --> 00:32:19,110
+will be
+uh working on kids the next job will be
+
+1350
+00:32:19,110 --> 00:32:19,120
+uh working on kids the next job will be
+ 
+
+1351
+00:32:19,120 --> 00:32:20,789
+uh working on kids the next job will be
+working on setting the end float and
+
+1352
+00:32:20,789 --> 00:32:20,799
+working on setting the end float and
+ 
+
+1353
+00:32:20,799 --> 00:32:23,029
+working on setting the end float and
+i've got some work to do on the cam
+
+1354
+00:32:23,029 --> 00:32:23,039
+i've got some work to do on the cam
+ 
+
+1355
+00:32:23,039 --> 00:32:26,240
+i've got some work to do on the cam
+so thanks for watching
+
